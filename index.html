@@ -1,0 +1,1658 @@
+<!doctype html>
+<html lang="ko" data-wide data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1419">
+<meta name="color-scheme" content="dark">
+<title>NEVERSUB MOD</title>
+<meta name="description" content="NEVERSUB MOD — Minecraft 26.3용 자동차·고속도로·터널·교량·데저트 이글 모드 (Fabric / Forge / Bedrock)">
+<meta property="og:title" content="NEVERSUB MOD">
+<meta property="og:description" content="Minecraft 26.3용 자동차·고속도로·터널·교량·데저트 이글 모드 (Fabric / Forge / Bedrock)">
+<meta property="og:url" content="https://neversubmod.github.io/">
+<meta property="og:image" content="https://neversubmod.github.io/media/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* 저장된 언어가 EN이면 첫 페인트 전에 lang만 맞춘다. 저장 키는 여기서 쓰지 않는다. */
+try { if (localStorage.getItem('nsm_lang') === 'en') { document.documentElement.lang = 'en'; } } catch (e) {}
+</script>
+<style>
+/* ==========================================================================
+   NEVERSUB MOD — 공식 미니앱 페이지
+   Iris식 다크 풀스크린 히어로 + Modrinth식 탭/사이드바 레이아웃
+   외부 요청 없음 · WebGL 없음 · 모든 미디어는 이 폴더의 로컬 파일
+   ========================================================================== */
+:root{
+  --bg:#0b1015; --bg2:#0f1419; --surface:#141c24; --surface2:#1b2530;
+  --panel:#121920; --line:#22303c; --line2:#2f404e;
+  --text:#e9f0f5; --quiet:#9fb1bf; --faint:#798b9b;
+  --green:#1bd96a; --green2:#22c55e; --green-dk:#16a34a;
+  --gold:#facc15; --gold2:#eab308;
+  --ink:#04210f;
+  color-scheme:dark;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth; overflow-x:hidden}
+html.no-scroll, html.no-scroll body{overflow:hidden}
+body{
+  margin:0; padding-top:60px; min-height:100vh; overflow-x:hidden;
+  font-family:Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', sans-serif;
+  background:radial-gradient(1200px 500px at 70% -160px, rgba(27,217,106,.09), transparent 65%), var(--bg);
+  color:var(--text); line-height:1.5; -webkit-text-size-adjust:100%;
+}
+img{max-width:100%; display:block}
+button{font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer}
+button:active{transform:translateY(1px)}
+button:focus-visible, a:focus-visible, input:focus-visible{outline:2px solid var(--green); outline-offset:2px}
+[hidden]{display:none !important}
+code{
+  font-family:'JetBrains Mono', ui-monospace, monospace; font-size:11.5px;
+  background:rgba(255,255,255,.06); border:1px solid var(--line2); border-radius:5px;
+  padding:1px 5px; color:#dbe7f0; overflow-wrap:anywhere; word-break:break-all;
+}
+.wrap{width:100%; max-width:1180px; margin:0 auto; padding:0 20px}
+
+/* ---------- 상단 고정 네비바 ---------- */
+.nav{
+  position:fixed; top:0; left:0; right:0; height:60px; z-index:200;
+  background:rgba(12,17,22,.9); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:1180px; height:60px; margin:0 auto; padding:0 20px; display:flex; align-items:center; gap:6px}
+.menu-btn{
+  display:none; width:44px; height:44px; align-items:center; justify-content:center;
+  border-radius:9px; color:var(--text); flex-shrink:0;
+}
+.menu-btn svg{width:22px; height:22px}
+.brand{display:flex; align-items:center; gap:8px; min-height:44px; text-decoration:none; color:inherit; flex-shrink:0}
+.brand .logo{width:26px; height:26px; flex-shrink:0}
+.brand-txt{
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', Pretendard, sans-serif; font-weight:800;
+  font-size:20px; letter-spacing:.6px; line-height:1; white-space:nowrap;
+}
+.brand-txt b{color:var(--gold); font-weight:800}
+.nav-menu{display:flex; align-items:center; gap:2px; margin-left:14px}
+.nav-link{
+  height:44px; padding:0 12px; border-radius:8px; color:var(--quiet);
+  font-size:14px; font-weight:600; display:flex; align-items:center; white-space:nowrap;
+}
+.nav-link:hover{color:var(--text); background:rgba(255,255,255,.05)}
+.nav-link.on{color:var(--green)}
+.nav-right{margin-left:auto; display:flex; align-items:center; gap:8px}
+.lang{display:flex; align-items:center; height:44px; border:1px solid var(--line2); border-radius:9px; background:var(--surface); overflow:hidden; flex-shrink:0}
+.lang-btn{
+  min-width:44px; height:44px; padding:0 6px; display:flex; align-items:center; justify-content:center;
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-weight:700; font-size:14px; letter-spacing:.6px; color:var(--quiet);
+}
+.lang-btn + .lang-btn{border-left:1px solid var(--line2)}
+.lang-btn.on{background:var(--green); color:var(--ink)}
+.btn-nav-dl{
+  height:44px; padding:0 14px; border-radius:9px; white-space:nowrap;
+  background:linear-gradient(180deg,#2ee07a,#16a34a); color:var(--ink);
+  font-weight:800; font-size:13px; display:flex; align-items:center; gap:6px;
+  box-shadow:0 2px 12px rgba(27,217,106,.22);
+}
+.btn-nav-dl svg{width:15px; height:15px}
+.mobile-menu{
+  position:fixed; top:60px; left:0; right:0; z-index:190; display:flex; flex-direction:column; gap:2px;
+  background:var(--bg2); border-bottom:1px solid var(--line2);
+  padding:8px 12px calc(12px + env(safe-area-inset-bottom));
+  box-shadow:0 18px 30px rgba(0,0,0,.45);
+}
+.mobile-menu button{
+  height:48px; padding:0 12px; border-radius:9px; text-align:left;
+  font-size:15px; font-weight:600; color:var(--text); display:flex; align-items:center;
+}
+.mobile-menu button:active{background:var(--surface2)}
+
+/* ---------- 히어로 ---------- */
+.hero{position:relative; overflow:hidden; border-bottom:1px solid var(--line); display:flex; align-items:center; min-height:clamp(380px, 44vw, 520px)}
+.hero-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 52%}
+.hero-shade{
+  position:absolute; inset:0;
+  background:
+    linear-gradient(90deg, rgba(8,12,16,.97) 0%, rgba(8,12,16,.9) 30%, rgba(8,12,16,.42) 64%, rgba(8,12,16,.12) 100%),
+    linear-gradient(180deg, rgba(8,12,16,.2) 0%, rgba(8,12,16,.5) 100%);
+}
+.hero-in{position:relative; z-index:2; width:100%; max-width:1180px; margin:0 auto; padding:46px 20px}
+.hero-badge{
+  display:inline-flex; align-items:center; gap:6px; margin:0 0 13px;
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.9px;
+  color:#5cf09a; background:rgba(27,217,106,.13); border:1px solid rgba(27,217,106,.45);
+  border-radius:999px; padding:5px 11px;
+}
+.hero-badge svg{width:11px; height:11px}
+.hero h1{
+  margin:0; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-weight:800; text-transform:uppercase;
+  font-size:clamp(46px, 7.6vw, 94px); line-height:.92; letter-spacing:1px;
+  background:linear-gradient(180deg,#fde047 15%, #eab308 85%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(70,42,0,.65)) drop-shadow(0 8px 22px rgba(0,0,0,.55));
+  width:fit-content; max-width:100%;
+}
+.hero-sub{margin:12px 0 22px; font-size:clamp(13.5px, 1.6vw, 16px); color:#d7e1e9; font-weight:500; max-width:680px; overflow-wrap:anywhere}
+.hero-cta{display:flex; flex-wrap:wrap; align-items:center; gap:12px}
+.btn-hero{
+  min-height:52px; padding:0 26px; border-radius:11px;
+  background:linear-gradient(180deg,#2ee07a,#16a34a); color:var(--ink);
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-weight:800; font-size:18px; letter-spacing:.8px;
+  display:inline-flex; align-items:center; gap:8px; white-space:nowrap;
+  box-shadow:0 6px 22px rgba(27,217,106,.32), inset 0 1px 0 rgba(255,255,255,.35);
+}
+.btn-hero svg{width:18px; height:18px}
+.plat-badges{display:flex; flex-wrap:wrap; gap:8px}
+.plat{display:inline-flex; align-items:center; gap:6px; min-height:36px; padding:0 10px; border-radius:8px; background:rgba(10,15,20,.72); border:1px solid var(--line2); font-size:12px; font-weight:600; color:#d7e2ea; white-space:nowrap}
+.plat svg{width:15px; height:15px; flex-shrink:0}
+
+/* ---------- 메인 2컬럼 레이아웃 ---------- */
+.layout{
+  display:grid; grid-template-columns:minmax(0,1fr); gap:16px;
+  align-items:start; padding:18px 0 8px;
+}
+@media(min-width:961px){
+  .layout{grid-template-columns:minmax(0,1fr) 302px; gap:20px}
+}
+.maincol, .sidecol{min-width:0}
+
+/* 탭 */
+.tabs{
+  display:flex; gap:4px; padding:5px; border-radius:12px;
+  background:var(--panel); border:1px solid var(--line);
+  overflow-x:auto; scrollbar-width:none; scroll-margin-top:74px;
+}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:0 0 auto; height:44px; padding:0 14px; border-radius:8px; white-space:nowrap;
+  font-size:13.5px; font-weight:700; color:var(--quiet); display:flex; align-items:center; gap:6px;
+}
+.tab.on{background:var(--green); color:var(--ink)}
+.panel{display:none; flex-direction:column; gap:14px; margin-top:14px; min-width:0}
+.panel.on{display:flex}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; min-width:0}
+.h2{margin:0; font-size:17px; font-weight:800; letter-spacing:-.1px; display:flex; align-items:center; gap:8px}
+.sub{margin:3px 0 0; font-size:12.5px; color:var(--quiet); line-height:1.55}
+
+/* ---------- 설명 탭 ---------- */
+#trailerCard{scroll-margin-top:76px}
+.trailer-head{display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:12px}
+.dur-badge{
+  flex-shrink:0; font-family:'JetBrains Mono', monospace; font-size:11.5px; font-weight:500;
+  color:#cfe9db; background:rgba(27,217,106,.12); border:1px solid rgba(27,217,106,.35);
+  border-radius:6px; padding:3px 7px; white-space:nowrap;
+}
+.video-frame{
+  position:relative; aspect-ratio:16/9; width:100%; border-radius:12px; overflow:hidden;
+  background:#05080b; border:1px solid var(--line2); display:flex; align-items:center; justify-content:center;
+}
+.video-frame.vert{aspect-ratio:9/16; max-width:210px; margin:14px auto 0}
+.video-frame .poster-bg{position:absolute; inset:-24px; background-size:cover; background-position:center; filter:blur(22px) brightness(.45)}
+.video-frame .poster-img{position:relative; z-index:1; height:100%; width:auto; max-width:100%; object-fit:contain}
+.video-frame.vert .poster-img{width:100%; height:100%; object-fit:cover}
+.video-frame video{position:absolute; inset:0; z-index:2; width:100%; height:100%; object-fit:contain; background:#000}
+.video-frame.vert video{object-fit:cover}
+.play-btn{
+  position:absolute; z-index:3; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:72px; height:72px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background:rgba(12,17,22,.74); border:2px solid rgba(27,217,106,.88); color:var(--green);
+  backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);
+  box-shadow:0 8px 26px rgba(0,0,0,.45);
+}
+.play-btn:active{transform:translate(-50%,-50%) scale(.95)}
+.play-btn svg{width:28px; height:28px; margin-left:3px}
+.video-loading{
+  position:absolute; z-index:4; inset:0; display:flex; align-items:center; justify-content:center; gap:9px;
+  background:rgba(5,8,11,.7); color:#dbe7f0; font-size:12.5px; font-weight:600;
+}
+.spinner{width:20px; height:20px; border-radius:50%; border:3px solid rgba(255,255,255,.22); border-top-color:var(--green); animation:spin .8s linear infinite; flex-shrink:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.feat-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:14px}
+.feat{display:flex; gap:10px; align-items:flex-start; background:var(--surface); border:1px solid var(--line); border-radius:11px; padding:12px; min-width:0}
+.feat svg{flex:0 0 22px; width:22px; height:22px; color:var(--green); margin-top:1px}
+.feat h3{margin:0 0 3px; font-size:13.5px; font-weight:800; line-height:1.35}
+.feat p{margin:0; font-size:12px; line-height:1.55; color:var(--quiet); overflow-wrap:anywhere}
+@media(max-width:640px){.feat-grid{grid-template-columns:1fr}}
+.about-p{margin:10px 0 0; font-size:13.5px; line-height:1.78; color:#c8d6e0; overflow-wrap:anywhere}
+.stat-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:13px}
+.stat{background:var(--surface); border:1px solid var(--line); border-radius:9px; padding:8px 12px; font-size:12px; color:var(--quiet)}
+.stat b{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:15px; letter-spacing:.4px; color:var(--green); margin-right:4px; font-weight:700}
+
+/* ---------- 호환성 사이드바 ---------- */
+.compat{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px}
+@media(min-width:961px){.compat{position:sticky; top:76px}}
+.compat-head{display:flex; align-items:center; gap:8px; margin:0 0 6px; font-size:15px; font-weight:800}
+.compat-head svg{width:20px; height:20px; color:var(--green); flex-shrink:0}
+.kv{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:12.5px}
+.kv:last-of-type{border-bottom:0}
+.kv .k{color:var(--faint); flex-shrink:0}
+.kv .v{text-align:right; color:var(--text); font-weight:600; overflow-wrap:anywhere}
+.kv.stack{flex-direction:column; gap:3px}
+.kv.stack .v{text-align:left; font-weight:500; color:#cfdbe5; line-height:1.55}
+.quick-title{margin:12px 0 8px; font-size:10.5px; font-weight:700; letter-spacing:.8px; color:var(--faint)}
+.quick{display:flex; flex-direction:column; gap:8px}
+.quick-btn{
+  width:100%; min-height:44px; padding:0 12px; border-radius:9px;
+  background:var(--surface); border:1px solid var(--line2); color:var(--text);
+  display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:13px; font-weight:700;
+}
+.quick-btn:active{background:var(--surface2)}
+.quick-btn .q-file{font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:500; color:var(--quiet); white-space:nowrap}
+
+/* ---------- 레시피 탭 ---------- */
+.book-btns{display:flex; gap:8px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none}
+.book-btns::-webkit-scrollbar{display:none}
+.book-btn{
+  flex:0 0 auto; height:44px; padding:0 13px; border-radius:9px; white-space:nowrap;
+  background:var(--surface); border:1px solid var(--line2); color:var(--quiet); font-size:13px; font-weight:700;
+}
+.book-btn.on{background:rgba(27,217,106,.15); border-color:var(--green); color:#57ef98}
+.book-wrap{position:relative; margin-top:10px}
+.book-view{max-height:620px; overflow:auto; border:1px solid var(--line2); border-radius:12px; background:#0b1015; -webkit-overflow-scrolling:touch}
+.book-view img{width:100%; height:auto; cursor:zoom-in; user-select:none; -webkit-user-drag:none}
+.book-wrap.zoomed .book-view img{width:190%; max-width:none; cursor:zoom-out}
+.zoom-btn{
+  position:absolute; top:10px; right:10px; z-index:3; height:44px; padding:0 12px; border-radius:9px;
+  background:rgba(8,12,16,.88); border:1px solid var(--line2); color:var(--text);
+  font-size:12px; font-weight:700; display:flex; align-items:center; gap:6px;
+  backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+}
+.zoom-btn svg{width:15px; height:15px}
+.book-wrap.zoomed .z-in{display:none}
+.book-wrap:not(.zoomed) .z-out{display:none}
+.book-hint{margin:7px 2px 0; font-size:11.5px; color:var(--faint)}
+.search-row{position:relative; margin-top:14px}
+.search-row svg{position:absolute; left:13px; top:50%; transform:translateY(-50%); width:18px; height:18px; color:var(--faint); pointer-events:none}
+.search-row input{
+  width:100%; height:46px; border-radius:10px; border:1px solid var(--line2); background:var(--surface);
+  color:var(--text); font-family:inherit; font-size:13.5px; padding:0 14px 0 40px;
+  -webkit-appearance:none; appearance:none;
+}
+.search-row input::placeholder{color:var(--faint)}
+.chips{display:flex; gap:8px; overflow-x:auto; margin-top:10px; padding-bottom:2px; scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; height:44px; padding:0 14px; border-radius:999px; white-space:nowrap;
+  border:1px solid var(--line2); background:var(--surface); color:var(--quiet); font-size:13px; font-weight:600;
+}
+.chip.on{background:rgba(27,217,106,.15); border-color:var(--green); color:#57ef98}
+.rec-tools{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:14px 2px 8px}
+.rec-count{font-size:12px; color:var(--quiet)}
+.rec-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+@media(max-width:600px){.rec-grid{grid-template-columns:1fr}}
+.rec{background:var(--surface); border:1px solid var(--line); border-radius:11px; padding:12px 13px; display:flex; flex-direction:column; gap:7px; min-width:0}
+.rec-top{display:flex; align-items:flex-start; gap:8px}
+.rec-no{flex-shrink:0; margin-top:1px; font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:700; color:#57ef98; background:rgba(27,217,106,.1); border-radius:5px; padding:1px 5px}
+.rec-name{flex:1; min-width:0; margin:0; font-size:14px; font-weight:800; line-height:1.35; overflow-wrap:anywhere}
+.rec-cnt{flex-shrink:0; font-size:11.5px; font-weight:700; color:var(--gold); white-space:nowrap; margin-top:2px}
+.rec-tags{display:flex; gap:4px; flex-wrap:wrap}
+.rtag{font-size:10px; font-weight:700; padding:1px 6px; border-radius:999px; border:1px solid var(--line2); color:var(--quiet)}
+.rtag.new{color:#57ef98; border-color:rgba(27,217,106,.4); background:rgba(27,217,106,.1)}
+.rtag.unsh{color:#7dd3fc; border-color:rgba(56,189,248,.35); background:rgba(56,189,248,.08)}
+.ing{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px}
+.ing li{display:flex; gap:6px; align-items:flex-start; font-size:12.5px; color:#cad7e1; line-height:1.5; overflow-wrap:anywhere}
+.ing li::before{content:''; flex-shrink:0; width:4px; height:4px; border-radius:50%; background:var(--green); margin-top:7px}
+.rec-note{margin-top:auto; padding-top:7px; border-top:1px dashed var(--line2); font-size:11.5px; line-height:1.5; color:var(--faint); overflow-wrap:anywhere}
+.rec-empty{padding:26px 12px; text-align:center; color:var(--quiet); font-size:13px; background:var(--surface); border:1px dashed var(--line2); border-radius:11px}
+
+/* ---------- 다운로드 탭 ---------- */
+.dl-list{display:flex; flex-direction:column; gap:14px}
+.dl-card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; min-width:0}
+.dl-top{display:flex; align-items:flex-start; gap:10px}
+.dl-ic{flex:0 0 26px; width:26px; height:26px; color:var(--green); margin-top:2px}
+.dl-head{flex:1; min-width:0}
+.dl-title{margin:0; font-size:16px; font-weight:800; display:flex; align-items:center; gap:7px; flex-wrap:wrap; line-height:1.3}
+.plat-pill{font-size:10.5px; font-weight:700; color:#57ef98; background:rgba(27,217,106,.1); border:1px solid rgba(27,217,106,.35); border-radius:999px; padding:2px 7px}
+.plat-pill.gold{color:var(--gold); background:rgba(250,204,21,.1); border-color:rgba(250,204,21,.4)}
+.dl-meta{margin:4px 0 0; font-family:'JetBrains Mono', monospace; font-size:11.5px; color:var(--quiet); line-height:1.55; overflow-wrap:anywhere}
+.bm-btn{
+  flex-shrink:0; min-height:44px; padding:0 10px; border-radius:9px; border:1px solid var(--line2);
+  background:var(--surface); color:var(--quiet); font-size:12px; font-weight:700;
+  display:flex; align-items:center; gap:5px; white-space:nowrap;
+}
+.bm-btn svg{width:16px; height:16px}
+.bm-btn.on{color:var(--gold); border-color:rgba(250,204,21,.5); background:rgba(250,204,21,.1)}
+.bm-btn.on svg{fill:currentColor}
+.dl-req{margin:10px 0 0; font-family:'JetBrains Mono', monospace; font-size:11.5px; color:#9fd6b4; line-height:1.6; overflow-wrap:anywhere}
+.dl-changes{margin-top:11px; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:10px 12px}
+.dl-changes h4{margin:0 0 5px; font-size:12px; font-weight:800; color:var(--quiet)}
+.dl-changes ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px}
+.dl-changes li{display:flex; gap:7px; align-items:flex-start; font-size:12.5px; color:#cad7e1; line-height:1.55; overflow-wrap:anywhere}
+.dl-changes li::before{content:''; flex-shrink:0; width:5px; height:5px; border-radius:50%; background:var(--green); margin-top:7px}
+.dl-warn{margin-top:10px; display:flex; gap:8px; align-items:flex-start; background:rgba(250,204,21,.07); border:1px solid rgba(250,204,21,.25); border-radius:10px; padding:10px 12px}
+.dl-warn svg{flex:0 0 17px; width:17px; height:17px; color:var(--gold); margin-top:1px}
+.dl-warn p{margin:0; font-size:12px; line-height:1.62; color:#e6dbaa; overflow-wrap:anywhere}
+.dl-actions{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:13px}
+.btn-green{
+  min-height:46px; padding:0 18px; border-radius:10px;
+  background:linear-gradient(180deg,#2ee07a,#16a34a); color:var(--ink);
+  font-weight:800; font-size:14px; display:inline-flex; align-items:center; gap:8px;
+  box-shadow:0 4px 16px rgba(27,217,106,.22); white-space:nowrap;
+}
+.btn-green svg{width:17px; height:17px}
+.dl-count{font-size:11.5px; color:var(--quiet)}
+.dl-foot-note{margin:2px 2px 0; font-size:11.5px; color:var(--faint); line-height:1.6}
+
+/* ---------- 설치 가이드 탭 ---------- */
+.g-head{display:flex; align-items:center; gap:9px; flex-wrap:wrap; margin-bottom:4px}
+.g-badge{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:11.5px; font-weight:700; letter-spacing:.5px; color:var(--ink); background:var(--green); border-radius:999px; padding:2px 9px}
+.g-badge.gold{background:var(--gold)}
+.steps{list-style:none; margin:12px 0 0; padding:0; display:flex; flex-direction:column; gap:8px; counter-reset:step}
+.steps li{position:relative; padding-left:24px; font-size:13px; line-height:1.68; color:#cad7e1; counter-increment:step; overflow-wrap:anywhere}
+.steps li::before{content:counter(step); position:absolute; left:4px; top:0; font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:700; color:#57ef98}
+.g-note{margin:12px 0 0; display:flex; gap:7px; align-items:flex-start; font-size:12px; line-height:1.6; color:var(--quiet)}
+.g-note svg{flex:0 0 15px; width:15px; height:15px; color:var(--gold); margin-top:2px}
+.g-dl{margin-top:13px; display:flex; flex-wrap:wrap; gap:8px}
+.btn-outline{
+  min-height:44px; padding:0 14px; border-radius:9px; border:1px solid var(--line2);
+  background:var(--surface); color:var(--text); font-size:13px; font-weight:700;
+  display:inline-flex; align-items:center; gap:7px; white-space:nowrap;
+}
+.btn-outline svg{width:15px; height:15px; color:var(--green)}
+.table-wrap{margin-top:12px; border:1px solid var(--line2); border-radius:11px; overflow-x:auto; -webkit-overflow-scrolling:touch}
+table{border-collapse:collapse; width:100%; min-width:580px; font-size:12.5px}
+th{background:var(--surface2); text-align:left; padding:10px 12px; font-weight:800; color:var(--text); white-space:nowrap; border-bottom:1px solid var(--line2)}
+td{padding:10px 12px; border-bottom:1px solid var(--line); color:#cad7e1; vertical-align:top; line-height:1.58}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
+.tbl-hint{margin:7px 2px 0; font-size:11.5px; color:var(--faint)}
+
+/* ---------- 갤러리 탭 ---------- */
+.gal-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:14px}
+@media(max-width:820px){.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gal-item{
+  display:flex; flex-direction:column; min-width:0; padding:0; overflow:hidden; text-align:left;
+  background:var(--surface); border:1px solid var(--line); border-radius:11px;
+}
+.gal-thumb{position:relative; display:block; width:100%; aspect-ratio:16/9; overflow:hidden; background:#0b1015}
+.gal-thumb img{width:100%; height:100%; object-fit:cover; transition:transform .25s ease}
+@media(hover:hover){.gal-item:hover .gal-thumb img{transform:scale(1.05)}}
+.gal-play{
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:40px; height:40px; border-radius:50%;
+  background:rgba(8,12,16,.74); border:1.5px solid rgba(27,217,106,.85); color:var(--green);
+  display:flex; align-items:center; justify-content:center;
+}
+.gal-play svg{width:17px; height:17px; margin-left:2px}
+.gal-dur{position:absolute; right:7px; bottom:7px; font-family:'JetBrains Mono', monospace; font-size:10.5px; background:rgba(0,0,0,.74); color:#fff; padding:2px 5px; border-radius:4px}
+.gal-cap{display:block; padding:8px 10px; font-size:12px; font-weight:600; line-height:1.45; color:#cad7e1; overflow-wrap:anywhere}
+
+/* ---------- 푸터 ---------- */
+.footer{border-top:1px solid var(--line); margin-top:26px; padding:22px 0 calc(26px + env(safe-area-inset-bottom)); color:var(--faint); font-size:12px; line-height:1.75}
+.footer .wrap{display:flex; flex-direction:column; gap:3px}
+.footer b{color:var(--gold); font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; letter-spacing:.5px; font-size:14px}
+.footer .f-line{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+
+/* ---------- 라이트박스 모달 ---------- */
+.modal{position:fixed; inset:0; z-index:400; display:flex; align-items:center; justify-content:center; padding:14px 12px calc(14px + env(safe-area-inset-bottom))}
+.modal-backdrop{position:absolute; inset:0; background:rgba(4,7,10,.86); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px)}
+.modal-box{
+  position:relative; z-index:1; width:min(960px,100%); max-height:calc(100vh - 28px);
+  max-height:calc(100dvh - 28px - env(safe-area-inset-bottom));
+  display:flex; flex-direction:column; overflow:hidden;
+  background:var(--panel); border:1px solid var(--line2); border-radius:14px;
+}
+.modal-close{
+  position:absolute; top:8px; right:8px; z-index:3; width:44px; height:44px; border-radius:50%;
+  background:rgba(8,12,16,.84); border:1px solid var(--line2); color:#fff;
+  display:flex; align-items:center; justify-content:center;
+}
+.modal-close svg{width:20px; height:20px}
+.modal-body{flex:1; min-height:0; display:flex; align-items:center; justify-content:center; background:#05080b; overflow:hidden}
+.modal-body img{max-width:100%; max-height:calc(100vh - 150px); max-height:calc(100dvh - 150px); object-fit:contain}
+.modal-body video{width:100%; max-height:calc(100vh - 150px); max-height:calc(100dvh - 150px); background:#000; display:block}
+.modal-box.vert .modal-body video{width:auto; max-width:100%; height:min(70vh, 720px); height:min(70dvh, 720px)}
+.modal-loading{padding:56px 18px; display:flex; align-items:center; justify-content:center; gap:10px; color:var(--quiet); font-size:13px}
+.modal-cap{padding:10px 14px; border-top:1px solid var(--line); font-size:13px; line-height:1.5; color:#d6e2ea; overflow-wrap:anywhere}
+
+/* ---------- 토스트 ---------- */
+.toast{
+  position:fixed; left:50%; bottom:calc(18px + env(safe-area-inset-bottom)); transform:translate(-50%, 12px);
+  z-index:500; max-width:calc(100vw - 28px); text-align:center;
+  background:#e8eef3; color:#0c1218; font-size:13px; font-weight:700;
+  padding:10px 16px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.4);
+  opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;
+}
+.toast.show{opacity:1; transform:translate(-50%, 0)}
+
+/* ---------- 반응형 ---------- */
+@media(max-width:960px){
+  .nav-menu{display:none}
+  .menu-btn{display:flex; order:-1}
+  .nav-in{gap:4px}
+  .brand{margin-right:auto}
+  .sidecol .compat{position:static}
+  .hero{min-height:440px; align-items:flex-end}
+  .hero-shade{
+    background:
+      linear-gradient(180deg, rgba(8,12,16,.5) 0%, rgba(8,12,16,.78) 46%, rgba(8,12,16,.97) 100%);
+  }
+  .hero-img{object-position:center 40%}
+  .hero-in{padding:30px 16px 26px}
+  .hero-sub{margin:10px 0 18px}
+}
+@media(max-width:640px){
+  .wrap{padding:0 14px}
+  .nav-in{padding:0 12px}
+  .card{padding:14px}
+  .layout{padding-top:14px; gap:14px}
+  .hero{border-bottom:1px solid var(--line)}
+  .book-view{max-height:480px}
+  .gal-grid{gap:8px}
+  .dl-card{padding:14px}
+}
+@media(max-width:400px){
+  .nav-in{padding:0 10px; gap:3px}
+  .nav-right{gap:5px}
+  .brand .logo{width:22px; height:22px}
+  .brand-txt{font-size:15px; letter-spacing:.3px; display:flex; flex-direction:column; line-height:.92}
+  .btn-nav-dl{padding:0 9px; font-size:12px; gap:4px}
+  .btn-nav-dl svg{width:13px; height:13px}
+  .lang-btn{min-width:44px; font-size:13px}
+  .btn-hero{padding:0 20px; font-size:17px}
+  .card{padding:13px}
+  .wrap{padding:0 12px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 상단 고정 네비바 ============ -->
+<header class="nav">
+  <div class="nav-in">
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu"
+            aria-label="메뉴" data-ko-aria="메뉴" data-en-aria="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <button class="brand" type="button" data-goto="desc" aria-label="NEVERSUB MOD 홈" data-ko-aria="NEVERSUB MOD 홈" data-en-aria="NEVERSUB MOD home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="3" y="5" width="9" height="9" rx="1.6" fill="#facc15"/>
+        <rect x="3" y="18" width="9" height="9" rx="1.6" fill="#eab308"/>
+        <rect x="20" y="5" width="9" height="9" rx="1.6" fill="#eab308"/>
+        <rect x="20" y="18" width="9" height="9" rx="1.6" fill="#facc15"/>
+        <rect x="12" y="12" width="8" height="8" rx="1.6" fill="#1bd96a"/>
+      </svg>
+      <span class="brand-txt">NEVERSUB&nbsp;<b>MOD</b></span>
+    </button>
+    <nav class="nav-menu" aria-label="주요 메뉴" data-ko-aria="주요 메뉴" data-en-aria="Main menu">
+      <button class="nav-link" type="button" data-goto="desc" data-ko="홈" data-en="Home">홈</button>
+      <button class="nav-link" type="button" data-goto="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
+      <button class="nav-link" type="button" data-goto="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
+      <button class="nav-link" type="button" data-goto="download" data-ko="다운로드" data-en="Downloads">다운로드</button>
+      <button class="nav-link" type="button" data-goto="guide" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="언어 / Language">
+        <button class="lang-btn on" type="button" data-lang="ko" aria-pressed="true" aria-label="한국어" title="한국어">KO</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+      </div>
+      <button class="btn-nav-dl" type="button" data-goto="download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+        <span data-ko="다운로드" data-en="Download">다운로드</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <button type="button" data-goto="desc" data-ko="홈" data-en="Home">홈</button>
+  <button type="button" data-goto="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
+  <button type="button" data-goto="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
+  <button type="button" data-goto="download" data-ko="다운로드" data-en="Downloads">다운로드</button>
+  <button type="button" data-goto="guide" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
+  <button type="button" data-goto="gallery" data-ko="갤러리" data-en="Gallery">갤러리</button>
+</div>
+
+<!-- ============ 히어로 ============ -->
+<section class="hero" id="top">
+  <img class="hero-img" src="media/hero.jpg"
+       alt="고속도로 터널 앞 4인승 자동차와 초록 시공 미리보기"
+       data-ko-alt="고속도로 터널 앞 4인승 자동차와 초록 시공 미리보기"
+       data-en-alt="Four-seater cars by a highway tunnel with the green placement preview">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.2 6.8L22 12l-6.8 3.2L12 22l-3.2-6.8L2 12l6.8-3.2z"/></svg>
+      <span>NEW RELEASE · v1.0.5</span>
+    </div>
+    <h1>NEVERSUB MOD</h1>
+    <p class="hero-sub"
+       data-ko="자동차 · 고속도로 · 터널 · 다리 · 데저트 이글 · 29종 레시피 (Minecraft 26.3)"
+       data-en="Cars · Highways · Tunnels · Bridges · Desert Eagle · 29 Recipes (Minecraft 26.3)">자동차 · 고속도로 · 터널 · 다리 · 데저트 이글 · 29종 레시피 (Minecraft 26.3)</p>
+    <div class="hero-cta">
+      <button class="btn-hero" type="button" data-goto="download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+        <span>DOWNLOAD NOW</span>
+      </button>
+      <div class="plat-badges">
+        <span class="plat">Fabric
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="plat">Forge
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="plat">Bedrock Addon
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 메인 ============ -->
+<div class="wrap">
+  <div class="layout">
+    <div class="maincol">
+
+      <!-- 탭 -->
+      <div class="tabs" role="tablist" aria-label="페이지 섹션" data-ko-aria="페이지 섹션" data-en-aria="Page sections">
+        <button class="tab on" type="button" role="tab" id="tab-desc" data-tab="desc" aria-controls="panel-desc" aria-selected="true" data-ko="설명" data-en="Description">설명</button>
+        <button class="tab" type="button" role="tab" id="tab-recipes" data-tab="recipes" aria-controls="panel-recipes" aria-selected="false" data-ko="레시피 (29)" data-en="Recipes (29)">레시피 (29)</button>
+        <button class="tab" type="button" role="tab" id="tab-download" data-tab="download" aria-controls="panel-download" aria-selected="false" data-ko="버전·다운로드" data-en="Versions &amp; Download">버전·다운로드</button>
+        <button class="tab" type="button" role="tab" id="tab-guide" data-tab="guide" aria-controls="panel-guide" aria-selected="false" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
+        <button class="tab" type="button" role="tab" id="tab-gallery" data-tab="gallery" aria-controls="panel-gallery" aria-selected="false" data-ko="갤러리" data-en="Gallery">갤러리</button>
+      </div>
+
+      <!-- ===== 설명 ===== -->
+      <section class="panel on" id="panel-desc" role="tabpanel" aria-labelledby="tab-desc">
+        <div class="card" id="trailerCard">
+          <div class="trailer-head">
+            <div>
+              <h2 class="h2" data-ko="공식 쇼케이스 트레일러" data-en="Official Showcase Trailer">공식 쇼케이스 트레일러</h2>
+              <p class="sub" data-ko="CAR MOD 최종 감독판 · 자동차·터널·다리·데저트 이글" data-en="CAR MOD final director’s cut · cars, tunnels, bridges, Desert Eagle">CAR MOD 최종 감독판 · 자동차·터널·다리·데저트 이글</p>
+            </div>
+            <span class="dur-badge">0:51</span>
+          </div>
+          <div class="video-frame" id="trailerFrame">
+            <div class="poster-bg" style="background-image:url('media/car_mod_poster.jpg')" aria-hidden="true"></div>
+            <img class="poster-img" src="media/car_mod_poster.jpg"
+                 alt="CAR MOD 포스터"
+                 data-ko-alt="CAR MOD 포스터 — 터널 앞 자동차 두 대"
+                 data-en-alt="CAR MOD poster — two cars in front of a tunnel">
+            <button class="play-btn" id="trailerPlay" type="button"
+                    aria-label="트레일러 재생" data-ko-aria="트레일러 재생" data-en-aria="Play trailer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="개요 및 주요 기능" data-en="Overview &amp; Features">개요 및 주요 기능</h2>
+          <div class="feat-grid">
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l1.6-4.2A2 2 0 0 1 7.5 5.5h9a2 2 0 0 1 1.9 1.3L20 11v5h-2.2"/><path d="M6.2 16H4v-5h16"/><circle cx="7.5" cy="16" r="1.8"/><circle cx="16.5" cy="16" r="1.8"/><path d="M9.3 16h5.4"/></svg>
+              <div>
+                <h3 data-ko="자동차 3종 (4인승)" data-en="3 Cars (4-seater)">자동차 3종 (4인승)</h3>
+                <p data-ko="일반·업그레이드·슈퍼 자동차. 1번 좌석에서 운전하고, 바퀴는 차체와 분리된 3D 모델입니다." data-en="Car, Upgraded Car and Super Car. Seat 1 drives, and the wheels are separate 3D models.">일반·업그레이드·슈퍼 자동차. 1번 좌석에서 운전하고, 바퀴는 차체와 분리된 3D 모델입니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4L5 20M16 4l3 16M12 5v3M12 11v3M12 17v3"/></svg>
+              <div>
+                <h3 data-ko="고속도로 자동 시공기 4종" data-en="4 Auto Highway Builders">고속도로 자동 시공기 4종</h3>
+                <p data-ko="일반·경사·좌회전·우회전 시공기. 설치하면 주변을 정리하고, 산이 앞에 있으면 터널과 조명을 자동으로 뚫습니다." data-en="Straight, slope, left-turn and right-turn builders clear the area and carve tunnels with lights through mountains.">일반·경사·좌회전·우회전 시공기. 설치하면 주변을 정리하고, 산이 앞에 있으면 터널과 조명을 자동으로 뚫습니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg>
+              <div>
+                <h3 data-ko="29종 한글 레시피" data-en="29 Crafting Recipes">29종 한글 레시피</h3>
+                <p data-ko="자동차·도로·교차로·회전교차로·인도·브릿지·자전거·데저트 이글·테이블까지 모두 조합대에서 만듭니다." data-en="Cars, roads, intersections, roundabout, sidewalks, bridge, bicycle, Desert Eagle and tables — all from the crafting table.">자동차·도로·교차로·회전교차로·인도·브릿지·자전거·데저트 이글·테이블까지 모두 조합대에서 만듭니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+              <div>
+                <h3 data-ko="데저트 이글 &amp; 망치·바퀴" data-en="Desert Eagle &amp; Hammer · Wheels">데저트 이글 &amp; 망치·바퀴</h3>
+                <p data-ko="데저트 이글로 타이어를 떼어내고, 망치로 차를 때려 모은 바퀴 4개로 차를 복구할 수 있습니다." data-en="Shoot tires off with the Desert Eagle, or knock wheels loose with the hammer and repair a car with 4 wheels.">데저트 이글로 타이어를 떼어내고, 망치로 차를 때려 모은 바퀴 4개로 차를 복구할 수 있습니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>
+              <div>
+                <h3 data-ko="도로 · 교차로 확장" data-en="Roads &amp; Intersections">도로 · 교차로 확장</h3>
+                <p data-ko="2차선·4차선 도로(넘기 불가 중앙선), 4차선 교차로, 2차선 교차로, 회전교차로, 횡단보도(자전거도로 포함)를 지원합니다." data-en="2-lane and 4-lane roads (uncrossable center line), 4-lane intersection, 2-lane intersection, roundabout and crosswalk with bike lane.">2차선·4차선 도로(넘기 불가 중앙선), 4차선 교차로, 2차선 교차로, 회전교차로, 횡단보도(자전거도로 포함)를 지원합니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V6l7-2v16M12 20V4l7 2v14M3 20h18"/><path d="M8 9h1M8 13h1M15 9h1M15 13h1"/></svg>
+              <div>
+                <h3 data-ko="인도 · 자전거도로" data-en="Sidewalks &amp; Bike Paths">인도 · 자전거도로</h3>
+                <p data-ko="인도, 인도용 자전거도로, 경사진 인도·자전거도로, 좌회전·우회전 인도 및 자전거도로까지 자전거도로는 항상 인도 오른쪽에 유지됩니다." data-en="Sidewalk, bike path, sloped sidewalk and bike path, plus left-turn and right-turn variants; the bike lane always stays on the sidewalk’s right.">인도, 인도용 자전거도로, 경사진 인도·자전거도로, 좌회전·우회전 인도 및 자전거도로까지 자전거도로는 항상 인도 오른쪽에 유지됩니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M4 17V8M20 17V8M4 8c3 5 13 5 16 0M12 12v5"/></svg>
+              <div>
+                <h3 data-ko="브릿지 (섬↔육지)" data-en="Bridge (Island ↔ Land)">브릿지 (섬↔육지)</h3>
+                <p data-ko="물 위에 설치하면 상판·난간·바닥 교각을 자동으로 연결해 섬과 육지를 이어 줍니다." data-en="Placed over water, it builds the deck, railings and seabed pillars automatically to connect an island and the mainland.">물 위에 설치하면 상판·난간·바닥 교각을 자동으로 연결해 섬과 육지를 이어 줍니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16M6 10v9M18 10v9M4 14h16"/></svg>
+              <div>
+                <h3 data-ko="계단 앉기 &amp; 테이블" data-en="Stair Sitting &amp; Tables">계단 앉기 &amp; 테이블</h3>
+                <p data-ko="모든 계단에 맨손으로 앉을 수 있고, 계단 앉기 시점에 맞춘 작은/큰 테이블(상판 13px)이 들어 있습니다." data-en="Sit on any stairs with an empty hand, and use the small/large tables (13px tops) matched to the stair-sitting view.">모든 계단에 맨손으로 앉을 수 있고, 계단 앉기 시점에 맞춘 작은/큰 테이블(상판 13px)이 들어 있습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="소개" data-en="About">소개</h2>
+          <p class="about-p"
+             data-ko-html="<b>NEVERSUB MOD</b>는 Minecraft 26.3에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3)와 Bedrock Addon(v1.0.5) 세 가지로 제공됩니다."
+             data-en-html="<b>NEVERSUB MOD</b> is a cars &amp; highway mod for Minecraft 26.3: drive cars yourself and lay down highways as you go. Holding a builder shows a green placement preview; placing it clears nearby blocks and carves a lit tunnel when a mountain is in front. The three cars (Car, Upgraded, Super) seat four, the bicycle seats one, and the mod includes the Desert Eagle, hammer, wheels, stair sitting and tables with 29 crafting recipes in total. It comes in three versions: Fabric, Forge (Java 26.3) and a Bedrock Addon (v1.0.5)."><b>NEVERSUB MOD</b>는 Minecraft 26.3에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3)와 Bedrock Addon(v1.0.5) 세 가지로 제공됩니다.</p>
+          <div class="stat-row">
+            <span class="stat"><b>26.3</b><span data-ko="Minecraft 버전" data-en="Minecraft version">Minecraft 버전</span></span>
+            <span class="stat"><b>3</b><span data-ko="플랫폼" data-en="Platforms">플랫폼</span></span>
+            <span class="stat"><b>29</b><span data-ko="종 레시피" data-en="Recipes">종 레시피</span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 레시피 ===== -->
+      <section class="panel" id="panel-recipes" role="tabpanel" aria-labelledby="tab-recipes">
+        <div class="card">
+          <h2 class="h2" data-ko="29종 한글 레시피 도감" data-en="29-Recipe Guide">29종 한글 레시피 도감</h2>
+          <p class="sub" data-ko="도감 이미지는 한국어 원본 그대로이며, 아래 레시피 카드와 검색은 선택한 언어로 표시됩니다." data-en="The recipe sheet images are kept in their original Korean. The recipe cards and search below follow your selected language.">도감 이미지는 한국어 원본 그대로이며, 아래 레시피 카드와 검색은 선택한 언어로 표시됩니다.</p>
+
+          <div class="book-btns" style="margin-top:12px" role="group" aria-label="레시피 도감 선택" data-ko-aria="레시피 도감 선택" data-en-aria="Choose recipe sheet">
+            <button class="book-btn on" type="button" data-book="0" aria-pressed="true" data-ko="도감 ① (1~10)" data-en="Sheet ① (1–10)">도감 ① (1~10)</button>
+            <button class="book-btn" type="button" data-book="1" aria-pressed="false" data-ko="도감 ② (11~19)" data-en="Sheet ② (11–19)">도감 ② (11~19)</button>
+            <button class="book-btn" type="button" data-book="2" aria-pressed="false" data-ko="도감 ③ (20~29)" data-en="Sheet ③ (20–29)">도감 ③ (20~29)</button>
+          </div>
+
+          <div class="book-wrap" id="bookWrap">
+            <div class="book-view" id="bookView">
+              <img id="recImg" src="media/recipe1.jpg"
+                   alt="레시피 도감 1: 자동차·도로 (1~10번)"
+                   data-ko-alt="레시피 도감 1: 자동차·도로 (1~10번)"
+                   data-en-alt="Recipe sheet 1: Cars &amp; Roads (recipes 1–10)">
+            </div>
+            <button class="zoom-btn" id="zoomBtn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>
+              <span class="z-in" data-ko="확대" data-en="Zoom">확대</span>
+              <span class="z-out" data-ko="원래 크기" data-en="Fit width">원래 크기</span>
+            </button>
+          </div>
+          <p class="book-hint" data-ko="도감 이미지를 누르거나 오른쪽 위 버튼을 누르면 확대 / 원래 크기로 전환됩니다." data-en="Tap the sheet image or the top-right button to switch between zoomed and fit-to-width.">도감 이미지를 누르거나 오른쪽 위 버튼을 누르면 확대 / 원래 크기로 전환됩니다.</p>
+
+          <div class="search-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input id="recSearch" type="search" autocomplete="off"
+                   placeholder="레시피 이름이나 재료 검색 (예: 다이아몬드, 교차로)"
+                   data-ko-ph="레시피 이름이나 재료 검색 (예: 다이아몬드, 교차로)"
+                   data-en-ph="Search recipes or ingredients (e.g. diamond, intersection)"
+                   aria-label="레시피 검색" data-ko-aria="레시피 검색" data-en-aria="Search recipes">
+          </div>
+          <div class="chips" id="recChips" role="group" aria-label="레시피 카테고리" data-ko-aria="레시피 카테고리" data-en-aria="Recipe categories"></div>
+
+          <div class="rec-tools">
+            <span class="rec-count" id="recCount"></span>
+          </div>
+          <div class="rec-grid" id="recGrid"></div>
+        </div>
+      </section>
+
+      <!-- ===== 버전·다운로드 ===== -->
+      <section class="panel" id="panel-download" role="tabpanel" aria-labelledby="tab-download">
+        <div class="card">
+          <h2 class="h2" data-ko="버전 · 다운로드" data-en="Versions &amp; Downloads">버전 · 다운로드</h2>
+          <p class="sub" data-ko="실제 모드 파일을 이 브라우저에서 바로 내려받습니다. 각 버전의 최신 빌드(모두 29종 레시피 포함)입니다." data-en="The actual mod files download right from this browser. These are the latest builds of each version — all include the 29 recipes.">실제 모드 파일을 이 브라우저에서 바로 내려받습니다. 각 버전의 최신 빌드(모두 29종 레시피 포함)입니다.</p>
+        </div>
+        <div class="dl-list" id="dlList"></div>
+        <p class="dl-foot-note" data-ko="‘내 브라우저 다운로드 횟수’는 이 브라우저(localStorage)에만 저장되는 개인 카운트이며 실제 전체 다운로드 수가 아닙니다. 북마크도 이 브라우저에만 저장됩니다." data-en="The ‘downloads in this browser’ count is a personal count stored only in this browser (localStorage) — not the real total download count. Bookmarks are stored in this browser too.">‘내 브라우저 다운로드 횟수’는 이 브라우저(localStorage)에만 저장되는 개인 카운트이며 실제 전체 다운로드 수가 아닙니다. 북마크도 이 브라우저에만 저장됩니다.</p>
+      </section>
+
+      <!-- ===== 설치 가이드 ===== -->
+      <section class="panel" id="panel-guide" role="tabpanel" aria-labelledby="tab-guide">
+
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Android · Bedrock (.mcaddon)" data-en="Android · Bedrock (.mcaddon)">Android · Bedrock (.mcaddon)</h2>
+            <span class="g-badge">v1.0.5</span>
+          </div>
+          <p class="sub" data-ko="ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다." data-en="Open the file with a file manager like ZArchiver, import it into Minecraft, then activate the behavior and resource packs.">ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다.</p>
+          <ol class="steps">
+            <li data-html data-ko-html="<code>highway-car-bedrock.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>highway-car-bedrock.mcaddon</code> file."></li>
+            <li data-html data-ko-html="<b>ZArchiver</b>(또는 Files by Google)로 파일을 열고 앱 목록에서 <b>Minecraft</b>를 선택합니다." data-en-html="Open it with <b>ZArchiver</b> (or Files by Google) and choose <b>Minecraft</b> from the app list."></li>
+            <li data-html data-ko-html="마인크래프트를 실행해 <b>새 월드 만들기</b>(또는 기존 월드 편집)로 들어갑니다." data-en-html="Launch Minecraft and go to <b>Create New World</b> (or Edit an existing world)."></li>
+            <li data-html data-ko-html="<b>리소스 팩</b>과 <b>행동 팩</b>에서 <code>고속도로 &amp; 자동차</code>를 모두 활성화합니다." data-en-html="Activate both the <b>Resource Pack</b> and <b>Behavior Pack</b> named <code>Highway &amp; Car</code>."></li>
+          </ol>
+          <p class="g-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.2"/></svg>
+            <span data-ko="베드락은 R키 감지가 안 되어 사용 = 발사 / 웅크리기 + 사용 = 장전입니다. 탄약은 핫바 위 액션바에 표시됩니다." data-en="Bedrock cannot detect an R key: Use = fire, Sneak + Use = reload. Ammo is shown on the action bar above the hotbar.">베드락은 R키 감지가 안 되어 사용 = 발사 / 웅크리기 + 사용 = 장전입니다. 탄약은 핫바 위 액션바에 표시됩니다.</span>
+          </p>
+          <div class="video-frame vert" id="guideFrame">
+            <div class="poster-bg" style="background-image:url('media/thumb_mcaddon.jpg')" aria-hidden="true"></div>
+            <img class="poster-img" src="media/thumb_mcaddon.jpg"
+                 alt="베드락 .mcaddon 설치 방법 영상"
+                 data-ko-alt="베드락 .mcaddon 설치 방법 영상"
+                 data-en-alt="Bedrock .mcaddon install guide video">
+            <button class="play-btn" id="guidePlay" type="button"
+                    aria-label="설치 영상 보기" data-ko-aria="설치 영상 보기" data-en-aria="Play install video">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+          <div class="g-dl">
+            <button class="btn-outline" type="button" data-dl="bedrock">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko=".mcaddon 다운로드" data-en="Download .mcaddon">.mcaddon 다운로드</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Java 26.3 · Fabric (.jar)" data-en="Java 26.3 · Fabric (.jar)">Java 26.3 · Fabric (.jar)</h2>
+            <span class="g-badge gold">1.0.0</span>
+          </div>
+          <ol class="steps">
+            <li data-html data-ko-html="<b>Fabric 공식 설치 관리자</b>로 Minecraft 26.3 프로필을 만듭니다(Fabric Loader 0.20.1+)." data-en-html="Create a Minecraft 26.3 profile with the <b>official Fabric installer</b> (Fabric Loader 0.20.1+)."></li>
+            <li data-html data-ko-html="<b>Fabric API 0.170.0+26.3</b>을 내려받아 <code>.minecraft/mods</code> 폴더에 넣습니다." data-en-html="Download <b>Fabric API 0.170.0+26.3</b> and put it in the <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<code>highway-car-1.0.0.jar</code>를 같은 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-1.0.0.jar</code> into the same <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Fabric 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Fabric profile with <b>Java 25</b>."></li>
+          </ol>
+          <div class="g-dl">
+            <button class="btn-outline" type="button" data-dl="fabric">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko="Fabric .jar 다운로드" data-en="Download Fabric .jar">Fabric .jar 다운로드</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Java 26.3 · Forge (.jar)" data-en="Java 26.3 · Forge (.jar)">Java 26.3 · Forge (.jar)</h2>
+            <span class="g-badge gold">1.0.0</span>
+          </div>
+          <ol class="steps">
+            <li data-html data-ko-html="<b>Forge 26.3-66.1.13</b> 설치 관리자로 Minecraft 26.3 프로필을 만듭니다." data-en-html="Create a Minecraft 26.3 profile with the <b>Forge 26.3-66.1.13</b> installer."></li>
+            <li data-html data-ko-html="<code>highway-car-forge-1.0.0.jar</code>를 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-forge-1.0.0.jar</code> into the <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Forge 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Forge profile with <b>Java 25</b>."></li>
+            <li data-ko="Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다." data-en="Do not put the Fabric and Forge jars in the same mods folder — install only one.">Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다.</li>
+          </ol>
+          <div class="g-dl">
+            <button class="btn-outline" type="button" data-dl="forge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko="Forge .jar 다운로드" data-en="Download Forge .jar">Forge .jar 다운로드</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="조작법 요약" data-en="Controls Summary">조작법 요약</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-ko="동작" data-en="Action">동작</th>
+                  <th>Java (Fabric · Forge)</th>
+                  <th>Bedrock</th>
+                </tr>
+              </thead>
+              <tbody id="ctlBody"></tbody>
+            </table>
+          </div>
+          <p class="tbl-hint" data-ko="표는 좌우로 밀어서 볼 수 있습니다." data-en="Swipe the table sideways to see all columns.">표는 좌우로 밀어서 볼 수 있습니다.</p>
+          <p class="g-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.2"/></svg>
+            <span data-ko="세 버전 모두 헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트를 통과했습니다. 실제 인게임 렌더링(초록 미리보기 화면, 좌석 시점, 주행·조준 감각, 사운드)은 기기에서 확인이 필요합니다." data-en="All three versions passed block, item and recipe registration plus server tests on headless 26.3 servers. In-game rendering (green preview overlay, seat view, driving and aiming feel, sounds) still needs a check on your device.">세 버전 모두 헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트를 통과했습니다. 실제 인게임 렌더링(초록 미리보기 화면, 좌석 시점, 주행·조준 감각, 사운드)은 기기에서 확인이 필요합니다.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== 갤러리 ===== -->
+      <section class="panel" id="panel-gallery" role="tabpanel" aria-labelledby="tab-gallery">
+        <div class="card">
+          <h2 class="h2" data-ko="갤러리" data-en="Gallery">갤러리</h2>
+          <p class="sub" data-ko="모드 스크린샷과 클립 영상입니다. 항목을 누르면 크게 볼 수 있습니다." data-en="Mod screenshots and clip videos. Tap an item to view it larger.">모드 스크린샷과 클립 영상입니다. 항목을 누르면 크게 볼 수 있습니다.</p>
+          <div class="gal-grid" id="galGrid"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ============ 호환성 사이드바 ============ -->
+    <aside class="sidecol">
+      <div class="compat">
+        <h2 class="compat-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-ko="호환성" data-en="Compatibility">호환성</span>
+        </h2>
+        <div class="kv">
+          <span class="k" data-ko="지원 버전" data-en="Minecraft Version">지원 버전</span>
+          <span class="v">Minecraft 26.3</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="플랫폼" data-en="Mod Loaders">플랫폼</span>
+          <span class="v">Fabric / Forge / Bedrock Addon</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="최신 버전" data-en="Latest Version">최신 버전</span>
+          <span class="v">Fabric 1.0.0 · Forge 1.0.0 · Bedrock 1.0.5</span>
+        </div>
+        <div class="kv stack">
+          <span class="k" data-ko="포함 콘텐츠" data-en="Included Content">포함 콘텐츠</span>
+          <span class="v" data-ko="자동차 · 자전거 · 도로/교차로/다리 · 데저트 이글 · 테이블/계단 앉기 · 레시피 29종" data-en="Cars · Bicycle · Roads/Intersections/Bridges · Desert Eagle · Tables/Stair sitting · 29 recipes">자동차 · 자전거 · 도로/교차로/다리 · 데저트 이글 · 테이블/계단 앉기 · 레시피 29종</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="제작" data-en="Created by">제작</span>
+          <span class="v" data-ko="황선우 (NEVERSUB MOD)" data-en="Hwang Seon-woo (NEVERSUB MOD)">황선우 (NEVERSUB MOD)</span>
+        </div>
+
+        <div class="quick-title" data-ko="빠른 다운로드" data-en="QUICK DOWNLOAD">빠른 다운로드</div>
+        <div class="quick">
+          <button class="quick-btn" type="button" data-dl="fabric">
+            <span>Fabric .jar</span><span class="q-file">343 KB</span>
+          </button>
+          <button class="quick-btn" type="button" data-dl="forge">
+            <span>Forge .jar</span><span class="q-file">389 KB</span>
+          </button>
+          <button class="quick-btn" type="button" data-dl="bedrock">
+            <span>Bedrock .mcaddon</span><span class="q-file">446 KB</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-line"><b>NEVERSUB MOD</b> <span data-ko="· 제작 황선우 · Minecraft 26.3 자동차·고속도로 모드" data-en="· Created by Hwang Seon-woo · Car &amp; Highway mod for Minecraft 26.3">· 제작 황선우 · Minecraft 26.3 자동차·고속도로 모드</span></div>
+    <div data-ko="Minecraft는 Mojang Studios의 상표입니다." data-en="Minecraft is a trademark of Mojang Studios.">Minecraft는 Mojang Studios의 상표입니다.</div>
+  </div>
+</footer>
+
+<!-- ============ 라이트박스 모달 ============ -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="미디어 보기" data-ko-aria="미디어 보기" data-en-aria="Media viewer">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" id="modalClose" type="button" aria-label="닫기" data-ko-aria="닫기" data-en-aria="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-cap" id="modalCap"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 저장소 ---------- */
+  var LS = {
+    get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+    set: function(k, v){ try { localStorage.setItem(k, v); } catch(e){} },
+    del: function(k){ try { localStorage.removeItem(k); } catch(e){} }
+  };
+
+  /* ---------- 언어 상태 (기본 ko, 저장 키는 사용자가 바꿀 때만 기록) ---------- */
+  var LANG = 'ko';
+  (function(){
+    var saved = LS.get('nsm_lang');
+    if (saved === 'ko' || saved === 'en') LANG = saved;
+  })();
+
+  function L(obj){ return (obj && (obj[LANG] != null ? obj[LANG] : obj.ko)) || ''; }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+  function $(sel, root){ return (root || document).querySelector(sel); }
+  function $$(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  /* ---------- 정적 텍스트 번역 적용 ---------- */
+  function applyLang(lang){
+    LANG = lang;
+    document.documentElement.setAttribute('lang', lang);
+
+    $$('[data-ko],[data-ko-html]').forEach(function(el){
+      var html = el.hasAttribute('data-ko-html') || el.hasAttribute('data-en-html');
+      var v = lang === 'en'
+        ? (html ? el.getAttribute('data-en-html') : el.getAttribute('data-en'))
+        : (html ? el.getAttribute('data-ko-html') : el.getAttribute('data-ko'));
+      if (v == null) return;
+      if (html) el.innerHTML = v; else el.textContent = v;
+    });
+    ['ph', 'aria', 'alt'].forEach(function(kind){
+      $$('[data-ko-' + kind + ']').forEach(function(el){
+        var v = lang === 'en' ? el.getAttribute('data-en-' + kind) : el.getAttribute('data-ko-' + kind);
+        if (v == null) return;
+        if (kind === 'aria') el.setAttribute('aria-label', v);
+        else if (kind === 'alt') el.setAttribute('alt', v);
+        else el.setAttribute('placeholder', v);
+      });
+    });
+
+    $$('.lang-btn').forEach(function(b){
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+
+    /* 동적 영역 다시 그리기 */
+    renderRecipes();
+    renderDownloads();
+    renderControls();
+    renderGallery();
+    syncBookAlt();
+    updateAllBookmarkUI();
+    updateAllCountUI();
+    var cv = $('#modalCap');
+    if (!modal.hidden && lightboxIdx >= 0) {
+      cv.textContent = L(GALLERY[lightboxIdx].cap);
+    }
+  }
+
+  /* ==========================================================
+     레시피 29종 데이터 (다운로드 mc-all-recipes 1~3 이미지 · 레시피 JSON 기준)
+     ========================================================== */
+  var CATS = [
+    { id:'all',       ko:'전체',        en:'All' },
+    { id:'road',      ko:'도로·교차로', en:'Roads & Intersections' },
+    { id:'sidewalk',  ko:'다리·인도',   en:'Bridges & Sidewalks' },
+    { id:'vehicle',   ko:'차량·바퀴',   en:'Vehicles & Wheels' },
+    { id:'tool',      ko:'총기·도구',   en:'Weapons & Tools' },
+    { id:'furniture', ko:'가구',        en:'Furniture' }
+  ];
+
+  var RECIPES = [
+    { n:1, cat:'vehicle', cnt:{ko:'1개',en:'×1'}, name:{ko:'일반 자동차', en:'Car'},
+      ing:{ko:['2 유리판','4·6 피스톤','5 흰 양털','7·9 검은 양털'], en:['2 Glass Pane','4·6 Piston','5 White Wool','7·9 Black Wool']},
+      note:{ko:'4인승 · 1번 좌석 운전 · 분리 바퀴', en:'4 seats · seat 1 drives · separate wheels'} },
+    { n:2, cat:'vehicle', cnt:{ko:'1개',en:'×1'}, name:{ko:'업그레이드 차 (골드)', en:'Upgraded Car (Gold)'},
+      ing:{ko:['5 일반 자동차','나머지 8칸 금 주괴'], en:['5 Car','other 8 slots Gold Ingot']},
+      note:{ko:'총 8발 맞아야 바퀴 빠짐', en:'Takes 8 hits to knock a wheel off'} },
+    { n:3, cat:'vehicle', cnt:{ko:'1개',en:'×1'}, name:{ko:'슈퍼 차 (다이아)', en:'Super Car (Diamond)'},
+      ing:{ko:['5 업그레이드 차','나머지 8칸 다이아몬드'], en:['5 Upgraded Car','other 8 slots Diamond']},
+      note:{ko:'총 8발 맞아야 바퀴 빠짐 · 최고속', en:'Takes 8 hits to knock a wheel off · fastest'} },
+    { n:4, cat:'road', cnt:{ko:'8개',en:'×8'}, name:{ko:'일반 도로 (고속도로)', en:'Highway Road'},
+      ing:{ko:['1·3·7·9 흰 양털','2·8 노랑 양털','4·5·6 검은 양털'], en:['1·3·7·9 White Wool','2·8 Yellow Wool','4·5·6 Black Wool']},
+      note:{ko:'설치 시 주변 정리 · 산 터널+조명', en:'Clears surroundings on placement · tunnel + lights through mountains'} },
+    { n:5, cat:'road', cnt:{ko:'1개',en:'×1'}, name:{ko:'경사 고속도로', en:'Slope Highway'},
+      ing:{ko:['4·6·7·9 막대기','5 일반 도로'], en:['4·6·7·9 Stick','5 Highway Road']},
+      note:{ko:'오르막/내리막 대각선 고속도로', en:'Diagonal uphill/downhill highway'} },
+    { n:6, cat:'road', cnt:{ko:'1개',en:'×1'}, name:{ko:'좌회전 고속도로', en:'Left-Turn Highway'},
+      ing:{ko:['5 일반 도로','6 철 주괴'], en:['5 Highway Road','6 Iron Ingot']},
+      note:{ko:'왼쪽으로 꺾이는 고속도로', en:'Highway that turns left'} },
+    { n:7, cat:'road', cnt:{ko:'1개',en:'×1'}, name:{ko:'우회전 고속도로', en:'Right-Turn Highway'},
+      ing:{ko:['4 철 주괴','5 일반 도로'], en:['4 Iron Ingot','5 Highway Road']},
+      note:{ko:'오른쪽으로 꺾이는 고속도로', en:'Highway that turns right'} },
+    { n:8, cat:'road', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'2차선 도로', en:'2-Lane Road'},
+      ing:{ko:['4·6 일반 도로'], en:['4·6 Highway Road']},
+      note:{ko:'1→2차선 경계: 비스듬한 연결부 · 초록 미리보기 · 터널+조명', en:'Diagonal 1→2 lane taper · green preview · tunnel + lights'} },
+    { n:9, cat:'road', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'큰 도로 (4차선)', en:'Wide Road (4-Lane)'},
+      ing:{ko:['2·5·8 노란 양털','4·6 일반 도로','1·3·7·9 비움'], en:['2·5·8 Yellow Wool','4·6 Highway Road','1·3·7·9 empty']},
+      note:{ko:'노랑 2줄 중앙선(넘기 불가) · 옆 1·2차선 합류 좌회전 유도선', en:'Double yellow center line (cannot cross) · side-merge left-turn guide lines'} },
+    { n:10, cat:'road', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'4차선 교차로 (사거리)', en:'4-Lane Intersection'},
+      ing:{ko:['2·4·6·8 큰 도로','5 검은 양털','1·3·7·9 비움'], en:['2·4·6·8 Wide Road','5 Black Wool','1·3·7·9 empty']},
+      note:{ko:'큰 도로와만 연결 · 흰 선 자동 변형 · 반석네거리 스타일 곡선 유도선', en:'Connects to wide roads only · white lines auto-adjust · curved guide lines'} },
+    { n:11, cat:'road', cnt:{ko:'8개',en:'×8'}, tag:'new', name:{ko:'횡단보도 (자전거도로 포함)', en:'Crosswalk (with Bike Lane)'},
+      ing:{ko:['1·2·6·7·8 흰 양털','3·9 빨강 양털','4·5 검은 양털'], en:['1·2·6·7·8 White Wool','3·9 Red Wool','4·5 Black Wool']},
+      note:{ko:'※ 도로 위에만 설치 가능! · 왼쪽 흰 지브라 / 오른쪽 빨간 자전거도로', en:'Road surface only! · white zebra left / red bike lane right'} },
+    { n:12, cat:'sidewalk', cnt:{ko:'8개',en:'×8'}, name:{ko:'인도', en:'Sidewalk'},
+      ing:{ko:['1·2·4·5·7·8 벽돌 블록','3·6·9 비움'], en:['1·2·4·5·7·8 Bricks','3·6·9 empty']},
+      note:{ko:'마크 일반 벽돌 블록 사용', en:'Uses vanilla Brick blocks'} },
+    { n:13, cat:'sidewalk', cnt:{ko:'8개',en:'×8'}, tag:'new', name:{ko:'인도용 자전거도로', en:'Sidewalk Bike Lane'},
+      ing:{ko:['1·4·7 벽돌 블록','2·3·5·6·8·9 검은 양털'], en:['1·4·7 Bricks','2·3·5·6·8·9 Black Wool']},
+      note:{ko:'※ 횡단보도와 자동 연결 · 항상 인도 오른쪽', en:'Auto-connects to crosswalks · always on the sidewalk’s right'} },
+    { n:14, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'브릿지 (섬↔육지 다리)', en:'Bridge (Island ↔ Land)'},
+      ing:{ko:['1·3·7·9 막대기','4·5·6 밀랍칠한 구리 블록','2·8 비움'], en:['1·3·7·9 Stick','4·5·6 Waxed Copper Block','2·8 empty']},
+      note:{ko:'물 위 상판+난간+바닥 교각 자동', en:'Deck, railings and seabed pillars build automatically over water'} },
+    { n:15, cat:'tool', cnt:{ko:'1개',en:'×1'}, name:{ko:'망치', en:'Hammer'},
+      ing:{ko:['1·2·3 철 주괴','5·8 막대기'], en:['1·2·3 Iron Ingot','5·8 Stick']},
+      note:{ko:'차 2대 때리면 바퀴 4개 획득 · 바퀴 4개로 상호작용하면 차 복구', en:'Hit 2 cars to get 4 wheels · interact a car with 4 wheels to repair it'} },
+    { n:16, cat:'vehicle', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'고퀄 바퀴', en:'Premium Wheel'},
+      ing:{ko:['2·4·6·8 검은 양털','5 흰 양털','1·3·7·9 비움'], en:['2·4·6·8 Black Wool','5 White Wool','1·3·7·9 empty']},
+      note:{ko:'차 수리(4개) · 자전거 재료(2개)', en:'Car repair (4) · bicycle material (2)'} },
+    { n:17, cat:'vehicle', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'자전거 (1인승)', en:'Bicycle (1 seat)'},
+      ing:{ko:['3 슬라임 볼','4·5·6 철 주괴','7·9 바퀴'], en:['3 Slime Ball','4·5·6 Iron Ingot','7·9 Wheel']},
+      note:{ko:'분리된 앞·뒤 바퀴 3D 모델', en:'Separate front & rear 3D wheel models'} },
+    { n:18, cat:'tool', cnt:{ko:'32발',en:'×32'}, name:{ko:'고퀄 총알', en:'Premium Bullet'},
+      ing:{ko:['2·8 돼지고기','4·6 소고기','5 돌 버튼','1·3·7·9 비움'], en:['2·8 Porkchop','4·6 Beef','5 Stone Button','1·3·7·9 empty']},
+      note:{ko:'1회 조합 = 32발', en:'One craft = 32 rounds'} },
+    { n:19, cat:'tool', cnt:{ko:'1개',en:'×1'}, name:{ko:'데저트 이글 (골드)', en:'Desert Eagle (Gold)'},
+      ing:{ko:['1·2·4·7 금 주괴','3 검은 양털','5 빨강 양털','6·8·9 비움'], en:['1·2·4·7 Gold Ingot','3 Black Wool','5 Red Wool','6·8·9 empty']},
+      note:{ko:'일반차 4발 / 업그레이드·슈퍼차 8발', en:'Car 4 hits / Upgraded & Super Car 8 hits'} },
+    { n:20, cat:'road', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'2차선 교차로 (사거리)', en:'2-Lane Intersection'},
+      ing:{ko:['2·4·6·8 2차선 도로','5 검은 양털','1·3·7·9 비움'], en:['2·4·6·8 2-Lane Road','5 Black Wool','1·3·7·9 empty']},
+      note:{ko:'※ 2차선과만 연결 · 위에 회전교차로 설치 가능 · 초록 미리보기', en:'Connects to 2-lane roads only · roundabout can sit on top · green preview'} },
+    { n:21, cat:'road', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'회전교차로', en:'Roundabout'},
+      ing:{ko:['2·4·6·8 막대기','5 2차선 도로','1·3·7·9 비움'], en:['2·4·6·8 Stick','5 2-Lane Road','1·3·7·9 empty']},
+      note:{ko:'※ 2차선 교차로 위 · 원형 회전 차선 + 중앙 교통섬', en:'Sits on a 2-lane intersection · circular lane + center island'} },
+    { n:22, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'unsh', name:{ko:'경사진 인도', en:'Sloped Sidewalk'},
+      ing:{ko:['인도 1개','막대기 1개 (조합대 위치 무관)'], en:['1 Sidewalk','1 Stick (any crafting slot)']},
+      note:{ko:'오르막/내리막 경사 인도 · 장애물 자동 제거', en:'Uphill/downhill sloped sidewalk · auto-clears obstacles'} },
+    { n:23, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'unsh', name:{ko:'경사진 인도용 자전거도로', en:'Sloped Sidewalk Bike Lane'},
+      ing:{ko:['인도용 자전거도로 1개','막대기 1개 (조합대 위치 무관)'], en:['1 Sidewalk Bike Lane','1 Stick (any crafting slot)']},
+      note:{ko:'자전거도로 항상 인도 오른쪽 유지', en:'Bike lane always stays on the sidewalk’s right'} },
+    { n:24, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'좌회전 인도', en:'Sidewalk Left Turn'},
+      ing:{ko:['왼쪽: 철 주괴','오른쪽: 인도'], en:['Left: Iron Ingot','Right: Sidewalk']},
+      note:{ko:'왼쪽으로 꺾이는 인도 · 초록 미리보기', en:'Sidewalk that turns left · green preview'} },
+    { n:25, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'우회전 인도', en:'Sidewalk Right Turn'},
+      ing:{ko:['왼쪽: 인도','오른쪽: 철 주괴'], en:['Left: Sidewalk','Right: Iron Ingot']},
+      note:{ko:'오른쪽으로 꺾이는 인도 · 초록 미리보기', en:'Sidewalk that turns right · green preview'} },
+    { n:26, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'좌회전 인도용 자전거도로', en:'Sidewalk Bike Lane Left Turn'},
+      ing:{ko:['왼쪽: 철 주괴','오른쪽: 자전거 인도'], en:['Left: Iron Ingot','Right: Sidewalk Bike Lane']},
+      note:{ko:'자전거도로 오른쪽 유지 · 장애물 자동 제거', en:'Keeps bike lane on the right · auto-clears obstacles'} },
+    { n:27, cat:'sidewalk', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'우회전 인도용 자전거도로', en:'Sidewalk Bike Lane Right Turn'},
+      ing:{ko:['왼쪽: 자전거 인도','오른쪽: 철 주괴'], en:['Left: Sidewalk Bike Lane','Right: Iron Ingot']},
+      note:{ko:'자전거도로 오른쪽 유지 · 장애물 자동 제거', en:'Keeps bike lane on the right · auto-clears obstacles'} },
+    { n:28, cat:'furniture', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'작은 테이블', en:'Small Table'},
+      ing:{ko:['1·2·3 나무 판자','4·6·7·9 막대기','5·8 비움'], en:['1·2·3 Planks','4·6·7·9 Stick','5·8 empty']},
+      note:{ko:'계단 앉기 시점에 맞춘 높이', en:'Height matched to the stair-sitting view'} },
+    { n:29, cat:'furniture', cnt:{ko:'1개',en:'×1'}, tag:'new', name:{ko:'큰 테이블', en:'Large Table'},
+      ing:{ko:['1~6 나무 판자','7·9 막대기','8 비움'], en:['1–6 Planks','7·9 Stick','8 empty']},
+      note:{ko:'계단 앉기 시점에 맞춘 높이 · 넓은 상판', en:'Height matched to the stair-sitting view · wide top'} }
+  ];
+
+  var BOOKS = [
+    { src:'media/recipe1.jpg', alt:{ ko:'레시피 도감 1: 자동차·도로 (1~10번)', en:'Recipe sheet 1: Cars & Roads (recipes 1–10)' } },
+    { src:'media/recipe2.jpg', alt:{ ko:'레시피 도감 2: 횡단보도·인도·다리·탈것·데저트 이글 (11~19번)', en:'Recipe sheet 2: Crosswalk, Sidewalks, Bridge, Vehicles & Desert Eagle (recipes 11–19)' } },
+    { src:'media/recipe3.jpg', alt:{ ko:'레시피 도감 3: 교차로·회전교차로·인도·테이블 (20~29번)', en:'Recipe sheet 3: Intersections, Roundabout, Sidewalks & Tables (recipes 20–29)' } }
+  ];
+  var bookIdx = 0;
+  var RECIPE_STATE = { cat: 'all', q: '' };
+
+  function syncBookAlt(){
+    var img = $('#recImg');
+    if (img) img.setAttribute('alt', L(BOOKS[bookIdx].alt));
+  }
+  function showBook(i){
+    bookIdx = i;
+    var img = $('#recImg');
+    img.src = BOOKS[i].src;
+    syncBookAlt();
+    var wrap = $('#bookWrap');
+    wrap.classList.remove('zoomed');
+    var bv = $('#bookView');
+    bv.scrollTop = 0; bv.scrollLeft = 0;
+    $$('.book-btn').forEach(function(b){
+      var on = Number(b.getAttribute('data-book')) === i;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  function toggleZoom(){ $('#bookWrap').classList.toggle('zoomed'); }
+
+  function renderChips(){
+    var box = $('#recChips');
+    if (!box) return;
+    box.innerHTML = CATS.map(function(c){
+      return '<button class="chip' + (RECIPE_STATE.cat === c.id ? ' on' : '') + '" type="button" data-cat="' + c.id + '" aria-pressed="' + (RECIPE_STATE.cat === c.id ? 'true' : 'false') + '">' + esc(L(c)) + '</button>';
+    }).join('');
+  }
+
+  function filteredRecipes(){
+    var q = RECIPE_STATE.q.trim().toLowerCase();
+    var tokens = q ? q.split(/\s+/) : [];
+    return RECIPES.filter(function(r){
+      if (RECIPE_STATE.cat !== 'all' && r.cat !== RECIPE_STATE.cat) return false;
+      if (!tokens.length) return true;
+      var hay = [String(r.n), r.name.ko, r.name.en, r.ing.ko.join(' '), r.ing.en.join(' '), r.note.ko, r.note.en].join(' ').toLowerCase();
+      return tokens.every(function(t){ return hay.indexOf(t) >= 0; });
+    });
+  }
+
+  function renderRecipes(){
+    renderChips();
+    var list = filteredRecipes();
+    var grid = $('#recGrid');
+    var cnt = $('#recCount');
+    if (!grid) return;
+    if (cnt) {
+      cnt.textContent = LANG === 'ko'
+        ? (list.length + '종 표시 · 총 29종')
+        : (list.length + ' of 29 recipes shown');
+    }
+    if (!list.length) {
+      grid.innerHTML = '<div class="rec-empty">' + esc(L({
+        ko:'검색 결과가 없습니다. 다른 검색어나 카테고리를 선택해 보세요.',
+        en:'No recipes found. Try another search term or category.'
+      })) + '</div>';
+      return;
+    }
+    grid.innerHTML = list.map(function(r){
+      var tags = '';
+      if (r.tag === 'new') tags += '<span class="rtag new">' + esc(LANG === 'ko' ? '신규' : 'NEW') + '</span>';
+      if (r.tag === 'unsh') tags += '<span class="rtag unsh">' + esc(LANG === 'ko' ? '위치 무관' : 'Shapeless') + '</span>';
+      var ings = r.ing[LANG].map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('');
+      return '<article class="rec" data-n="' + r.n + '">' +
+        '<div class="rec-top">' +
+          '<span class="rec-no">' + (r.n < 10 ? '0' : '') + r.n + '</span>' +
+          '<h3 class="rec-name">' + esc(r.name[LANG]) + '</h3>' +
+          '<span class="rec-cnt">' + esc(r.cnt[LANG]) + '</span>' +
+        '</div>' +
+        (tags ? '<div class="rec-tags">' + tags + '</div>' : '') +
+        '<ul class="ing">' + ings + '</ul>' +
+        '<p class="rec-note">' + esc(r.note[LANG]) + '</p>' +
+      '</article>';
+    }).join('');
+  }
+
+  /* ==========================================================
+     다운로드 3종
+     ========================================================== */
+  var DOWNLOADS = [
+    {
+      key:'fabric', title:'Fabric', pill:{ ko:'Java 26.3', en:'Java 26.3' }, pillGold:false,
+      file:'highway-car-1.0.0.jar', bytes:351240, sizeLabel:'343 KB', version:'1.0.0',
+      req:'Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25',
+      changes:{
+        ko:['29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
+            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호)',
+            '모든 계단 앉기(투명 좌석 엔티티) · 작은/큰 테이블(상판 13px)',
+            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 고퀄 바퀴·자전거·데저트 이글'],
+        en:['29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
+            'Green placement preview · auto-clears obstacles (keeps existing roads)',
+            'Sit on any stairs (invisible seat entity) · small/large tables (13px top)',
+            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · premium wheel, bicycle, Desert Eagle']
+      },
+      warn:{
+        ko:'헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
+        en:'Passed block, item and recipe registration and server tests on headless 26.3 servers. In-game rendering, aiming and driving feel still need a check on your device.'
+      }
+    },
+    {
+      key:'forge', title:'Forge', pill:{ ko:'Java 26.3', en:'Java 26.3' }, pillGold:false,
+      file:'highway-car-forge-1.0.0.jar', bytes:398320, sizeLabel:'389 KB', version:'1.0.0',
+      req:'Forge 26.3-66.1.13 · Java 25',
+      changes:{
+        ko:['29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
+            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호)',
+            '모든 계단 앉기(투명 좌석 엔티티) · 작은/큰 테이블(상판 13px)',
+            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 고퀄 바퀴·자전거·데저트 이글'],
+        en:['29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
+            'Green placement preview · auto-clears obstacles (keeps existing roads)',
+            'Sit on any stairs (invisible seat entity) · small/large tables (13px top)',
+            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · premium wheel, bicycle, Desert Eagle']
+      },
+      warn:{
+        ko:'헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트(하네스 200/200, RCON 24/24)를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
+        en:'Passed block, item and recipe registration and server tests on headless 26.3 servers (harness 200/200, RCON 24/24). In-game rendering, aiming and driving feel still need a check on your device.'
+      }
+    },
+    {
+      key:'bedrock', title:'Bedrock Addon', pill:{ ko:'v1.0.5', en:'v1.0.5' }, pillGold:true,
+      file:'highway-car-bedrock.mcaddon', bytes:456442, sizeLabel:'446 KB', version:'1.0.5',
+      req:'Minecraft 26.3 (Bedrock) · @minecraft/server 2.0.0',
+      changes:{
+        ko:['34개 블록 · 8개 아이템 · 8개 엔티티 · 29종 레시피(도형 27 + 무형 2)',
+            '초록 미리보기 · 설치형 장애물 자동 제거 · 넘기 불가 중앙선',
+            '모든 계단 앉기(투명 좌석 엔티티 hw:seat) · 작은/큰 테이블(상판 13px)',
+            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 데저트 이글·고퀄 바퀴·자전거'],
+        en:['34 blocks · 8 items · 8 entities · 29 recipes (27 shaped + 2 shapeless)',
+            'Green placement preview · auto-clears obstacles · uncrossable center line',
+            'Sit on any stairs (invisible seat entity hw:seat) · small/large tables (13px top)',
+            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · Desert Eagle, premium wheel, bicycle']
+      },
+      warn:{
+        ko:'베드락은 R키 감지를 지원하지 않아 사용 = 발사, 웅크리기 + 사용 = 장전입니다. 탄약은 핫바 위 액션바에 표시됩니다. 정적·ZIP·스크립트 구문 검증을 통과했고 실제 인게임 실행은 기기에서 확인이 필요합니다.',
+        en:'Bedrock cannot detect an R key, so Use = fire and Sneak + Use = reload. Ammo shows on the action bar above the hotbar. Static, ZIP and script syntax checks pass; in-game play still needs a check on your device.'
+      }
+    }
+  ];
+  var DL_BY_KEY = {};
+  DOWNLOADS.forEach(function(d){ DL_BY_KEY[d.key] = d; });
+
+  var ICON_JAVA = '<svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M15 4v3h3"/><path d="M9 12h6M9 15.5h6"/></svg>';
+  var ICON_BEDROCK = '<svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>';
+  var ICON_WARN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.2"/></svg>';
+  var ICON_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
+  var ICON_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>';
+
+  function getCount(key){
+    var n = parseInt(LS.get('nsm_dl_' + key) || '0', 10);
+    return isNaN(n) ? 0 : n;
+  }
+  function isBookmarked(key){ return LS.get('nsm_bm_' + key) === '1'; }
+
+  function renderDownloads(){
+    var box = $('#dlList');
+    if (!box) return;
+    box.innerHTML = DOWNLOADS.map(function(d){
+      var bm = isBookmarked(d.key);
+      var changes = d.changes[LANG].map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('');
+      var cnt = getCount(d.key);
+      var countText = LANG === 'ko' ? ('내 브라우저 다운로드 ' + cnt + '회') : (cnt + (cnt === 1 ? ' download in this browser' : ' downloads in this browser'));
+      return '<article class="dl-card" data-plat="' + d.key + '">' +
+        '<div class="dl-top">' +
+          (d.key === 'bedrock' ? ICON_BEDROCK : ICON_JAVA) +
+          '<div class="dl-head">' +
+            '<h3 class="dl-title">' + esc(d.title) +
+              '<span class="plat-pill' + (d.pillGold ? ' gold' : '') + '">' + esc(L(d.pill)) + '</span>' +
+            '</h3>' +
+            '<p class="dl-meta">' + esc(d.file) + ' · ' + esc(d.sizeLabel) + ' (' + d.bytes.toLocaleString('en-US') + ' bytes) · ' + esc(LANG === 'ko' ? ('버전 ' + d.version) : ('Version ' + d.version)) + '</p>' +
+          '</div>' +
+          '<button class="bm-btn' + (bm ? ' on' : '') + '" type="button" data-bm="' + d.key + '" aria-pressed="' + (bm ? 'true' : 'false') + '" aria-label="' + esc(L({ko:'북마크', en:'Bookmark'})) + '">' +
+            ICON_STAR + '<span>' + esc(bm ? L({ko:'북마크됨', en:'Bookmarked'}) : L({ko:'북마크', en:'Bookmark'})) + '</span>' +
+          '</button>' +
+        '</div>' +
+        '<p class="dl-req">' + esc(d.req) + '</p>' +
+        '<div class="dl-changes">' +
+          '<h4>' + esc(L({ko:'주요 변경사항', en:'What’s included'})) + '</h4>' +
+          '<ul>' + changes + '</ul>' +
+        '</div>' +
+        '<div class="dl-warn">' + ICON_WARN + '<p>' + esc(d.warn[LANG]) + '</p></div>' +
+        '<div class="dl-actions">' +
+          '<button class="btn-green" type="button" data-dl="' + d.key + '">' + ICON_DL +
+            '<span>' + esc(L({ko:'다운로드', en:'Download'})) + ' · ' + esc(d.sizeLabel) + '</span>' +
+          '</button>' +
+          '<span class="dl-count" data-count="' + d.key + '">' + esc(countText) + '</span>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function updateAllCountUI(){
+    DOWNLOADS.forEach(function(d){
+      var cnt = getCount(d.key);
+      var countText = LANG === 'ko' ? ('내 브라우저 다운로드 ' + cnt + '회') : (cnt + (cnt === 1 ? ' download in this browser' : ' downloads in this browser'));
+      $$('[data-count="' + d.key + '"]').forEach(function(el){ el.textContent = countText; });
+    });
+  }
+  function updateAllBookmarkUI(){
+    DOWNLOADS.forEach(function(d){
+      var bm = isBookmarked(d.key);
+      $$('[data-bm="' + d.key + '"]').forEach(function(b){
+        b.classList.toggle('on', bm);
+        b.setAttribute('aria-pressed', bm ? 'true' : 'false');
+        b.setAttribute('aria-label', L({ko:'북마크', en:'Bookmark'}));
+        var sp = b.querySelector('span');
+        if (sp) sp.textContent = bm ? L({ko:'북마크됨', en:'Bookmarked'}) : L({ko:'북마크', en:'Bookmark'});
+      });
+    });
+  }
+  function toggleBookmark(key){
+    if (!DL_BY_KEY[key]) return;
+    var on = !isBookmarked(key);
+    if (on) LS.set('nsm_bm_' + key, '1'); else LS.del('nsm_bm_' + key);
+    updateAllBookmarkUI();
+    toast(on ? L({ko:'북마크에 추가했어요', en:'Bookmarked'}) : L({ko:'북마크를 해제했어요', en:'Bookmark removed'}));
+  }
+
+  /* ---------- base64 → Blob URL ---------- */
+  function b64ToBlobUrl(b64, mime){
+    var bin = atob(b64);
+    var len = bin.length;
+    var bytes = new Uint8Array(len);
+    for (var i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes], { type: mime || 'application/octet-stream' }));
+  }
+
+  /* ---------- 실제 파일 다운로드 ---------- */
+  var DL_URLS = {};
+  var DL_WAIT = {};
+  function ensureDl(key, cb){
+    if (DL_URLS[key]) { cb(DL_URLS[key]); return; }
+    if (window.__NSM_DL && window.__NSM_DL[key]) {
+      try {
+        DL_URLS[key] = b64ToBlobUrl(window.__NSM_DL[key], key === 'bedrock' ? 'application/zip' : 'application/java-archive');
+        cb(DL_URLS[key]);
+      } catch (e) { cb(null); }
+      return;
+    }
+    if (DL_WAIT[key]) { DL_WAIT[key].push(cb); return; }
+    DL_WAIT[key] = [cb];
+    var s = document.createElement('script');
+    s.src = 'media/dl_' + key + '.js';
+    s.async = true;
+    s.onload = function(){
+      var q = DL_WAIT[key] || []; delete DL_WAIT[key];
+      var url = null;
+      if (window.__NSM_DL && window.__NSM_DL[key]) {
+        try {
+          url = b64ToBlobUrl(window.__NSM_DL[key], key === 'bedrock' ? 'application/zip' : 'application/java-archive');
+          DL_URLS[key] = url;
+        } catch (e) { url = null; }
+      }
+      q.forEach(function(f){ try { f(url); } catch (e) {} });
+    };
+    s.onerror = function(){
+      var q = DL_WAIT[key] || []; delete DL_WAIT[key];
+      q.forEach(function(f){ try { f(null); } catch (e) {} });
+    };
+    document.head.appendChild(s);
+  }
+  function preloadDownloads(){
+    ['fabric', 'forge', 'bedrock'].forEach(function(k){ ensureDl(k, function(){}); });
+  }
+  function startDownload(key){
+    var d = DL_BY_KEY[key];
+    if (!d) return;
+    ensureDl(key, function(url){
+      if (!url) {
+        toast(L({ko:'파일을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', en:'Could not load the file. Please try again.'}));
+        return;
+      }
+      try {
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = d.file;
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        var n = getCount(key) + 1;
+        LS.set('nsm_dl_' + key, String(n));
+        updateAllCountUI();
+        toast(LANG === 'ko' ? (d.file + ' 다운로드를 시작했어요') : ('Downloading ' + d.file));
+      } catch (e) {
+        toast(L({ko:'다운로드를 시작하지 못했어요. 다시 시도해 주세요.', en:'Could not start the download. Please try again.'}));
+      }
+    });
+  }
+
+  /* ==========================================================
+     조작법 표 · 갤러리
+     ========================================================== */
+  var GUIDE_ROWS = [
+    { a:{ko:'자동차 운전', en:'Driving a car'}, j:{ko:'자동차 설치 후 탑승, 1번 좌석에서 운전 (4인승)', en:'Place a car, ride in seat 1 to drive (4-seater)'}, b:{ko:'동일', en:'Same'} },
+    { a:{ko:'자전거', en:'Bicycle'}, j:{ko:'1인승, 분리된 앞·뒤 바퀴 3D 모델', en:'1 seat, separate front & rear 3D wheels'}, b:{ko:'동일', en:'Same'} },
+    { a:{ko:'데저트 이글 발사', en:'Desert Eagle — fire'}, j:{ko:'조준 후 좌클릭', en:'Aim and left-click'}, b:{ko:'사용', en:'Use'} },
+    { a:{ko:'데저트 이글 장전', en:'Desert Eagle — reload'}, j:{ko:'R 키', en:'R key'}, b:{ko:'웅크리기 + 사용', en:'Sneak + Use'} },
+    { a:{ko:'차에서 내리기', en:'Exit a vehicle'}, j:{ko:'웅크리기 (Shift)', en:'Sneak (Shift)'}, b:{ko:'웅크리기', en:'Sneak'} },
+    { a:{ko:'망치 · 바퀴 분리/복구', en:'Hammer · wheel detach & repair'}, j:{ko:'망치로 차 2대를 때려 바퀴 4개 획득 → 바퀴 4개로 차에 상호작용해 복구', en:'Hit 2 cars with the hammer to get 4 wheels → interact a car with 4 wheels to repair'}, b:{ko:'동일', en:'Same'} },
+    { a:{ko:'계단 앉기', en:'Sit on stairs'}, j:{ko:'모든 계단을 맨손 우클릭해 앉기, 웅크리기로 일어서기', en:'Right-click any stairs with an empty hand to sit; sneak to stand'}, b:{ko:'모든 계단을 맨손으로 사용해 앉기, 웅크리기로 일어서기', en:'Use any stairs with an empty hand to sit; sneak to stand'} },
+    { a:{ko:'고속도로 시공', en:'Building highways'}, j:{ko:'시공기를 들고 초록 미리보기를 확인한 뒤 설치', en:'Hold a builder, check the green preview, then place'}, b:{ko:'동일', en:'Same'} }
+  ];
+  function renderControls(){
+    var tb = $('#ctlBody');
+    if (!tb) return;
+    tb.innerHTML = GUIDE_ROWS.map(function(r){
+      return '<tr><td>' + esc(L(r.a)) + '</td><td>' + esc(L(r.j)) + '</td><td>' + esc(L(r.b)) + '</td></tr>';
+    }).join('');
+  }
+
+  var GALLERY = [
+    { type:'image', src:'media/car_mod_poster.jpg', cap:{ko:'CAR MOD 공식 포스터', en:'Official CAR MOD poster'} },
+    { type:'image', src:'media/green.jpg', cap:{ko:'초록 미리보기 & 4인승 자동차', en:'Green preview & 4-seater cars'} },
+    { type:'image', src:'media/placed.jpg', cap:{ko:'고속도로 설치 미리보기', en:'Highway placement preview'} },
+    { type:'image', src:'media/turns.jpg', cap:{ko:'회전 고속도로 미리보기', en:'Turning highway preview'} },
+    { type:'video', vkey:'trailer', thumb:'media/thumb_trailer.jpg', dur:'0:51', cap:{ko:'공식 트레일러 — CAR MOD 최종 감독판', en:'Official trailer — CAR MOD final director’s cut'} },
+    { type:'video', vkey:'tunnel', thumb:'media/thumb_tunnel.jpg', dur:'0:15', cap:{ko:'터널 고속도로 & 경사로 주행', en:'Tunnel highway & slope driving'} },
+    { type:'video', vkey:'valley', thumb:'media/thumb_valley.jpg', dur:'0:08', cap:{ko:'빈 땅에 도로·회전교차로·현수교 설치', en:'Placing roads, roundabout & bridge on empty land'} },
+    { type:'video', vkey:'bridge', thumb:'media/thumb_bridge.jpg', dur:'0:08', cap:{ko:'바다 위 다리에서 데저트 이글 → 자전거 도주', en:'Desert Eagle on a sea bridge → bicycle escape'} },
+    { type:'video', vkey:'deagle', thumb:'media/thumb_deagle.jpg', dur:'0:10', cap:{ko:'데저트 이글로 타이어 터뜨리기', en:'Popping tires with the Desert Eagle'} },
+    { type:'video', vkey:'blocks', thumb:'media/thumb_blocks.jpg', dur:'0:12', cap:{ko:'29종 블록 설치 모아보기', en:'All 29 block placements'} },
+    { type:'video', vkey:'mcaddon', thumb:'media/thumb_mcaddon.jpg', dur:'0:09', cap:{ko:'베드락 .mcaddon 설치 방법 (ZArchiver)', en:'Installing the Bedrock .mcaddon (ZArchiver)'} }
+  ];
+  var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  function renderGallery(){
+    var grid = $('#galGrid');
+    if (!grid) return;
+    grid.innerHTML = GALLERY.map(function(it, i){
+      var cap = esc(L(it.cap));
+      return '<button class="gal-item" type="button" data-gal="' + i + '" aria-label="' + cap + '">' +
+        '<span class="gal-thumb">' +
+          '<img src="' + (it.thumb || it.src) + '" alt="" loading="lazy">' +
+          (it.type === 'video' ? '<span class="gal-play">' + ICON_PLAY + '</span><span class="gal-dur">' + esc(it.dur) + '</span>' : '') +
+        '</span>' +
+        '<span class="gal-cap">' + cap + '</span>' +
+      '</button>';
+    }).join('');
+  }
+
+  /* ==========================================================
+     영상 로더 (lazy: media/v_<key>.js → window.__YT_MEDIA)
+     ========================================================== */
+  var VURL = {};
+  var VWAIT = {};
+  function loadMediaScript(vkey, cb){
+    if (window.__YT_MEDIA && window.__YT_MEDIA[vkey]) { cb(true); return; }
+    if (VWAIT[vkey]) { VWAIT[vkey].push(cb); return; }
+    VWAIT[vkey] = [cb];
+    var s = document.createElement('script');
+    s.src = 'media/v_' + vkey + '.js';
+    s.async = true;
+    s.onload = function(){
+      var q = VWAIT[vkey] || []; delete VWAIT[vkey];
+      var ok = !!(window.__YT_MEDIA && window.__YT_MEDIA[vkey]);
+      q.forEach(function(f){ try { f(ok); } catch (e) {} });
+    };
+    s.onerror = function(){
+      var q = VWAIT[vkey] || []; delete VWAIT[vkey];
+      q.forEach(function(f){ try { f(false); } catch (e) {} });
+    };
+    document.head.appendChild(s);
+  }
+  function getVideoUrl(vkey, cb){
+    if (VURL[vkey]) { cb(VURL[vkey]); return; }
+    loadMediaScript(vkey, function(ok){
+      if (!ok) { cb(null); return; }
+      try {
+        VURL[vkey] = b64ToBlobUrl(window.__YT_MEDIA[vkey], 'video/mp4');
+        cb(VURL[vkey]);
+      } catch (e) { cb(null); }
+    });
+  }
+
+  function showFrameLoading(frame){
+    var ov = document.createElement('div');
+    ov.className = 'video-loading';
+    ov.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>' + esc(L({ko:'영상 불러오는 중…', en:'Loading video…'})) + '</span>';
+    frame.appendChild(ov);
+    return ov;
+  }
+  function mountVideo(frame, url, poster){
+    frame.innerHTML = '';
+    var v = document.createElement('video');
+    v.controls = true;
+    v.autoplay = true;
+    v.playsInline = true;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('webkit-playsinline', '');
+    v.setAttribute('preload', 'auto');
+    if (poster) v.poster = poster;
+    v.src = url;
+    frame.appendChild(v);
+    var p = v.play();
+    if (p && p.catch) p.catch(function(){});
+    return v;
+  }
+  function bindFramePlay(frameId, btnId, vkey, poster){
+    var frame = document.getElementById(frameId);
+    var btn = document.getElementById(btnId);
+    if (!frame || !btn) return;
+    btn.addEventListener('click', function(){
+      if (frame.classList.contains('loading')) return;
+      frame.classList.add('loading');
+      var ov = showFrameLoading(frame);
+      getVideoUrl(vkey, function(url){
+        frame.classList.remove('loading');
+        if (!url) {
+          ov.remove();
+          toast(L({ko:'영상을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.', en:'Could not load the video. Please try again.'}));
+          return;
+        }
+        mountVideo(frame, url, poster);
+      });
+    });
+  }
+
+  /* ==========================================================
+     라이트박스 모달
+     ========================================================== */
+  var modal = document.getElementById('modal');
+  var lightboxIdx = -1;
+  var lastFocus = null;
+  function openLightbox(i){
+    var it = GALLERY[i];
+    if (!it) return;
+    lightboxIdx = i;
+    var body = document.getElementById('modalBody');
+    var box = document.getElementById('modalBox');
+    var cap = document.getElementById('modalCap');
+    cap.textContent = L(it.cap);
+    box.classList.toggle('vert', it.type === 'video' && it.vkey === 'mcaddon');
+    body.innerHTML = '';
+    modal.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    lastFocus = document.activeElement;
+    document.getElementById('modalClose').focus();
+    if (it.type === 'image') {
+      var img = document.createElement('img');
+      img.src = it.src;
+      img.alt = L(it.cap);
+      body.appendChild(img);
+    } else {
+      body.innerHTML = '<div class="modal-loading"><span class="spinner" aria-hidden="true"></span><span>' + esc(L({ko:'영상 불러오는 중…', en:'Loading video…'})) + '</span></div>';
+      getVideoUrl(it.vkey, function(url){
+        if (lightboxIdx !== i || modal.hidden) return;
+        if (!url) {
+          body.innerHTML = '<div class="modal-loading">' + esc(L({ko:'영상을 불러오지 못했어요.', en:'Could not load the video.'})) + '</div>';
+          return;
+        }
+        body.innerHTML = '';
+        mountVideo(body, url, it.thumb || '');
+      });
+    }
+  }
+  function closeLightbox(){
+    if (modal.hidden) return;
+    lightboxIdx = -1;
+    var body = document.getElementById('modalBody');
+    var v = body.querySelector('video');
+    if (v) { try { v.pause(); v.removeAttribute('src'); v.load(); } catch (e) {} }
+    body.innerHTML = '';
+    modal.hidden = true;
+    document.documentElement.classList.remove('no-scroll');
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+  }
+
+  /* ==========================================================
+     탭 · 네비 · 모바일 메뉴 · 토스트
+     ========================================================== */
+  var toastTimer = null;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2300);
+  }
+
+  function closeMenu(){
+    var mm = document.getElementById('mobileMenu');
+    var mb = document.getElementById('menuBtn');
+    if (!mm.hidden) { mm.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
+  }
+  function goTab(name, scrollTarget){
+    var tabs = $$('.tab');
+    var found = false;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-tab') === name;
+      if (on) found = true;
+      t.classList.toggle('on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (!found) return;
+    $$('.panel').forEach(function(p){ p.classList.toggle('on', p.id === 'panel-' + name); });
+    $$('.nav-menu .nav-link').forEach(function(l){
+      l.classList.toggle('on', l.getAttribute('data-goto') === name);
+    });
+    closeMenu();
+    if (name === 'download') preloadDownloads();
+    var target = scrollTarget === false ? null : (scrollTarget || document.querySelector('.tabs'));
+    if (target && target.scrollIntoView) {
+      setTimeout(function(){ target.scrollIntoView({ behavior:'smooth', block:'start' }); }, 20);
+    }
+  }
+
+  /* ---------- 이벤트 위임 ---------- */
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var langBtn = t.closest('.lang-btn');
+    if (langBtn) {
+      var code = langBtn.getAttribute('data-lang');
+      if (code === 'ko' || code === 'en') {
+        if (code !== LANG) {
+          LS.set('nsm_lang', code); /* 사용자가 직접 바꿀 때만 저장 */
+          applyLang(code);
+        }
+      }
+      return;
+    }
+
+    var tabBtn = t.closest('[data-tab]');
+    if (tabBtn) { goTab(tabBtn.getAttribute('data-tab')); return; }
+
+    var go = t.closest('[data-goto]');
+    if (go) {
+      var v = go.getAttribute('data-goto');
+      if (v === 'trailer') goTab('desc', document.getElementById('trailerCard'));
+      else goTab(v);
+      return;
+    }
+
+    var menuBtn = t.closest('#menuBtn');
+    if (menuBtn) {
+      var mm = document.getElementById('mobileMenu');
+      var open = mm.hidden;
+      mm.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      return;
+    }
+
+    var dlBtn = t.closest('[data-dl]');
+    if (dlBtn) { startDownload(dlBtn.getAttribute('data-dl')); return; }
+
+    var bmBtn = t.closest('[data-bm]');
+    if (bmBtn) { toggleBookmark(bmBtn.getAttribute('data-bm')); return; }
+
+    var bookBtn = t.closest('.book-btn');
+    if (bookBtn) { showBook(Number(bookBtn.getAttribute('data-book'))); return; }
+
+    var chip = t.closest('.chip');
+    if (chip) {
+      RECIPE_STATE.cat = chip.getAttribute('data-cat');
+      renderRecipes();
+      return;
+    }
+
+    var gal = t.closest('[data-gal]');
+    if (gal) { openLightbox(Number(gal.getAttribute('data-gal'))); return; }
+
+    if (t.closest('#modalClose') || t.closest('#modalBackdrop')) { closeLightbox(); return; }
+  });
+
+  /* ---------- 입력 · 키보드 ---------- */
+  var searchEl = document.getElementById('recSearch');
+  if (searchEl) {
+    searchEl.addEventListener('input', function(){
+      RECIPE_STATE.q = searchEl.value || '';
+      renderRecipes();
+    });
+  }
+  document.getElementById('recImg').addEventListener('click', toggleZoom);
+  document.getElementById('zoomBtn').addEventListener('click', function(e){ e.stopPropagation(); toggleZoom(); });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      if (!modal.hidden) closeLightbox();
+      else closeMenu();
+    }
+  });
+
+  bindFramePlay('trailerFrame', 'trailerPlay', 'trailer', 'media/car_mod_poster.jpg');
+  bindFramePlay('guideFrame', 'guidePlay', 'mcaddon', 'media/thumb_mcaddon.jpg');
+
+  /* ---------- 초기화 ---------- */
+  applyLang(LANG);
+  $$('.lang-btn').forEach(function(b){
+    b.setAttribute('aria-pressed', b.getAttribute('data-lang') === LANG ? 'true' : 'false');
+  });
+  showBook(0);
+  syncBookAlt();
+  goTab('desc', false);
+  setTimeout(preloadDownloads, 800);
+})();
+</script>
+</body>
+</html>
