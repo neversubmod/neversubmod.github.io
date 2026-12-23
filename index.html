@@ -7,8 +7,8 @@
 <meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="vzD535DmKD2DzPDR5P512BSkpq_ZRbmrJeQ23szH_Lw">
 <title>NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD · WED MOD</title>
-<meta name="description" content="네버서브모드(NEVERSUB MOD) 공식 사이트 — 마인크래프트 26.3(Fabric/Forge/Bedrock) 자동차·고속도로 모드(CAR MOD), 작물 116종·세계 요리 500종 리얼 하베스트 모드(REAL HARVEST MOD), /wed · /web 건축·엔티티 소환 모드(WED MOD), 공식 맵 한반도 맵(Korean Peninsula Map) 다운로드 및 커뮤니티.">
-<meta name="keywords" content="네버서브모드, 네버서브 모드, NEVERSUB MOD, 마인크래프트 26.3 모드, 자동차 모드, 리얼 하베스트 모드, CAR MOD, REAL HARVEST MOD, WED MOD, 웨드 모드, /wed, /web, 건축 명령어 모드, 엔티티 소환, 한반도 맵, Korean Peninsula Map, 공식 맵, 독도, 울릉도, 백두산 천지, 제주도, 마인크래프트 맵, Minecraft 26.3">
+<meta name="description" content="네버서브모드(NEVERSUB MOD) 공식 사이트 — 마인크래프트 26.3(Fabric/Forge/Bedrock) 자동차·고속도로 모드(CAR MOD), 작물 116종·세계 요리 500종 리얼 하베스트 모드(REAL HARVEST MOD), /wed · /web 건축·엔티티 소환 모드(WED MOD), 공식 맵 한반도 맵(Korean Peninsula Map) · 일본 열도 맵(Japan Map) 다운로드 및 커뮤니티.">
+<meta name="keywords" content="네버서브모드, 네버서브 모드, NEVERSUB MOD, 마인크래프트 26.3 모드, 자동차 모드, 리얼 하베스트 모드, CAR MOD, REAL HARVEST MOD, WED MOD, 웨드 모드, /wed, /web, 건축 명령어 모드, 엔티티 소환, 한반도 맵, Korean Peninsula Map, 일본 열도 맵, Japan Map, 후지산, 도쿄 타워, 스카이트리, 오사카성, 교토 토리이, 삿포로, 후쿠오카, 슈리성, 오키나와, 공식 맵, 독도, 울릉도, 백두산 천지, 제주도, 마인크래프트 맵, Minecraft 26.3">
 <meta property="og:title" content="NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD · WED MOD">
 <meta property="og:description" content="네버서브모드(NEVERSUB MOD) — 마인크래프트 26.3 자동차·고속도로 모드(CAR MOD), 리얼 하베스트 모드(REAL HARVEST MOD, 작물 116종·세계 요리 500종), /wed · /web 건축·엔티티 소환 모드(WED MOD) 공식 사이트 (Fabric / Forge / Bedrock)">
 <meta property="og:url" content="https://neversubmod.github.io/">
@@ -1021,6 +1021,32 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 @media(max-width:1150px){
   .mode-btn .mode-sub{display:none}
 }
+
+/* ==========================================================================
+   NEVERSUB MOD — 공식 맵 2: JAPAN MAP (#japan-map)
+   ========================================================================== */
+.jp-card .mc-go{color:#f472b6}
+@media(hover:hover){
+  .mode-card.jp-card:hover{border-color:rgba(244,114,182,.7)}
+}
+#view-jp .kp-badge{color:#3b0a1e; background:linear-gradient(180deg,#fbcfe8,#f472b6)}
+#view-jp .kp-badge.world{color:#04210f; background:linear-gradient(180deg,#2ee07a,#16a34a)}
+#view-jp .kp-badge.ghost{color:#e6eef4; background:rgba(12,17,22,.62); border:1px solid var(--line2)}
+#view-jp .kp-feat svg{color:#f472b6}
+#view-jp .kp-dur{color:#f472b6; border-color:rgba(244,114,182,.45); background:rgba(244,114,182,.1)}
+/* JAPAN MAP 히어로: 16:9 타이틀 아트를 자르지 않고 위에 전체로 보여 주고 글은 아래 블록에 둔다 */
+#view-jp .kp-hero{display:block; min-height:0}
+#view-jp .kp-hero-img{position:static; height:auto; aspect-ratio:16/9; object-fit:cover}
+#view-jp .kp-hero::after{display:none}
+#view-jp .kp-hero-in{padding:20px 22px 22px; background:linear-gradient(180deg, rgba(8,12,16,.92), #080c10); border-top:1px solid var(--line)}
+@media(max-width:520px){
+  #view-jp .kp-hero-in{padding:16px 14px 15px}
+}
+#view-jp .kp-place-k{color:#f472b6}
+#view-jp .kp-place.spawn .kp-place-k{color:#5cf09a}
+#view-jp .kp-credit b{color:#f472b6}
+#view-jp .kp-bedrock{border-color:rgba(244,114,182,.4); background:rgba(244,114,182,.07)}
+#view-jp .kp-bedrock h3{color:#f472b6}
 </style>
 </head>
 <body class="is-list">
@@ -1208,7 +1234,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <!-- 공식 맵 -->
         <section class="official-maps" id="officialMaps" aria-label="공식 맵" data-ko-aria="공식 맵" data-en-aria="Official maps">
           <div class="community-head">
-            <h2 class="community-title"><span data-ko="공식 맵" data-en="Official Maps">공식 맵</span><span class="community-count">1</span></h2>
+            <h2 class="community-title"><span data-ko="공식 맵" data-en="Official Maps">공식 맵</span><span class="community-count">2</span></h2>
           </div>
           <p class="community-sub" data-ko="NEVERSUB MOD가 직접 만든 공식 맵이에요. 카드를 누르면 미리보기·홍보영상·랜드마크·다운로드가 열립니다." data-en="Official maps made by NEVERSUB MOD. Tap the card to open the preview, promo video, landmarks and download.">NEVERSUB MOD가 직접 만든 공식 맵이에요. 카드를 누르면 미리보기·홍보영상·랜드마크·다운로드가 열립니다.</p>
           <div class="official-grid">
@@ -1229,6 +1255,27 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
                   <span class="mc-chip wrap" data-ko="1,024 × 1,536 (면적 4배 · 6,144청크)" data-en="1,024 × 1,536 (4× the area · 6,144 chunks)">1,024 × 1,536 (면적 4배 · 6,144청크)</span>
                   <span class="mc-chip wrap" data-ko="1블록 ≈ 0.72 km (~1:720)" data-en="1 block ≈ 0.72 km (~1:720)">1블록 ≈ 0.72 km (~1:720)</span>
                   <span class="mc-chip gold" data-ko="독도 10×7 태극기 · 흰 등대 · 울릉도 5칸 도동항 부두" data-en="Dokdo 10×7 Taegeukgi · white lighthouse · Ulleungdo 5-bay Dodong Port pier">독도 10×7 태극기 · 흰 등대 · 울릉도 5칸 도동항 부두</span>
+                </span>
+                <span class="mc-go"><span data-ko="맵 설명 보기" data-en="View map details">맵 설명 보기</span><span aria-hidden="true">→</span></span>
+              </span>
+            </button>
+            <button class="mode-card kp-card jp-card" type="button" data-open-jp aria-label="일본 열도 맵 자세히 보기" data-ko-aria="일본 열도 맵 자세히 보기" data-en-aria="View Japan Map details">
+              <span class="mc-thumb">
+                <img src="media/jp_hero.jpg" alt="일본 열도 맵 미리보기 — JAPAN MAP"
+                     data-ko-alt="일본 열도 맵 미리보기 — JAPAN MAP"
+                     data-en-alt="Japan Map preview — JAPAN MAP" loading="lazy">
+                <span class="mc-badge map" data-ko="공식 맵 2" data-en="OFFICIAL MAP 2">공식 맵 2</span>
+                <span class="mc-badge edition">LARGE EDITION</span>
+              </span>
+              <span class="mc-body">
+                <span class="mc-head"><b class="mc-name" data-ko="일본 열도 맵" data-en="Japan Map">일본 열도 맵</b><span class="mc-ver">v1.0</span></span>
+                <span class="mc-kicker">JAPAN MAP · LARGE EDITION · JAVA 26.3</span>
+                <span class="mc-desc" data-ko="홋카이도·혼슈·시코쿠·규슈·오키나와 실제 해안선! 후지산 · 도쿄 타워/스카이트리 · 오사카성 · 교토 토리이 · 삿포로 · 후쿠오카 · 슈리성(산호초 바다)!" data-en="Real coastlines of Hokkaido, Honshu, Shikoku, Kyushu and Okinawa! Mt. Fuji · Tokyo Tower/Skytree · Osaka Castle · Kyoto torii · Sapporo · Fukuoka · Shuri Castle (coral-reef sea)!">홋카이도·혼슈·시코쿠·규슈·오키나와 실제 해안선! 후지산 · 도쿄 타워/스카이트리 · 오사카성 · 교토 토리이 · 삿포로 · 후쿠오카 · 슈리성(산호초 바다)!</span>
+                <span class="mc-chips">
+                  <span class="mc-chip">Java 26.3</span>
+                  <span class="mc-chip wrap" data-ko="1,024 × 1,536 (6,144청크)" data-en="1,024 × 1,536 (6,144 chunks)">1,024 × 1,536 (6,144청크)</span>
+                  <span class="mc-chip wrap" data-ko="1블록 ≈ 1.49 km (오키나와 인셋 0.34 km)" data-en="1 block ≈ 1.49 km (Okinawa inset 0.34 km)">1블록 ≈ 1.49 km (오키나와 인셋 0.34 km)</span>
+                  <span class="mc-chip gold" data-ko="표지판·랜드마크 46개 · 산호 1,328개" data-en="46 signs &amp; landmarks · 1,328 corals">표지판·랜드마크 46개 · 산호 1,328개</span>
                 </span>
                 <span class="mc-go"><span data-ko="맵 설명 보기" data-en="View map details">맵 설명 보기</span><span aria-hidden="true">→</span></span>
               </span>
@@ -1609,6 +1656,201 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     </section>
   </div>
 </div><!-- /#view-kp -->
+
+<!-- ============ 공식 맵 상세: 일본 열도 맵 (#japan-map) ============ -->
+<div class="mode-view page-view" id="view-jp" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <button class="back-btn" type="button" data-goto-maps>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        <span data-ko="맵 목록" data-en="All Maps">맵 목록</span>
+      </button>
+    </div>
+
+    <!-- 히어로 -->
+    <section class="kp-hero" aria-label="일본 열도 맵" data-ko-aria="일본 열도 맵" data-en-aria="Japan Map">
+      <img class="kp-hero-img" src="media/jp_hero.jpg" alt="일본 열도 맵 — JAPAN MAP 타이틀"
+           data-ko-alt="일본 열도 맵 — JAPAN MAP 타이틀"
+           data-en-alt="Japan Map — JAPAN MAP title">
+      <div class="kp-hero-in">
+        <div class="kp-badges">
+          <span class="kp-badge" data-ko="공식 맵 2" data-en="OFFICIAL MAP 2">공식 맵 2</span>
+          <span class="kp-badge" data-ko="LARGE EDITION" data-en="LARGE EDITION">LARGE EDITION</span>
+          <span class="kp-badge world">MINECRAFT 26.3 · JAVA</span>
+          <span class="kp-badge ghost">1,024 × 1,536</span>
+          <span class="kp-badge ghost" data-ko="서바이벌 월드" data-en="Survival World">서바이벌 월드</span>
+        </div>
+        <h1 class="kp-title" data-ko="일본 열도 맵" data-en="Japan Map">일본 열도 맵</h1>
+        <p class="kp-hero-sub" data-ko="JAPAN MAP — Natural Earth 10m 해안선 데이터로 홋카이도·혼슈·시코쿠·규슈는 물론 오키나와까지 일본 열도 전체를 1,024 × 1,536 블록(6,144청크)에 재현한 LARGE EDITION 서바이벌 월드입니다. 1블록 ≈ 1.49 km 규모(오키나와는 4.7배 확대 인셋 · 1블록 ≈ 0.34 km)이며, 도쿄 황궁 해자·도쿄 타워·스카이트리 한가운데에서 스폰합니다." data-en="JAPAN MAP — The LARGE EDITION survival world recreating the whole Japanese archipelago — Hokkaido, Honshu, Shikoku, Kyushu and Okinawa — in 1,024 × 1,536 blocks (6,144 chunks) from Natural Earth 10m coastline data. 1 block ≈ 1.49 km (Okinawa is a 4.7× enlarged inset at 1 block ≈ 0.34 km); you spawn among the Tokyo Imperial Palace moat, Tokyo Tower and Skytree.">JAPAN MAP — Natural Earth 10m 해안선 데이터로 홋카이도·혼슈·시코쿠·규슈는 물론 오키나와까지 일본 열도 전체를 1,024 × 1,536 블록(6,144청크)에 재현한 LARGE EDITION 서바이벌 월드입니다. 1블록 ≈ 1.49 km 규모(오키나와는 4.7배 확대 인셋 · 1블록 ≈ 0.34 km)이며, 도쿄 황궁 해자·도쿄 타워·스카이트리 한가운데에서 스폰합니다.</p>
+        <div class="kp-hero-cta">
+          <a class="btn-hero" href="downloads/japan-map-java-26.3.zip" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+            <span data-ko="Java 26.3 World ZIP 다운로드 (15.5 MB)" data-en="Download Java 26.3 World ZIP (15.5 MB)">Java 26.3 World ZIP 다운로드 (15.5 MB)</span>
+          </a>
+          <button class="btn-ghost" type="button" data-jp-scroll="jp-video" data-ko="홍보영상 보기" data-en="Watch promo video">홍보영상 보기</button>
+          <button class="btn-ghost" type="button" data-jp-scroll="jp-map" data-ko="지도 미리보기" data-en="Map preview">지도 미리보기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 홍보영상 -->
+    <section class="card kp-card kp-section" id="jp-video" aria-labelledby="jpVideoTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="jpVideoTitle" data-ko="공식 홍보영상" data-en="Official Promo Video">공식 홍보영상</h2>
+          <p class="sub" data-ko="27.5초 풀 트레일러 — 후지산 벚꽃 → 도쿄 타워·스카이트리 → 교토 센본토리이 → 오사카성 → 삿포로 시계탑 → 후쿠오카 타워 → 슈리성 → 열도 전체 조망 → 타이틀" data-en="27.5-second full trailer — Mt. Fuji cherry blossoms → Tokyo Tower &amp; Skytree → Kyoto Senbon Torii → Osaka Castle → Sapporo Clock Tower → Fukuoka Tower → Shuri Castle → the whole archipelago → title">27.5초 풀 트레일러 — 후지산 벚꽃 → 도쿄 타워·스카이트리 → 교토 센본토리이 → 오사카성 → 삿포로 시계탑 → 후쿠오카 타워 → 슈리성 → 열도 전체 조망 → 타이틀</p>
+        </div>
+        <span class="kp-dur">27.5s</span>
+      </div>
+      <div class="kp-video">
+        <video controls preload="metadata" playsinline poster="media/jp_hero.jpg"
+               aria-label="일본 열도 맵 공식 홍보영상" data-ko-aria="일본 열도 맵 공식 홍보영상" data-en-aria="Japan Map official promo video">
+          <source src="media/japan-map-promo.mp4" type="video/mp4">
+          <span data-ko="브라우저가 영상을 재생하지 못하면 media/japan-map-promo.mp4를 직접 열어 주세요." data-en="If your browser cannot play the video, open media/japan-map-promo.mp4 directly.">브라우저가 영상을 재생하지 못하면 media/japan-map-promo.mp4를 직접 열어 주세요.</span>
+        </video>
+      </div>
+      <p class="kp-caution" data-ko="※ 영상은 실제 월드 블록 데이터를 바탕으로 만든 장면입니다. 재생하면 약 13.9 MB 영상을 불러옵니다." data-en="※ The video is built from the actual world block data. Press play to load the ~13.9 MB file.">※ 영상은 실제 월드 블록 데이터를 바탕으로 만든 장면입니다. 재생하면 약 13.9 MB 영상을 불러옵니다.</p>
+    </section>
+
+    <!-- 실제 월드 지도 미리보기 -->
+    <section class="card kp-card kp-section" id="jp-map" aria-labelledby="jpMapTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="jpMapTitle" data-ko="실제 월드 지도 미리보기" data-en="Actual World Map Preview">실제 월드 지도 미리보기</h2>
+          <p class="sub" data-ko="LARGE EDITION — 월드 블록 데이터를 그대로 읽어 렌더링한 고해상도 지도입니다. 도쿄 스폰·후지산·오키나와 확대 인셋과 범례·축척이 들어 있고, 눌러서 크게 볼 수 있어요." data-en="LARGE EDITION — a high-resolution map rendered directly from the actual world block data, with enlarged Tokyo spawn, Mt. Fuji and Okinawa insets, a legend and a scale bar. Tap to enlarge.">LARGE EDITION — 월드 블록 데이터를 그대로 읽어 렌더링한 고해상도 지도입니다. 도쿄 스폰·후지산·오키나와 확대 인셋과 범례·축척이 들어 있고, 눌러서 크게 볼 수 있어요.</p>
+        </div>
+      </div>
+      <button class="kp-map-btn" type="button" data-jp-zoom aria-label="일본 열도 맵 지도 미리보기 확대" data-ko-aria="일본 열도 맵 지도 미리보기 확대" data-en-aria="Enlarge the Japan Map preview">
+        <img src="media/jp_preview.png" alt="일본 열도 맵 지도 미리보기 (LARGE EDITION) — 실제 월드 블록 데이터 렌더링"
+             data-ko-alt="일본 열도 맵 지도 미리보기 (LARGE EDITION) — 실제 월드 블록 데이터 렌더링"
+             data-en-alt="Japan Map preview (LARGE EDITION) — rendered from the actual world block data" loading="lazy">
+        <span class="kp-zoom-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg>
+          <span data-ko="크게 보기" data-en="Enlarge">크게 보기</span>
+        </span>
+      </button>
+    </section>
+
+    <!-- 포함 지형 & 랜드마크 -->
+    <section class="card kp-card kp-section" id="jp-features" aria-labelledby="jpFeatTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="jpFeatTitle" data-ko="포함 지형 &amp; 랜드마크" data-en="Terrain &amp; Landmarks Included">포함 지형 &amp; 랜드마크</h2>
+          <p class="sub" data-ko="Natural Earth 10m 실제 해안선과 지형 데이터로 만든 일본 열도 — 후지산·일본 알프스·벚꽃·대나무·산호초 바다까지." data-en="The Japanese archipelago built from real Natural Earth 10m coastlines and elevation data — Mt. Fuji, the Japanese Alps, cherry blossoms, bamboo and coral-reef seas.">Natural Earth 10m 실제 해안선과 지형 데이터로 만든 일본 열도 — 후지산·일본 알프스·벚꽃·대나무·산호초 바다까지.</p>
+        </div>
+      </div>
+
+      <div class="kp-grid">
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+          <div>
+            <h3 data-ko="1,024 × 1,536 블록 (6,144청크 · 1블록 ≈ 1.49 km)" data-en="1,024 × 1,536 Blocks (6,144 chunks · 1 block ≈ 1.49 km)">1,024 × 1,536 블록 (6,144청크 · 1블록 ≈ 1.49 km)</h3>
+            <p data-ko="Natural Earth 10m 해안선 기반 · 위도 27.5–46.5°N, 경도 128.0–146.5°E · 일본 섬 390여 개 · 해수면 y=62 · 최고 y=191 · 6,144청크 · 오키나와는 4.7배 확대 인셋(1블록 ≈ 0.34 km) (Minecraft 26.3 Java, DataVersion 5023)" data-en="Based on Natural Earth 10m coastlines · 27.5–46.5°N, 128.0–146.5°E · about 390 Japanese islands · sea level y=62 · highest y=191 · 6,144 chunks · Okinawa in a 4.7× enlarged inset (1 block ≈ 0.34 km) (Minecraft 26.3 Java, DataVersion 5023)">Natural Earth 10m 해안선 기반 · 위도 27.5–46.5°N, 경도 128.0–146.5°E · 일본 섬 390여 개 · 해수면 y=62 · 최고 y=191 · 6,144청크 · 오키나와는 4.7배 확대 인셋(1블록 ≈ 0.34 km) (Minecraft 26.3 Java, DataVersion 5023)</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
+          <div>
+            <h3 data-ko="서바이벌 월드 — 벚꽃·대나무·산호초" data-en="Survival World — Cherry Blossoms, Bamboo &amp; Coral">서바이벌 월드 — 벚꽃·대나무·산호초</h3>
+            <p data-ko="나무 1,961그루(벚꽃 383 · 참나무·자작나무·가문비나무·정글나무) · 대나무 5,226그루 · 산호 블록 1,328개(튜브·브레인·버블·파이어·혼 코랄 + sea pickle) · 꽃 10종 · 광석 8종 · 기반암 y=-64 · 깊은 바다·세토내해·산호초 바다(warm_ocean·lukewarm_ocean)" data-en="1,961 trees (383 cherry · oak, birch, spruce, jungle) · 5,226 bamboo · 1,328 coral blocks (tube, brain, bubble, fire, horn coral + sea pickle) · 10 flowers · 8 ores · bedrock floor y=-64 · deep ocean, Seto Inland Sea and coral-reef seas (warm_ocean, lukewarm_ocean)">나무 1,961그루(벚꽃 383 · 참나무·자작나무·가문비나무·정글나무) · 대나무 5,226그루 · 산호 블록 1,328개(튜브·브레인·버블·파이어·혼 코랄 + sea pickle) · 꽃 10종 · 광석 8종 · 기반암 y=-64 · 깊은 바다·세토내해·산호초 바다(warm_ocean·lukewarm_ocean)</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l5-9 4 5 3-4 6 8z"/><path d="M8 10l1.5-3L11 10"/></svg>
+          <div>
+            <h3 data-ko="후지산 · 일본 알프스 · 아소산 칼데라" data-en="Mt. Fuji · Japanese Alps · Mt. Aso Caldera">후지산 · 일본 알프스 · 아소산 칼데라</h3>
+            <p data-ko="후지산 원추 성층화산(화구 y=180 · 화구연 y=185 · 설원 캡 y≥136 · 후지 5호) · 일본 알프스(히다·기소·아카이시) · 홋카이도 대설산(y=149) · 규슈 아소산 칼데라 · 비와호 등 호수 17개 · 하천 13개 · 산맥 능선 18개 · 봉우리 25개" data-en="Mt. Fuji stratovolcano cone (crater y=180 · rim y=185 · snow cap y≥136 · Fuji Five Lakes) · Japanese Alps (Hida, Kiso, Akaishi) · Daisetsuzan on Hokkaido (y=149) · Mt. Aso caldera on Kyushu · 17 lakes including Lake Biwa · 13 rivers · 18 mountain ridges · 25 peaks">후지산 원추 성층화산(화구 y=180 · 화구연 y=185 · 설원 캡 y≥136 · 후지 5호) · 일본 알프스(히다·기소·아카이시) · 홋카이도 대설산(y=149) · 규슈 아소산 칼데라 · 비와호 등 호수 17개 · 하천 13개 · 산맥 능선 18개 · 봉우리 25개</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6l4 3 4-6 4 6 4-3v14z"/><path d="M9 20v-5h6v5"/></svg>
+          <div>
+            <h3 data-ko="표지판·랜드마크 46개" data-en="46 Signs &amp; Landmarks">표지판·랜드마크 46개</h3>
+            <p data-ko="도쿄 황궁 해자·공원 · 도쿄 타워 · 스카이트리 · 후지산 정상 · 오사카성 · 교토 후시미 이나리 센본토리이 12개 터널 · 삿포로 시계탑 · 나고야성 · 히로시마 이쓰쿠시마 오도리이 · 후쿠오카 타워 · 오키나와 슈리성 · 나라 도다이지 · 히메지성 · 닛코 동조궁 · 구마모토성 · 센다이·마쓰시마 · 가나자와 · 나가사키 · 가고시마 · 마쓰야마 · 하코다테 · 아소산 · 대설산 · 일본 알프스 · 비와호 · 세토내해" data-en="Tokyo Imperial Palace moat &amp; park · Tokyo Tower · Skytree · Mt. Fuji summit · Osaka Castle · Kyoto Fushimi Inari Senbon Torii (12 tunnels) · Sapporo Clock Tower · Nagoya Castle · Hiroshima Itsukushima O-Torii · Fukuoka Tower · Okinawa Shuri Castle · Nara Todaiji · Himeji Castle · Nikko Toshogu · Kumamoto Castle · Sendai &amp; Matsushima · Kanazawa · Nagasaki · Kagoshima · Matsuyama · Hakodate · Mt. Aso · Daisetsuzan · Japanese Alps · Lake Biwa · Seto Inland Sea">도쿄 황궁 해자·공원 · 도쿄 타워 · 스카이트리 · 후지산 정상 · 오사카성 · 교토 후시미 이나리 센본토리이 12개 터널 · 삿포로 시계탑 · 나고야성 · 히로시마 이쓰쿠시마 오도리이 · 후쿠오카 타워 · 오키나와 슈리성 · 나라 도다이지 · 히메지성 · 닛코 동조궁 · 구마모토성 · 센다이·마쓰시마 · 가나자와 · 나가사키 · 가고시마 · 마쓰야마 · 하코다테 · 아소산 · 대설산 · 일본 알프스 · 비와호 · 세토내해</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="kp-places">
+        <div class="kp-place spawn">
+          <span class="kp-place-k" data-ko="스폰 · 도쿄" data-en="Spawn · Tokyo">스폰 · 도쿄</span>
+          <span class="kp-place-v" data-ko="황궁 해자·공원 · 도쿄 타워(빨강·흰색 콘크리트, y=69→114) · 스카이트리(하늘색 유리·흰색, y=69→139) · 비콘 · ‘일본 맵 (Japan Map) / 스폰: 도쿄’ 표지판 (스폰 642, 69, 887)" data-en="Imperial Palace moat &amp; park · Tokyo Tower (red &amp; white concrete, y=69→114) · Skytree (sky-blue glass &amp; white, y=69→139) · beacon · ‘Japan Map / Spawn: Tokyo’ sign (spawn 642, 69, 887)">황궁 해자·공원 · 도쿄 타워(빨강·흰색 콘크리트, y=69→114) · 스카이트리(하늘색 유리·흰색, y=69→139) · 비콘 · ‘일본 맵 (Japan Map) / 스폰: 도쿄’ 표지판 (스폰 642, 69, 887)</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="후지산" data-en="Mt. Fuji">후지산</span>
+          <span class="kp-place-v" data-ko="원추 성층화산 · 화구연 y=185 · 설원 캡(y≥136) · 후지 5호 · 아시노코 · 정상 비콘(y=191)과 ‘후지산 (Mt. Fuji)’ 표지판" data-en="Stratovolcano cone · rim y=185 · snow cap (y≥136) · Fuji Five Lakes · Lake Ashi · summit beacon (y=191) and ‘Mt. Fuji’ sign">원추 성층화산 · 화구연 y=185 · 설원 캡(y≥136) · 후지 5호 · 아시노코 · 정상 비콘(y=191)과 ‘후지산 (Mt. Fuji)’ 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="오사카" data-en="Osaka">오사카</span>
+          <span class="kp-place-v" data-ko="오사카성(흰 벽·청록 지붕·금 샤치호코) · 비콘 · 표지판" data-en="Osaka Castle (white walls, teal roofs, golden shachihoko) · beacon · sign">오사카성(흰 벽·청록 지붕·금 샤치호코) · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="교토" data-en="Kyoto">교토</span>
+          <span class="kp-place-v" data-ko="후시미 이나리 붉은 센본토리이 12개 터널 · 비콘 · 표지판" data-en="Fushimi Inari red Senbon Torii — 12 tunnels · beacon · sign">후시미 이나리 붉은 센본토리이 12개 터널 · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="삿포로" data-en="Sapporo">삿포로</span>
+          <span class="kp-place-v" data-ko="시계탑(흰 벽·빨간 지붕·금 시계면) · 눈 광장 · 비콘 · 표지판" data-en="Clock Tower (white walls, red roof, gold clock face) · snowy square · beacon · sign">시계탑(흰 벽·빨간 지붕·금 시계면) · 눈 광장 · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="나고야 · 히로시마" data-en="Nagoya · Hiroshima">나고야 · 히로시마</span>
+          <span class="kp-place-v" data-ko="나고야성(금 샤치호코) · 이쓰쿠시마 오도리이(바다 위 붉은 도리이) · 비콘 · 표지판" data-en="Nagoya Castle (golden shachihoko) · Itsukushima O-Torii (red torii standing in the sea) · beacon · sign">나고야성(금 샤치호코) · 이쓰쿠시마 오도리이(바다 위 붉은 도리이) · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="후쿠오카" data-en="Fukuoka">후쿠오카</span>
+          <span class="kp-place-v" data-ko="후쿠오카 타워(유리 타워 y=66→119) · 비콘 · 표지판" data-en="Fukuoka Tower (glass tower y=66→119) · beacon · sign">후쿠오카 타워(유리 타워 y=66→119) · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="오키나와(나하)" data-en="Okinawa (Naha)">오키나와(나하)</span>
+          <span class="kp-place-v" data-ko="슈리성 붉은 성곽·금 장식 · 산호초 바다(warm_ocean) · 나하 비콘 · ‘오키나와 확대 인셋’ 표지판 (인셋 1블록 ≈ 0.34 km)" data-en="Shuri Castle red walls &amp; gold trim · coral-reef sea (warm_ocean) · Naha beacon · ‘Okinawa enlarged inset’ sign (inset 1 block ≈ 0.34 km)">슈리성 붉은 성곽·금 장식 · 산호초 바다(warm_ocean) · 나하 비콘 · ‘오키나와 확대 인셋’ 표지판 (인셋 1블록 ≈ 0.34 km)</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="그 외 랜드마크" data-en="More landmarks">그 외 랜드마크</span>
+          <span class="kp-place-v" data-ko="나라 도다이지 · 히메지성 · 닛코 동조궁 · 구마모토성 · 센다이·마쓰시마 · 가나자와 · 나가사키 · 가고시마 · 마쓰야마 · 하코다테 · 아소산 칼데라 · 대설산 · 일본 알프스 · 비와호 · 세토내해 — 모두 비콘과 표지판이 있습니다." data-en="Nara Todaiji · Himeji Castle · Nikko Toshogu · Kumamoto Castle · Sendai &amp; Matsushima · Kanazawa · Nagasaki · Kagoshima · Matsuyama · Hakodate · Mt. Aso caldera · Daisetsuzan · Japanese Alps · Lake Biwa · Seto Inland Sea — each with a beacon and sign.">나라 도다이지 · 히메지성 · 닛코 동조궁 · 구마모토성 · 센다이·마쓰시마 · 가나자와 · 나가사키 · 가고시마 · 마쓰야마 · 하코다테 · 아소산 칼데라 · 대설산 · 일본 알프스 · 비와호 · 세토내해 — 모두 비콘과 표지판이 있습니다.</span>
+        </div>
+      </div>
+      <p class="kp-caution" data-ko="※ 표지판 46개가 일본 실제 좌표를 따라 배치되어 있습니다. 6,144청크 전체 디코드와 Minecraft 26.3 Fabric 서버 로드(RCON)로 표지판 46개·블록 38곳을 검증했습니다. 한국·러시아·울릉도·독도 영역은 좌표 필터로 제외되어 이 맵에는 일본 영토만 들어 있습니다." data-en="※ 46 signs are placed at real Japanese coordinates. Every sign and landmark was verified by decoding all 6,144 chunks and by loading the world on a Minecraft 26.3 Fabric server (RCON): 46 signs and 38 block checks passed. Korean, Russian, Ulleungdo and Dokdo areas were removed by a coordinate filter, so this map contains only Japanese territory.">※ 표지판 46개가 일본 실제 좌표를 따라 배치되어 있습니다. 6,144청크 전체 디코드와 Minecraft 26.3 Fabric 서버 로드(RCON)로 표지판 46개·블록 38곳을 검증했습니다. 한국·러시아·울릉도·독도 영역은 좌표 필터로 제외되어 이 맵에는 일본 영토만 들어 있습니다.</p>
+    </section>
+
+    <!-- 다운로드 -->
+    <section class="card kp-card kp-section" id="jp-download" aria-labelledby="jpDlTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="jpDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>
+          <p class="sub" data-ko="Minecraft 26.3 Java Edition용 월드 ZIP 하나로 제공합니다. 압축을 풀어 바로 플레이하세요. Bedrock은 Chunker에서 1분 만에 변환합니다." data-en="One world ZIP for Minecraft 26.3 Java Edition — unzip and play. On Bedrock, convert it in a minute with Chunker.">Minecraft 26.3 Java Edition용 월드 ZIP 하나로 제공합니다. 압축을 풀어 바로 플레이하세요. Bedrock은 Chunker에서 1분 만에 변환합니다.</p>
+        </div>
+      </div>
+      <div class="kp-dl-row">
+        <a class="kp-dl-btn" href="downloads/japan-map-java-26.3.zip" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+          <span data-ko="Java 26.3 World ZIP (15.5 MB)" data-en="Java 26.3 World ZIP (15.5 MB)">Java 26.3 World ZIP (15.5 MB)</span>
+        </a>
+        <span class="kp-dl-note" data-ko="Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 블록 · 6,144청크 · 15.5 MB" data-en="Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 blocks · 6,144 chunks · 15.5 MB">Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 블록 · 6,144청크 · 15.5 MB</span>
+      </div>
+      <p class="kp-caution" data-ko="설치: ZIP 압축을 풀고 안의 ‘Japan Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀, 스폰은 도쿄 (642, 69, 887)입니다." data-en="Install: unzip the archive, put the ‘Japan Map’ folder into your .minecraft/saves folder, then open the world in Minecraft 26.3 (Java Edition). Game mode is Survival, difficulty Normal, and you spawn in Tokyo (642, 69, 887).">설치: ZIP 압축을 풀고 안의 ‘Japan Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀, 스폰은 도쿄 (642, 69, 887)입니다.</p>
+
+      <div class="kp-bedrock">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+          <span data-ko="Bedrock Edition 안내" data-en="Bedrock Edition Guide">Bedrock Edition 안내</span>
+        </h3>
+        <p data-ko-html="Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요." data-en-html="This site does not offer a direct Bedrock <code>.mcworld</code> download (we had no tool to build and verify a Bedrock world here, so we did not include a fake or broken file). Instead, upload the <b>Java 26.3 world ZIP</b> above to <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a> to convert it to <code>.mcworld</code> in about a minute.">Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요.</p>
+        <ol>
+          <li data-ko-html="<a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> 접속 → <b>Open Java World</b>" data-en-html="Open <a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> → <b>Open Java World</b>">chunker.app 접속 → Open Java World</li>
+          <li data-ko-html="위 ZIP(<code>downloads/japan-map-java-26.3.zip</code>)을 그대로 업로드" data-en-html="Upload the ZIP (<code>downloads/japan-map-java-26.3.zip</code>) as-is">위 ZIP(<code>downloads/japan-map-java-26.3.zip</code>)을 그대로 업로드</li>
+          <li data-ko-html="대상 <b>Bedrock</b> 선택 → <b>Convert</b> → 완성된 <code>.mcworld</code> 다운로드" data-en-html="Choose target <b>Bedrock</b> → <b>Convert</b> → download the finished <code>.mcworld</code>">대상 Bedrock 선택 → Convert → 완성된 .mcworld 다운로드</li>
+          <li data-ko-html="휴대폰: 파일을 열어 <b>Minecraft</b> 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기" data-en-html="Phone: open the file and choose <b>Minecraft</b> (ZArchiver · Files by Google) / Windows: double-click the file to import it into Minecraft">휴대폰: 파일을 열어 Minecraft 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기</li>
+        </ol>
+        <p class="kp-caution" data-ko="※ Chunker 변환은 제작 환경에서 실제로 실행해 검증하지 못했습니다." data-en="※ The Chunker conversion has not been run or verified in our build environment.">※ Chunker 변환은 제작 환경에서 실제로 실행해 검증하지 못했습니다.</p>
+      </div>
+
+      <div class="kp-credit">
+        <span data-ko="이 맵의 제작자" data-en="Creator of this map">이 맵의 제작자</span>
+        <b>NEVERSUB MOD</b>
+      </div>
+    </section>
+  </div>
+</div><!-- /#view-jp -->
 
 <div class="mode-view" id="mode-car">
 <!-- ============ CAR MOD 히어로 ============ -->
@@ -2847,6 +3089,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     renderModDetail();
     renderAuthBoxes();
     if (VIEW === 'kp') document.title = (lang === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD';
+    if (VIEW === 'jp') document.title = (lang === 'en' ? 'Japan Map' : '일본 열도 맵') + ' — NEVERSUB MOD';
     if (VIEW === 'wed') document.title = (lang === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD';
   }
 
@@ -3445,6 +3688,26 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     document.getElementById('modalClose').focus();
   }
 
+  /* 공식 맵(일본 열도 맵) 지도 미리보기 확대 — 같은 라이트박스 모달 재사용 */
+  function openJpPreview(){
+    var body = document.getElementById('modalBody');
+    var box = document.getElementById('modalBox');
+    var cap = document.getElementById('modalCap');
+    if (!body || !box || !cap) return;
+    lightboxIdx = -1;
+    box.classList.remove('vert');
+    cap.textContent = L({ ko:'일본 열도 맵 — 실제 월드 블록 데이터 기반 지도 미리보기 (1,024 × 1,536 · LARGE EDITION)', en:'Japan Map — preview rendered from the actual world block data (1,024 × 1,536 · LARGE EDITION)' });
+    body.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = 'media/jp_preview.png';
+    img.alt = L({ ko:'일본 열도 맵 지도 미리보기 (LARGE EDITION)', en:'Japan Map preview (LARGE EDITION)' });
+    body.appendChild(img);
+    modal.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    lastFocus = document.activeElement;
+    document.getElementById('modalClose').focus();
+  }
+
   /* ==========================================================
      멀티 모드 뷰 라우팅 (#list / #car-mod / #real-harvest)
      ========================================================== */
@@ -3467,6 +3730,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (h === '#admin') return { view: 'admin' };
     if (h === '#maps') return { view: 'list', tab: 'maps' };
     if (h === '#korea-peninsula' || h === '#kp') return { view: 'kp' };
+    if (h === '#japan-map' || h === '#jp') return { view: 'jp' };
     if (h.indexOf('#mod/') === 0) {
       var id = raw.slice(5);
       try { id = decodeURIComponent(id); } catch (e) {}
@@ -3490,7 +3754,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (typeof route === 'string') route = { view: route };
     route = route || { view: 'list' };
     var view = route.view;
-    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp') view = 'list';
+    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp' && view !== 'jp') view = 'list';
     VIEW = view;
     MOD_ID = view === 'mod' ? route.docId : null;
     var isList = view === 'list';
@@ -3505,6 +3769,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     var admEl = document.getElementById('view-admin');
     var modEl = document.getElementById('view-mod');
     var kpEl = document.getElementById('view-kp');
+    var jpEl = document.getElementById('view-jp');
     var modsPane = document.getElementById('modsPane');
     var mapsPane = document.getElementById('mapsPane');
     if (listEl) listEl.hidden = !isList;
@@ -3515,10 +3780,15 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (admEl) admEl.hidden = view !== 'admin';
     if (modEl) modEl.hidden = view !== 'mod';
     if (kpEl) kpEl.hidden = view !== 'kp';
+    if (jpEl) jpEl.hidden = view !== 'jp';
     if (view !== 'kp') {
       var kpVid = document.querySelector('#view-kp video');
       if (kpVid && !kpVid.paused) { try { kpVid.pause(); } catch (e) {} }
       closeLightbox();
+    }
+    if (view !== 'jp') {
+      var jpVid = document.querySelector('#view-jp video');
+      if (jpVid && !jpVid.paused) { try { jpVid.pause(); } catch (e) {} }
     }
     if (view !== 'wed') {
       var wedVid = document.querySelector('#mode-wed video');
@@ -3562,6 +3832,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       : view === 'rh' ? 'REAL HARVEST MOD (리얼 하베스트 모드) — NEVERSUB MOD'
       : view === 'wed' ? ((LANG === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD')
       : view === 'kp' ? ((LANG === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD')
+      : view === 'jp' ? ((LANG === 'en' ? 'Japan Map' : '일본 열도 맵') + ' — NEVERSUB MOD')
       : view === 'submit' ? ((LANG === 'en' ? 'Upload a Mod or Map' : '모드 · 맵 올리기') + ' — NEVERSUB MOD')
       : view === 'admin' ? ((LANG === 'en' ? 'My Submissions' : '내 제출 내역') + ' — NEVERSUB MOD')
       : ((MOD_STATE.title || (LANG === 'en' ? 'Community Mod' : '커뮤니티 모드')) + ' — NEVERSUB MOD');
@@ -5035,6 +5306,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (hubTabBtn) { closeMenu(); location.hash = hubTabBtn.getAttribute('data-list-tab') === 'maps' ? '#maps' : '#list'; return; }
     var openKpBtn = t.closest('[data-open-kp]');
     if (openKpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#korea-peninsula'; return; }
+    var openJpBtn = t.closest('[data-open-jp]');
+    if (openJpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#japan-map'; return; }
     var toMapsBtn = t.closest('[data-goto-maps]');
     if (toMapsBtn) { closeMenu(); closeAuthMenu(); location.hash = '#maps'; return; }
     var kpZoomBtn = t.closest('[data-kp-zoom]');
@@ -5043,6 +5316,14 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (kpScrollBtn) {
       var kpTarget = document.getElementById(kpScrollBtn.getAttribute('data-kp-scroll'));
       if (kpTarget && kpTarget.scrollIntoView) kpTarget.scrollIntoView({ behavior:'smooth', block:'start' });
+      return;
+    }
+    var jpZoomBtn = t.closest('[data-jp-zoom]');
+    if (jpZoomBtn) { openJpPreview(); return; }
+    var jpScrollBtn = t.closest('[data-jp-scroll]');
+    if (jpScrollBtn) {
+      var jpTarget = document.getElementById(jpScrollBtn.getAttribute('data-jp-scroll'));
+      if (jpTarget && jpTarget.scrollIntoView) jpTarget.scrollIntoView({ behavior:'smooth', block:'start' });
       return;
     }
     var goAdminBtn = t.closest('[data-go-admin]');

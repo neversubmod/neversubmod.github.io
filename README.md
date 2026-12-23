@@ -8,7 +8,8 @@
 ## 화면 구성 / Views
 
 - 첫 화면(모드 목록): `https://neversubmod.github.io/` 또는 `#list` — **모드 (Mods) | 맵 (Maps)** 탭 · CAR MOD / REAL HARVEST MOD + 커뮤니티 모드
-- 맵 목록: `#maps` — 승인된 커뮤니티 맵 목록 (탈출맵·점프맵·건축·도시·서바이벌·미니게임·기타)
+- 맵 목록: `#maps` — 공식 맵 2종(한반도 맵 · 일본 열도 맵) + 승인된 커뮤니티 맵 목록 (탈출맵·점프맵·건축·도시·서바이벌·미니게임·기타)
+- 공식 맵 상세 — 한반도 맵: `#korea-peninsula` · 일본 열도 맵: `#japan-map` — 히어로·홍보영상·고화질 지도 미리보기(클릭 확대)·지형/랜드마크·다운로드(Java 26.3 월드 ZIP, Bedrock은 Chunker 변환 안내)
 - CAR MOD 상세: `#car-mod` — 설명·트레일러·29종 레시피·다운로드·설치 가이드·갤러리
 - REAL HARVEST MOD 상세: `#real-harvest` — 설명·홍보영상·500종 요리 도감(카테고리·한/영 검색)·레시피 시트·다운로드·설치 가이드
 - 상세 화면 상단의 `← 모드 목록` 버튼과 브라우저 뒤로가기를 목록 ↔ 상세를 오갈 수 있습니다.
@@ -48,6 +49,7 @@ SDK(`firebase-app.js`, `firebase-auth.js`, `firebase-firestore.js` 11.0.2)는 �
   - `real-harvest-fabric-1.0.0.jar`
   - `real-harvest-forge-1.0.0.jar`
   - `real-harvest-bedrock.mcaddon`
+- 공식 맵(한반도 맵 · 일본 열도 맵) — `downloads/korea-peninsula-java-26.3-1024x1536.zip` · `downloads/japan-map-java-26.3.zip`, `media/kp_preview_large.png` · `media/jp_preview.png`, `media/korea-peninsula-promo-seamless.mp4` · `media/japan-map-promo.mp4`, `media/kp_hero.jpg` · `media/jp_hero.jpg`
 - `.nojekyll` — GitHub Pages가 파일명을 건드리지 않도록 설정
 
 ## 다운로드 / Download
