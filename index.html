@@ -3538,10 +3538,21 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     COMMUNITY.loading = true;
     COMMUNITY.error = false;
     renderCommunity();
+    var settled = false;
+    var timer = setTimeout(function(){
+      if (settled) return;
+      settled = true;
+      COMMUNITY.loading = false;
+      COMMUNITY.error = true;
+      renderCommunity();
+    }, 9000);
     loadFirebase().then(function(){
       var q = FB.api.query(FB.api.collection(FB.db, 'community_mods'), FB.api.where('status', '==', 'approved'));
       return FB.api.getDocs(q);
     }).then(function(snap){
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
       var out = [];
       snap.forEach(function(d){ out.push(normalizeMod(d.id, d.data() || {})); });
       out.sort(function(a, b){ return (b.updatedAtMs || b.createdAtMs) - (a.updatedAtMs || a.createdAtMs); });
@@ -3551,6 +3562,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       COMMUNITY.error = false;
       renderCommunity();
     }).catch(function(){
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
       COMMUNITY.loading = false;
       COMMUNITY.error = true;
       COMMUNITY.started = true;
@@ -3877,12 +3891,24 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     ADMIN_STATE.error = false;
     renderAdminLists();
     var admin = isAdmin();
+    var adminSettled = false;
+    var adminTimer = setTimeout(function(){
+      if (adminSettled) return;
+      adminSettled = true;
+      ADMIN_STATE.loading = false;
+      ADMIN_STATE.loaded = false;
+      ADMIN_STATE.error = true;
+      renderAdminView();
+    }, 10000);
     loadFirebase().then(function(){
       var modsCol = FB.api.collection(FB.db, 'community_mods');
       var mineQ = FB.api.query(modsCol, FB.api.where('authorUid', '==', FB.user.uid));
       var allP = admin ? FB.api.getDocs(modsCol) : Promise.resolve(null);
       return Promise.all([FB.api.getDocs(mineQ), allP]);
     }).then(function(res){
+      if (adminSettled) return;
+      adminSettled = true;
+      clearTimeout(adminTimer);
       var mine = [];
       res[0].forEach(function(d){ mine.push(normalizeMod(d.id, d.data() || {})); });
       mine.sort(function(a, b){ return b.createdAtMs - a.createdAtMs; });
@@ -3902,6 +3928,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       ADMIN_STATE.error = false;
       renderAdminView();
     }).catch(function(){
+      if (adminSettled) return;
+      adminSettled = true;
+      clearTimeout(adminTimer);
       ADMIN_STATE.loading = false;
       ADMIN_STATE.loaded = false;
       ADMIN_STATE.error = true;
@@ -4055,9 +4084,20 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     }
     MOD_STATE = { id: docId, loading: true, error: false, notFound: false, doc: null, title: '' };
     renderModDetail();
+    var modSettled = false;
+    var modTimer = setTimeout(function(){
+      if (modSettled || MOD_STATE.id !== docId) return;
+      modSettled = true;
+      MOD_STATE.loading = false;
+      MOD_STATE.error = true;
+      renderModDetail();
+    }, 10000);
     loadFirebase().then(function(){
       return FB.api.getDoc(FB.api.doc(FB.db, 'community_mods', docId));
     }).then(function(snap){
+      if (modSettled) return;
+      modSettled = true;
+      clearTimeout(modTimer);
       if (MOD_STATE.id !== docId) return;
       if (!snap || !snap.exists()) { MOD_STATE.loading = false; MOD_STATE.notFound = true; renderModDetail(); return; }
       var data = snap.data() || {};
@@ -4072,6 +4112,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       renderModDetail();
       if (VIEW === 'mod' && MOD_ID === docId) document.title = MOD_STATE.title + ' — NEVERSUB MOD';
     }).catch(function(){
+      if (modSettled) return;
+      modSettled = true;
+      clearTimeout(modTimer);
       if (MOD_STATE.id !== docId) return;
       MOD_STATE.loading = false; MOD_STATE.error = true; renderModDetail();
     });
