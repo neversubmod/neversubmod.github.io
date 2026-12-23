@@ -3525,7 +3525,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     return box;
   }
   function ensureCommunityLoaded(){
-    if (COMMUNITY.loaded || COMMUNITY.loading) { renderCommunity(); return; }
+    if (COMMUNITY.loaded || COMMUNITY.loading || COMMUNITY.started) { renderCommunity(); return; }
     communityFetch();
   }
   function resetCommunityCache(){
