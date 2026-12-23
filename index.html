@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#0f1419">
 <meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="vzD535DmKD2DzPDR5P512BSkpq_ZRbmrJeQ23szH_Lw">
-<title>NEVERSUB MOD</title>
-<meta name="description" content="NEVERSUB MOD — Minecraft 26.3용 자동차·고속도로·터널·교량·데저트 이글 모드 (Fabric / Forge / Bedrock)">
-<meta property="og:title" content="NEVERSUB MOD">
-<meta property="og:description" content="Minecraft 26.3용 자동차·고속도로·터널·교량·데저트 이글 모드 (Fabric / Forge / Bedrock)">
+<title>NEVERSUB MOD — CAR MOD · REAL HARVEST MOD</title>
+<meta name="description" content="NEVERSUB MOD 공식 멀티 모드 허브 — Minecraft 26.3 CAR MOD(자동차·고속도로·터널·교량)와 REAL HARVEST MOD(작물 116종·세계 요리 500종·가구 200종) (Fabric / Forge / Bedrock)">
+<meta property="og:title" content="NEVERSUB MOD — CAR MOD · REAL HARVEST MOD">
+<meta property="og:description" content="Minecraft 26.3 CAR MOD(자동차·고속도로)와 REAL HARVEST MOD(작물 116종·세계 요리 500종) 공식 허브 (Fabric / Forge / Bedrock)">
 <meta property="og:url" content="https://neversubmod.github.io/">
 <meta property="og:image" content="https://neversubmod.github.io/media/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,7 +36,7 @@ try { if (localStorage.getItem('nsm_lang') === 'en') { document.documentElement.
 html{scroll-behavior:smooth; overflow-x:hidden}
 html.no-scroll, html.no-scroll body{overflow:hidden}
 body{
-  margin:0; padding-top:60px; min-height:100vh; overflow-x:hidden;
+  margin:0; padding-top:112px; min-height:100vh; overflow-x:hidden;
   font-family:Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', sans-serif;
   background:radial-gradient(1200px 500px at 70% -160px, rgba(27,217,106,.09), transparent 65%), var(--bg);
   color:var(--text); line-height:1.5; -webkit-text-size-adjust:100%;
@@ -159,7 +159,7 @@ code{
 .tabs{
   display:flex; gap:4px; padding:5px; border-radius:12px;
   background:var(--panel); border:1px solid var(--line);
-  overflow-x:auto; scrollbar-width:none; scroll-margin-top:74px;
+  overflow-x:auto; scrollbar-width:none; scroll-margin-top:126px;
 }
 .tabs::-webkit-scrollbar{display:none}
 .tab{
@@ -174,7 +174,7 @@ code{
 .sub{margin:3px 0 0; font-size:12.5px; color:var(--quiet); line-height:1.55}
 
 /* ---------- 설명 탭 ---------- */
-#trailerCard{scroll-margin-top:76px}
+#trailerCard, #rhTrailerCard{scroll-margin-top:128px}
 .trailer-head{display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:12px}
 .dur-badge{
   flex-shrink:0; font-family:'JetBrains Mono', monospace; font-size:11.5px; font-weight:500;
@@ -220,7 +220,7 @@ code{
 
 /* ---------- 호환성 사이드바 ---------- */
 .compat{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px}
-@media(min-width:961px){.compat{position:sticky; top:76px}}
+@media(min-width:961px){.compat{position:sticky; top:128px}}
 .compat-head{display:flex; align-items:center; gap:8px; margin:0 0 6px; font-size:15px; font-weight:800}
 .compat-head svg{width:20px; height:20px; color:var(--green); flex-shrink:0}
 .kv{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:12.5px}
@@ -414,6 +414,166 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
 }
 .toast.show{opacity:1; transform:translate(-50%, 0)}
 
+/* ==========================================================================
+   NEVERSUB MOD v2 — 멀티 모드 허브 & REAL HARVEST MOD
+   ========================================================================== */
+/* ---------- 상단 고정 모드 스위처 ---------- */
+.modebar{
+  position:fixed; top:60px; left:0; right:0; height:52px; z-index:180;
+  background:rgba(12,17,22,.94); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.modebar-in{max-width:1180px; height:52px; margin:0 auto; padding:0 20px; display:flex; align-items:center; gap:12px; min-width:0}
+.mode-seg{display:flex; align-items:center; gap:4px; padding:4px; border-radius:11px; background:var(--panel); border:1px solid var(--line); min-width:0}
+.mode-btn{
+  height:40px; padding:0 13px; border-radius:8px; display:inline-flex; align-items:center; gap:7px;
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+  font-weight:800; font-size:14.5px; letter-spacing:.5px; color:var(--quiet); white-space:nowrap;
+}
+.mode-btn svg{width:17px; height:17px; flex-shrink:0}
+.mode-btn:hover{color:var(--text)}
+.mode-btn.on{color:var(--ink); background:linear-gradient(180deg,#2ee07a,#16a34a); box-shadow:0 2px 10px rgba(27,217,106,.25)}
+.mode-btn[data-mode="rh"].on{color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308); box-shadow:0 2px 10px rgba(250,204,21,.25)}
+.mode-btn .mode-sub{font-family:Pretendard, 'Noto Sans KR', system-ui, sans-serif; font-weight:600; font-size:11.5px; letter-spacing:0; opacity:.8}
+.mode-btn.on .mode-sub{opacity:.78}
+.mode-rev{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:10px; font-weight:600; padding:1px 5px; border-radius:999px; border:1px solid currentColor; opacity:.75}
+.modebar-note{margin-left:auto; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-size:11px; font-weight:700; letter-spacing:1.1px; color:var(--faint); white-space:nowrap}
+
+/* ---------- REAL HARVEST MOD 히어로 ---------- */
+.rh-hero .hero-badge{color:#fde047; background:rgba(250,204,21,.13); border-color:rgba(250,204,21,.45)}
+.rh-hero h1{font-size:clamp(34px, 5.9vw, 76px); letter-spacing:.5px}
+.rh-hero .btn-hero{background:linear-gradient(180deg,#fde047,#eab308); color:#2a1a00; box-shadow:0 6px 22px rgba(250,204,21,.3), inset 0 1px 0 rgba(255,255,255,.4)}
+.rh-feat svg{color:var(--gold)}
+
+/* ---------- 홍보영상 (native video, preload=metadata) ---------- */
+.promo-frame{position:relative; aspect-ratio:16/9; width:100%; border-radius:12px; overflow:hidden; background:#05080b; border:1px solid var(--line2); margin-top:12px}
+.promo-frame video{display:block; width:100%; height:100%; object-fit:contain; background:#000}
+.promo-note{margin:8px 2px 0; font-size:11.5px; color:var(--faint); line-height:1.6}
+
+/* ---------- 다른 모드 안내 카드 (사이드바) ---------- */
+.other-mode{margin-top:12px; padding-top:12px; border-top:1px solid var(--line)}
+.other-mode-btn{
+  width:100%; min-height:54px; padding:9px 12px; border-radius:10px; background:var(--surface); border:1px solid var(--line2);
+  display:flex; align-items:center; gap:10px; text-align:left; color:var(--text);
+}
+.other-mode-btn:active{background:var(--surface2)}
+.other-mode-btn svg{width:22px; height:22px; flex-shrink:0; color:var(--gold)}
+.other-mode-btn.car-link svg{color:var(--green)}
+.other-mode-btn .om-txt{min-width:0}
+.other-mode-btn b{display:block; font-size:13px; font-weight:800; line-height:1.3}
+.other-mode-btn span.om-sub{display:block; font-size:11px; color:var(--quiet); line-height:1.45}
+.other-mode-btn .om-go{margin-left:auto; color:var(--green); font-weight:800; font-size:12px; white-space:nowrap; flex-shrink:0}
+.other-mode-btn[data-mode="rh"] .om-go{color:var(--gold)}
+
+/* ---------- 500종 요리 도감 ---------- */
+.chip .chip-n{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:10.5px; opacity:.75; margin-left:4px}
+.dish-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+.dish{
+  background:var(--surface); border:1px solid var(--line); border-radius:11px; padding:12px 13px;
+  display:flex; flex-direction:column; gap:7px; min-width:0;
+}
+.dish-top{display:flex; align-items:flex-start; gap:8px}
+.dish-name{flex:1; min-width:0; margin:0; font-size:14px; font-weight:800; line-height:1.35; overflow-wrap:anywhere}
+.dish-alt{display:block; margin-top:2px; font-size:11px; font-weight:600; color:var(--faint); letter-spacing:.1px; overflow-wrap:anywhere}
+.dish-station{
+  flex-shrink:0; margin-top:1px; font-size:10.5px; font-weight:700; color:var(--gold); white-space:nowrap;
+  background:rgba(250,204,21,.1); border:1px solid rgba(250,204,21,.35); border-radius:999px; padding:2px 7px;
+}
+.dish-tags{display:flex; gap:5px; flex-wrap:wrap}
+.dish-cat{color:#57ef98; border-color:rgba(27,217,106,.4); background:rgba(27,217,106,.1)}
+.dish-id{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:10px; color:var(--faint); background:rgba(255,255,255,.03)}
+.dish-ing{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:5px}
+.dish-ing li{
+  font-size:11.5px; color:#cad7e1; background:rgba(255,255,255,.045); border:1px solid var(--line);
+  border-radius:6px; padding:2px 7px; line-height:1.45; overflow-wrap:anywhere;
+}
+.dish-empty{padding:26px 12px; text-align:center; color:var(--quiet); font-size:13px; background:var(--surface); border:1px dashed var(--line2); border-radius:11px; grid-column:1/-1}
+.dish-state{padding:34px 14px; text-align:center; color:var(--quiet); font-size:13px; background:var(--surface); border:1px dashed var(--line2); border-radius:11px}
+.dish-more-wrap{display:flex; justify-content:center; margin-top:14px}
+.dish-foot-note{margin:10px 2px 0; font-size:11.5px; color:var(--faint); line-height:1.6}
+
+/* ---------- REAL HARVEST MOD 다운로드 (직접 파일 링크) ---------- */
+a.btn-green, a.btn-outline, a.quick-btn{text-decoration:none}
+a.btn-green:active, a.btn-outline:active, a.quick-btn:active{transform:translateY(1px)}
+a.quick-btn:hover{background:var(--surface2)}
+.dl-actions .dl-note{font-size:11px; color:var(--faint)}
+
+/* ---------- 첫 화면: 모드 목록 (랜딩) ---------- */
+body.is-list{padding-top:60px}
+body.is-list .modebar{display:none}
+body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display:none}
+.landing{
+  position:relative; overflow:hidden; min-height:calc(100vh - 60px); display:flex; align-items:center;
+  background:
+    radial-gradient(720px 360px at 16% 0%, rgba(27,217,106,.15), transparent 65%),
+    radial-gradient(720px 360px at 86% 6%, rgba(250,204,21,.13), transparent 65%);
+}
+.landing::before{
+  content:''; position:absolute; inset:0; pointer-events:none; opacity:.55;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse 80% 70% at 50% 28%, #000 28%, transparent 78%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 28%, #000 28%, transparent 78%);
+}
+.landing-in{position:relative; z-index:1; padding-top:48px; padding-bottom:60px}
+.landing-badge{
+  display:inline-flex; align-items:center; gap:6px; margin:0 0 12px;
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+  font-size:12.5px; font-weight:700; letter-spacing:.9px; color:#5cf09a;
+  background:rgba(27,217,106,.13); border:1px solid rgba(27,217,106,.45); border-radius:999px; padding:5px 11px;
+}
+.landing-title{
+  margin:0; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+  font-weight:800; text-transform:uppercase; font-size:clamp(40px, 6.2vw, 76px); line-height:.95; letter-spacing:1px;
+  background:linear-gradient(180deg,#fde047 15%, #eab308 85%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(70,42,0,.65)) drop-shadow(0 8px 22px rgba(0,0,0,.55));
+  width:fit-content; max-width:100%;
+}
+.landing-sub{margin:12px 0 26px; font-size:clamp(13.5px, 1.5vw, 16px); color:#d7e1e9; font-weight:500; max-width:640px; line-height:1.62; overflow-wrap:anywhere}
+.mode-cards{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.mode-card{
+  display:flex; flex-direction:column; min-width:0; padding:0; overflow:hidden; text-align:left;
+  background:var(--panel); border:1px solid var(--line2); border-radius:16px; color:var(--text);
+  box-shadow:0 10px 30px rgba(0,0,0,.28); transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.mc-thumb{position:relative; display:block; width:100%; aspect-ratio:16/8.2; overflow:hidden; background:#0b1015}
+.mc-thumb img{width:100%; height:100%; object-fit:cover; transition:transform .35s ease}
+.mc-thumb::after{content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,12,16,.06) 0%, rgba(8,12,16,.12) 44%, rgba(8,12,16,.88) 100%)}
+.mc-badge{
+  position:absolute; z-index:1; left:12px; bottom:12px;
+  font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+  font-weight:800; font-size:clamp(20px, 2.4vw, 28px); letter-spacing:.6px; line-height:1;
+  color:var(--ink); background:linear-gradient(180deg,#2ee07a,#16a34a); padding:5px 12px; border-radius:8px;
+  box-shadow:0 4px 14px rgba(0,0,0,.35);
+}
+.mc-badge.rh{color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
+.mc-body{display:flex; flex-direction:column; gap:9px; padding:15px 16px}
+.mc-head{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.mc-name{font-size:18px; font-weight:800; letter-spacing:.1px; line-height:1.25}
+.mc-ver{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:10.5px; font-weight:600; color:var(--quiet); border:1px solid var(--line2); border-radius:999px; padding:1px 7px}
+.mc-desc{font-size:12.8px; line-height:1.62; color:#c8d6e0; overflow-wrap:anywhere}
+.mc-chips{display:flex; flex-wrap:wrap; gap:6px}
+.mc-chip{display:inline-flex; align-items:center; min-height:26px; padding:0 9px; border-radius:999px; font-size:11px; font-weight:700; color:#d7e2ea; background:var(--surface); border:1px solid var(--line2); white-space:nowrap}
+.mc-chip.gold{color:var(--gold); background:rgba(250,204,21,.1); border-color:rgba(250,204,21,.4); white-space:normal; text-align:left; line-height:1.4; padding:3px 9px}
+.mc-go{display:flex; align-items:center; gap:6px; margin-top:2px; padding-top:10px; border-top:1px solid var(--line); font-size:12.5px; font-weight:800; color:var(--green)}
+.rh-card .mc-go{color:var(--gold)}
+.landing-foot{margin:16px 2px 0; text-align:center; font-size:11.5px; color:var(--faint); line-height:1.6}
+@media(hover:hover){
+  .mode-card:hover{transform:translateY(-3px); box-shadow:0 16px 36px rgba(0,0,0,.38)}
+  .mode-card.car-card:hover{border-color:rgba(27,217,106,.65)}
+  .mode-card.rh-card:hover{border-color:rgba(250,204,21,.7)}
+  .mode-card:hover .mc-thumb img{transform:scale(1.045)}
+}
+
+/* 모드 상세 상단바의 뒤로가기 버튼 */
+.back-btn{
+  flex-shrink:0; height:40px; padding:0 11px; border-radius:9px; border:1px solid var(--line2); background:var(--surface);
+  display:inline-flex; align-items:center; gap:5px; color:var(--text); font-size:12.5px; font-weight:700; white-space:nowrap;
+}
+.back-btn:hover{background:var(--surface2)}
+.back-btn svg{width:14px; height:14px; color:var(--green)}
+
 /* ---------- 반응형 ---------- */
 @media(max-width:960px){
   .nav-menu{display:none}
@@ -452,9 +612,38 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
   .card{padding:13px}
   .wrap{padding:0 12px}
 }
+/* ---------- v2 멀티 모드 반응형 ---------- */
+@media(max-width:960px){
+  .modebar-note{display:none}
+}
+@media(max-width:860px){
+  .mode-cards{grid-template-columns:1fr; gap:14px}
+}
+@media(max-width:760px){
+  .mode-btn{padding:0 10px; font-size:13px; gap:6px}
+  .mode-btn .mode-sub{display:none}
+  .mode-rev{display:none}
+}
+@media(max-width:640px){
+  .dish-grid{grid-template-columns:1fr}
+  .landing-in{padding-top:32px; padding-bottom:44px}
+}
+@media(max-width:400px){
+  .modebar-in{padding:0 8px; gap:5px}
+  .back-btn{padding:0 7px; font-size:11.5px; gap:3px; height:38px}
+  .back-btn svg{width:13px; height:13px}
+  .mode-seg{flex:1; min-width:0; gap:2px; padding:3px}
+  .mode-btn{flex:1; justify-content:center; padding:0 4px; font-size:11.5px; gap:4px; height:38px}
+  .mode-btn svg{width:14px; height:14px}
+  .landing-in{padding-top:28px; padding-bottom:40px}
+  .landing-title{font-size:36px}
+  .rh-hero h1{font-size:30px}
+  .landing-sub{margin:10px 0 20px}
+  .mc-body{padding:13px}
+}
 </style>
 </head>
-<body>
+<body class="is-list">
 
 <!-- ============ 상단 고정 네비바 ============ -->
 <header class="nav">
@@ -463,7 +652,7 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
             aria-label="메뉴" data-ko-aria="메뉴" data-en-aria="Menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <button class="brand" type="button" data-goto="desc" aria-label="NEVERSUB MOD 홈" data-ko-aria="NEVERSUB MOD 홈" data-en-aria="NEVERSUB MOD home">
+    <button class="brand" type="button" data-brand aria-label="NEVERSUB MOD 홈" data-ko-aria="NEVERSUB MOD 홈" data-en-aria="NEVERSUB MOD home">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
         <rect x="3" y="5" width="9" height="9" rx="1.6" fill="#facc15"/>
         <rect x="3" y="18" width="9" height="9" rx="1.6" fill="#eab308"/>
@@ -475,8 +664,8 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
     </button>
     <nav class="nav-menu" aria-label="주요 메뉴" data-ko-aria="주요 메뉴" data-en-aria="Main menu">
       <button class="nav-link" type="button" data-goto="desc" data-ko="홈" data-en="Home">홈</button>
-      <button class="nav-link" type="button" data-goto="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
-      <button class="nav-link" type="button" data-goto="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
+      <button class="nav-link" type="button" data-goto="trailer" data-navkey="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
+      <button class="nav-link" type="button" data-goto="recipes" data-navkey="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
       <button class="nav-link" type="button" data-goto="download" data-ko="다운로드" data-en="Downloads">다운로드</button>
       <button class="nav-link" type="button" data-goto="guide" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
     </nav>
@@ -495,14 +684,94 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
 
 <div class="mobile-menu" id="mobileMenu" hidden>
   <button type="button" data-goto="desc" data-ko="홈" data-en="Home">홈</button>
-  <button type="button" data-goto="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
-  <button type="button" data-goto="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
+  <button type="button" data-goto="trailer" data-navkey="trailer" data-ko="트레일러" data-en="Trailer">트레일러</button>
+  <button type="button" data-goto="recipes" data-navkey="recipes" data-ko="레시피" data-en="Recipes">레시피</button>
+  <button type="button" data-goto="sheet" data-mode-only="rh" data-ko="레시피 시트" data-en="Recipe Sheet">레시피 시트</button>
   <button type="button" data-goto="download" data-ko="다운로드" data-en="Downloads">다운로드</button>
   <button type="button" data-goto="guide" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
-  <button type="button" data-goto="gallery" data-ko="갤러리" data-en="Gallery">갤러리</button>
+  <button type="button" data-goto="gallery" data-mode-only="car" data-ko="갤러리" data-en="Gallery">갤러리</button>
 </div>
 
-<!-- ============ 히어로 ============ -->
+<!-- ============ 모드 상세 상단바: ← 모드 목록 + 모드 스위처 ============ -->
+<div class="modebar" role="navigation" aria-label="모드 전환" data-ko-aria="모드 전환" data-en-aria="Switch mod">
+  <div class="modebar-in">
+    <button class="back-btn" type="button" data-goto-list>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      <span data-ko="모드 목록" data-en="All Mods">모드 목록</span>
+    </button>
+    <div class="mode-seg" role="group" aria-label="NEVERSUB MOD 모드 선택" data-ko-aria="NEVERSUB MOD 모드 선택" data-en-aria="Choose a NEVERSUB MOD mod">
+      <button class="mode-btn on" type="button" data-mode="car" aria-pressed="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l1.6-4.2A2 2 0 0 1 7.5 5.5h9a2 2 0 0 1 1.9 1.3L20 11v5h-2.2"/><path d="M6.2 16H4v-5h16"/><circle cx="7.5" cy="16" r="1.8"/><circle cx="16.5" cy="16" r="1.8"/><path d="M9.3 16h5.4"/></svg>
+        <span class="mode-name">CAR MOD</span>
+        <span class="mode-sub" data-ko="자동차·고속도로" data-en="Cars &amp; Highways">자동차·고속도로</span>
+        <span class="mode-rev">v1.0.5</span>
+      </button>
+      <button class="mode-btn" type="button" data-mode="rh" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
+        <span class="mode-name">REAL HARVEST MOD</span>
+        <span class="mode-sub" data-ko="농사·요리 500종" data-en="Farming &amp; 500 Dishes">농사·요리 500종</span>
+        <span class="mode-rev">v1.0.0</span>
+      </button>
+    </div>
+    <span class="modebar-note">NEVERSUB MOD · 2 MODES</span>
+  </div>
+</div>
+
+<!-- ============ 첫 화면: 모드 목록 (랜딩) ============ -->
+<div class="mode-view" id="view-list">
+  <section class="landing" aria-label="NEVERSUB MOD 모드 목록" data-ko-aria="NEVERSUB MOD 모드 목록" data-en-aria="NEVERSUB MOD mod list">
+    <div class="wrap landing-in">
+      <div class="landing-badge">NEVERSUB MOD · MINECRAFT 26.3</div>
+      <h1 class="landing-title">NEVERSUB MOD</h1>
+      <p class="landing-sub" data-ko="Minecraft 26.3에서 즐기는 두 가지 모드 — 자동차·고속도로 모드와 농사·요리 모드. 원하는 모드 카드를 눌러 설명·영상·레시피·다운로드를 확인하세요." data-en="Two mods for Minecraft 26.3 — a cars &amp; highways mod and a farming &amp; cooking mod. Tap a mod card to see its description, videos, recipes and downloads.">Minecraft 26.3에서 즐기는 두 가지 모드 — 자동차·고속도로 모드와 농사·요리 모드. 원하는 모드 카드를 눌러 설명·영상·레시피·다운로드를 확인하세요.</p>
+
+      <div class="mode-cards">
+        <button class="mode-card car-card" type="button" data-open-mode="car" aria-label="CAR MOD 자세히 보기" data-ko-aria="CAR MOD 자세히 보기" data-en-aria="View CAR MOD details">
+          <span class="mc-thumb">
+            <img src="media/hero.jpg" alt="CAR MOD 미리보기"
+                 data-ko-alt="CAR MOD 미리보기 — 터널 앞 4인승 자동차와 초록 시공 미리보기"
+                 data-en-alt="CAR MOD preview — four-seater cars by a tunnel with the green placement preview">
+            <span class="mc-badge">CAR MOD</span>
+          </span>
+          <span class="mc-body">
+            <span class="mc-head"><b class="mc-name">CAR MOD</b><span class="mc-ver">v1.0.5</span></span>
+            <span class="mc-desc" data-ko="자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. 데저트 이글과 29종 레시피." data-en="Drive three 4-seater cars and auto-build highways, tunnels, bridges and roundabouts. Desert Eagle and 29 recipes.">자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. 데저트 이글과 29종 레시피.</span>
+            <span class="mc-chips">
+              <span class="mc-chip">Minecraft 26.3</span>
+              <span class="mc-chip">Fabric / Forge / Bedrock</span>
+              <span class="mc-chip gold">29종 레시피</span>
+            </span>
+            <span class="mc-go"><span data-ko="모드 설명 보기" data-en="View mod details">모드 설명 보기</span><span aria-hidden="true">→</span></span>
+          </span>
+        </button>
+
+        <button class="mode-card rh-card" type="button" data-open-mode="rh" aria-label="REAL HARVEST MOD 자세히 보기" data-ko-aria="REAL HARVEST MOD 자세히 보기" data-en-aria="View REAL HARVEST MOD details">
+          <span class="mc-thumb">
+            <img src="media/rh_hero.jpg" alt="REAL HARVEST MOD 미리보기"
+                 data-ko-alt="REAL HARVEST MOD 미리보기 — 옥수수·토마토·양배추가 자란 농장"
+                 data-en-alt="REAL HARVEST MOD preview — a farm of corn, tomatoes and cabbages">
+            <span class="mc-badge rh">REAL HARVEST MOD</span>
+          </span>
+          <span class="mc-body">
+            <span class="mc-head"><b class="mc-name">REAL HARVEST MOD</b><span class="mc-ver">v1.0.0</span></span>
+            <span class="mc-desc" data-ko="현실 작물 116종을 키우고 씻고 다져 세계 요리 500종을 만드는 농사·요리 모드. 과일나무 12종 · 조리기구 8종 · 식기 3종 · 테이블·의자 200종." data-en="Grow 116 real crops, wash and chop them, and cook 500 world dishes — 12 fruit trees, 8 kitchen stations, 3 tableware, 200 tables &amp; chairs.">현실 작물 116종을 키우고 씻고 다져 세계 요리 500종을 만드는 농사·요리 모드. 과일나무 12종 · 조리기구 8종 · 식기 3종 · 테이블·의자 200종.</span>
+            <span class="mc-chips">
+              <span class="mc-chip">Minecraft 26.3</span>
+              <span class="mc-chip">Fabric / Forge / Bedrock</span>
+              <span class="mc-chip gold">116종 작물 · 500종 요리 · 200종 가구</span>
+            </span>
+            <span class="mc-go"><span data-ko="모드 설명 보기" data-en="View mod details">모드 설명 보기</span><span aria-hidden="true">→</span></span>
+          </span>
+        </button>
+      </div>
+
+      <p class="landing-foot" data-ko="카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다." data-en="Tap a card to open that mod’s description, videos, recipes, downloads and install guide. In a mod screen, use the ‘All Mods’ button at the top to come back anytime.">카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다.</p>
+    </div>
+  </section>
+</div><!-- /#view-list -->
+
+<div class="mode-view" id="mode-car">
+<!-- ============ CAR MOD 히어로 ============ -->
 <section class="hero" id="top">
   <img class="hero-img" src="media/hero.jpg"
        alt="고속도로 터널 앞 4인승 자동차와 초록 시공 미리보기"
@@ -512,9 +781,9 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
   <div class="hero-in">
     <div class="hero-badge">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.2 6.8L22 12l-6.8 3.2L12 22l-3.2-6.8L2 12l6.8-3.2z"/></svg>
-      <span>NEW RELEASE · v1.0.5</span>
+      <span>NEVERSUB MOD · NEW RELEASE · v1.0.5</span>
     </div>
-    <h1>NEVERSUB MOD</h1>
+    <h1>CAR MOD</h1>
     <p class="hero-sub"
        data-ko="자동차 · 고속도로 · 터널 · 다리 · 데저트 이글 · 29종 레시피 (Minecraft 26.3)"
        data-en="Cars · Highways · Tunnels · Bridges · Desert Eagle · 29 Recipes (Minecraft 26.3)">자동차 · 고속도로 · 터널 · 다리 · 데저트 이글 · 29종 레시피 (Minecraft 26.3)</p>
@@ -853,10 +1122,483 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
             <span>Bedrock .mcaddon</span><span class="q-file">446 KB</span>
           </button>
         </div>
+        <div class="other-mode">
+          <div class="quick-title" data-ko="다른 모드" data-en="MORE MODES">다른 모드</div>
+          <button class="other-mode-btn" type="button" data-mode="rh">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
+            <span class="om-txt">
+              <b>REAL HARVEST MOD</b>
+              <span class="om-sub" data-ko="작물 116종 · 세계 요리 500종 · 가구 200종" data-en="116 crops · 500 dishes · 200 furniture">작물 116종 · 세계 요리 500종 · 가구 200종</span>
+            </span>
+            <span class="om-go" aria-hidden="true">→</span>
+          </button>
+        </div>
       </div>
     </aside>
   </div>
 </div>
+</div><!-- /#mode-car -->
+
+<!-- ==========================================================================
+     REAL HARVEST MOD 뷰
+     ========================================================================== -->
+<div class="mode-view" id="mode-rh" hidden>
+
+<!-- ============ REAL HARVEST MOD 히어로 ============ -->
+<section class="hero rh-hero" id="top-rh">
+  <img class="hero-img" src="media/rh_hero.jpg"
+       alt="REAL HARVEST MOD 농장 미리보기"
+       data-ko-alt="REAL HARVEST MOD 농장 미리보기 — 옥수수·토마토·양배추가 자란 밭과 연못"
+       data-en-alt="REAL HARVEST MOD farm preview — corn, tomatoes and cabbages growing beside a pond">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.2 6.8L22 12l-6.8 3.2L12 22l-3.2-6.8L2 12l6.8-3.2z"/></svg>
+      <span>NEVERSUB MOD · NEW RELEASE · v1.0.0</span>
+    </div>
+    <h1>REAL HARVEST MOD</h1>
+    <p class="hero-sub"
+       data-ko="현실 작물 116종 · 과일나무 12종 · 세계 요리 500종 · 조리기구 8종 · 테이블·의자 200종 (Minecraft 26.3)"
+       data-en="116 real crops · 12 fruit trees · 500 world dishes · 8 kitchen stations · 200 tables &amp; chairs (Minecraft 26.3)">현실 작물 116종 · 과일나무 12종 · 세계 요리 500종 · 조리기구 8종 · 테이블·의자 200종 (Minecraft 26.3)</p>
+    <div class="hero-cta">
+      <button class="btn-hero" type="button" data-goto="download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+        <span>DOWNLOAD NOW</span>
+      </button>
+      <div class="plat-badges">
+        <span class="plat">Fabric
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="plat">Forge
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="plat">Bedrock Addon
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+    <div class="maincol">
+
+      <!-- 탭 -->
+      <div class="tabs" role="tablist" aria-label="REAL HARVEST MOD 페이지 섹션" data-ko-aria="REAL HARVEST MOD 페이지 섹션" data-en-aria="REAL HARVEST MOD page sections">
+        <button class="tab on" type="button" role="tab" id="rh-tab-desc" data-tab="desc" aria-controls="rh-panel-desc" aria-selected="true" data-ko="설명" data-en="Description">설명</button>
+        <button class="tab" type="button" role="tab" id="rh-tab-recipes" data-tab="recipes" aria-controls="rh-panel-recipes" aria-selected="false" data-ko="요리 도감 (500)" data-en="Dish Codex (500)">요리 도감 (500)</button>
+        <button class="tab" type="button" role="tab" id="rh-tab-sheet" data-tab="sheet" aria-controls="rh-panel-sheet" aria-selected="false" data-ko="레시피 시트" data-en="Recipe Sheet">레시피 시트</button>
+        <button class="tab" type="button" role="tab" id="rh-tab-download" data-tab="download" aria-controls="rh-panel-download" aria-selected="false" data-ko="버전·다운로드" data-en="Versions &amp; Download">버전·다운로드</button>
+        <button class="tab" type="button" role="tab" id="rh-tab-guide" data-tab="guide" aria-controls="rh-panel-guide" aria-selected="false" data-ko="설치 가이드" data-en="Install Guide">설치 가이드</button>
+      </div>
+
+      <!-- ===== 설명 ===== -->
+      <section class="panel on" id="rh-panel-desc" role="tabpanel" aria-labelledby="rh-tab-desc">
+        <div class="card" id="rhTrailerCard">
+          <div class="trailer-head">
+            <div>
+              <h2 class="h2" data-ko="공식 홍보영상" data-en="Official Promo Video">공식 홍보영상</h2>
+              <p class="sub" data-ko="REAL HARVEST MOD 15초 쇼케이스 · 농장 → 주방 → 카페 테이블" data-en="REAL HARVEST MOD 15-second showcase · farm → kitchen → café table">REAL HARVEST MOD 15초 쇼케이스 · 농장 → 주방 → 카페 테이블</p>
+            </div>
+            <span class="dur-badge">0:15</span>
+          </div>
+          <div class="promo-frame">
+            <video controls preload="metadata" playsinline poster="media/rh_promo_poster.jpg"
+                   aria-label="REAL HARVEST MOD 공식 홍보영상" data-ko-aria="REAL HARVEST MOD 공식 홍보영상" data-en-aria="REAL HARVEST MOD official promo video">
+              <source src="media/real-harvest-promo.mp4" type="video/mp4">
+              <span data-ko="브라우저가 영상을 재생하지 못하면 media/real-harvest-promo.mp4를 직접 열어 주세요." data-en="If your browser cannot play the video, open media/real-harvest-promo.mp4 directly.">브라우저가 영상을 재생하지 못하면 media/real-harvest-promo.mp4를 직접 열어 주세요.</span>
+            </video>
+          </div>
+          <p class="promo-note" data-ko="※ 이 홍보영상은 AI로 만든 쇼케이스라 실제 게임 안 모델과 조금 다를 수 있습니다. 실제 모습은 레시피 시트와 게임 플레이로 확인해 주세요." data-en="※ This promo video is an AI-made showcase and may differ slightly from the in-game models. Check the recipe sheet and gameplay for the real look.">※ 이 홍보영상은 AI로 만든 쇼케이스라 실제 게임 안 모델과 조금 다를 수 있습니다. 실제 모습은 레시피 시트와 게임 플레이로 확인해 주세요.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="개요 및 주요 기능" data-en="Overview &amp; Features">개요 및 주요 기능</h2>
+          <div class="feat-grid rh-feat">
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
+              <div>
+                <h3 data-ko="작물 116종" data-en="116 Crops">작물 116종</h3>
+                <p data-ko="과일 36 · 채소 32 · 뿌리채소 20 · 곡식/콩/견과 28. 경작지에 심어 4단계로 자라고 뼛가루로 키웁니다. 씨앗 추출·야생 풀 씨앗 드랍도 지원합니다." data-en="36 fruits, 32 vegetables, 20 roots and 28 grains/beans/nuts. Plant seeds on farmland, grow through 4 stages and use bonemeal. Seeds come from crops or wild grass.">과일 36 · 채소 32 · 뿌리채소 20 · 곡식/콩/견과 28. 경작지에 심어 4단계로 자라고 뼛가루로 키웁니다. 씨앗 추출·야생 풀 씨앗 드랍도 지원합니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13l-4-3M12 13l4-3M12 16l-4-3M12 16l4-3"/><circle cx="12" cy="6" r="2.6"/></svg>
+              <div>
+                <h3 data-ko="과일나무 12종" data-en="12 Fruit Trees">과일나무 12종</h3>
+                <p data-ko="복숭아·배·감·귤·오렌지·레몬·체리·바나나·망고·코코넛·자두·무화과. 묘목을 심어 키우고 과일 잎을 우클릭/파괴하면 열매와 묘목을 얻습니다." data-en="Peach, pear, persimmon, tangerine, orange, lemon, cherry, banana, mango, coconut, plum and fig. Grow saplings and harvest or break the fruit leaves for fruit and saplings.">복숭아·배·감·귤·오렌지·레몬·체리·바나나·망고·코코넛·자두·무화과. 묘목을 심어 키우고 과일 잎을 우클릭/파괴하면 열매와 묘목을 얻습니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h16v5H4z"/><path d="M7 14V7h10v7M10 11h4"/></svg>
+              <div>
+                <h3 data-ko="손질 재료 7종 (싱크대 · 도마)" data-en="7 Processed Ingredients (Sink · Board)">손질 재료 7종 (싱크대 · 도마)</h3>
+                <p data-ko="싱크대 우클릭으로 씻은 재료 4종(과일·채소·뿌리·곡식), 도마 우클릭으로 다진 재료 3종(과일·채소·뿌리)을 만듭니다." data-en="Right-click the Kitchen Sink for 4 washed ingredients (fruit, vegetable, root, grain) and the Chopping Board for 3 chopped ones (fruit, vegetable, root).">싱크대 우클릭으로 씻은 재료 4종(과일·채소·뿌리·곡식), 도마 우클릭으로 다진 재료 3종(과일·채소·뿌리)을 만듭니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14v9H5z"/><path d="M8 9V7M16 9V7M5 13h14M9 21v-3M15 21v-3"/></svg>
+              <div>
+                <h3 data-ko="조리기구 8종" data-en="8 Kitchen Stations">조리기구 8종</h3>
+                <p data-ko="싱크대 · 도마 · 냄비 · 프라이팬 · 믹서기 · 요리용 작업대 · 오븐 · 전자레인지. 모두 일반 작업대에서 조합합니다." data-en="Kitchen Sink, Chopping Board, Cooking Pot, Frying Pan, Blender, Cooking Table, Oven and Microwave — all crafted at the vanilla crafting table.">싱크대 · 도마 · 냄비 · 프라이팬 · 믹서기 · 요리용 작업대 · 오븐 · 전자레인지. 모두 일반 작업대에서 조합합니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+              <div>
+                <h3 data-ko="세계 요리 500종" data-en="500 World Dishes">세계 요리 500종</h3>
+                <p data-ko="12개 카테고리(핵심 49 + 생성 451). 전부 요리용 작업대 전용 레시피라 일반 조합대에서는 보이지 않고, 재료가 맞으면 자동으로 완성됩니다." data-en="12 categories (49 core + 451 generated). All use the Cooking Table–only recipe type, so they never appear in the vanilla table and auto-complete when ingredients match.">12개 카테고리(핵심 49 + 생성 451). 전부 요리용 작업대 전용 레시피라 일반 조합대에서는 보이지 않고, 재료가 맞으면 자동으로 완성됩니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3h0M21 12h0"/></svg>
+              <div>
+                <h3 data-ko="식기 3종" data-en="3 Tableware">식기 3종</h3>
+                <p data-ko="접시(블록, 테이블 플레이팅) · 젓가락 · 숟가락. 테이블과 의자 위에 차려 식탁 분위기를 냅니다." data-en="Plate (block, for table plating), chopsticks and spoon — set the table to make your café look finished.">접시(블록, 테이블 플레이팅) · 젓가락 · 숟가락. 테이블과 의자 위에 차려 식탁 분위기를 냅니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l4-3 4 3v11M12 20V6l4-3 4 3v14"/><path d="M2 20h20"/></svg>
+              <div>
+                <h3 data-ko="테이블 100종 · 의자 100종" data-en="100 Tables · 100 Chairs">테이블 100종 · 의자 100종</h3>
+                <p data-ko="재질 10 × 스타일 10 = 가구 200종. 재질·스타일마다 고유 조합법(중복 0건)과 고유 텍스처가 들어 있습니다." data-en="10 materials × 10 styles = 200 furniture pieces — each with its own unique recipe (zero duplicates) and texture.">재질 10 × 스타일 10 = 가구 200종. 재질·스타일마다 고유 조합법(중복 0건)과 고유 텍스처가 들어 있습니다.</p>
+              </div>
+            </div>
+            <div class="feat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 9l2 2 4-4M9 15l2 2 4-4"/></svg>
+              <div>
+                <h3 data-ko="서바이벌 제작 · 충돌 0건" data-en="Survival Craftable · Zero Conflicts">서바이벌 제작 · 충돌 0건</h3>
+                <p data-ko="모든 아이템을 서바이벌에서 제작할 수 있고, 모드 내부·바닐라 레시피와 겹치는 조합법이 0건입니다." data-en="Every item is craftable in survival, with zero recipe conflicts inside the mod or against vanilla recipes.">모든 아이템을 서바이벌에서 제작할 수 있고, 모드 내부·바닐라 레시피와 겹치는 조합법이 0건입니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="소개" data-en="About">소개</h2>
+          <p class="about-p"
+             data-ko-html="<b>REAL HARVEST MOD</b>는 Minecraft 26.3에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3)와 Bedrock Addon(v1.0.0) 세 가지로 제공됩니다."
+             data-en-html="<b>REAL HARVEST MOD</b> is a farming and cooking mod for Minecraft 26.3: grow real-world crops, wash and chop them, cook, and set tables and chairs. It includes 116 crops, 12 fruit trees, 7 processed ingredients, 8 kitchen stations, 500 world dishes, 3 tableware items and 200 tables and chairs. All 500 dishes use a <code>Cooking Table (cooking_table)</code>–only recipe type, so they never craft at the vanilla table; gather sink- and board-processed ingredients and right-click the Cooking Table to auto-craft any dish your inventory can make. It comes in three versions: Fabric, Forge (Java 26.3) and a Bedrock Addon (v1.0.0)."><b>REAL HARVEST MOD</b>는 Minecraft 26.3에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3)와 Bedrock Addon(v1.0.0) 세 가지로 제공됩니다.</p>
+          <div class="stat-row">
+            <span class="stat"><b>116</b><span data-ko="종 작물" data-en="Crops">종 작물</span></span>
+            <span class="stat"><b>500</b><span data-ko="종 세계 요리" data-en="World Dishes">종 세계 요리</span></span>
+            <span class="stat"><b>8</b><span data-ko="종 조리기구" data-en="Kitchen Stations">종 조리기구</span></span>
+            <span class="stat"><b>200</b><span data-ko="종 가구" data-en="Furniture">종 가구</span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 500종 요리 도감 ===== -->
+      <section class="panel" id="rh-panel-recipes" role="tabpanel" aria-labelledby="rh-tab-recipes">
+        <div class="card">
+          <h2 class="h2" data-ko="500종 세계 요리 도감" data-en="500-Dish World Codex">500종 세계 요리 도감</h2>
+          <p class="sub" data-ko="12개 카테고리 필터와 한글/영문 실시간 검색을 지원합니다. 모든 요리는 요리용 작업대(cooking_table) 전용 레시피입니다." data-en="Filter by 12 categories and search live in Korean or English. Every dish is a Cooking Table (cooking_table)–only recipe.">12개 카테고리 필터와 한글/영문 실시간 검색을 지원합니다. 모든 요리는 요리용 작업대(cooking_table) 전용 레시피입니다.</p>
+          <div class="search-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input id="rhDishSearch" type="search" autocomplete="off"
+                   placeholder="요리 이름·재료 검색 (한글/영문, 예: 딸기, kimchi, curry)"
+                   data-ko-ph="요리 이름·재료 검색 (한글/영문, 예: 딸기, kimchi, curry)"
+                   data-en-ph="Search dishes or ingredients (KO/EN, e.g. strawberry, kimchi, curry)"
+                   aria-label="500종 요리 검색" data-ko-aria="500종 요리 검색" data-en-aria="Search 500 dishes">
+          </div>
+          <div class="chips" id="rhDishChips" role="group" aria-label="요리 카테고리" data-ko-aria="요리 카테고리" data-en-aria="Dish categories"></div>
+          <div class="rec-tools">
+            <span class="rec-count" id="rhDishCount"></span>
+          </div>
+          <div class="dish-grid" id="rhDishGrid">
+            <div class="dish-state" data-ko="요리 도감을 불러오는 중…" data-en="Loading the dish codex…">요리 도감을 불러오는 중…</div>
+          </div>
+          <div class="dish-more-wrap">
+            <button class="btn-outline" type="button" id="rhDishMore" data-more-dishes hidden></button>
+          </div>
+          <p class="dish-foot-note" data-ko="도감 목록은 media/dishes_500.json에서 불러오며, 재료 이름은 모드의 한국어/영어 lang 파일과 맞췄습니다." data-en="The dish list is loaded from media/dishes_500.json, and ingredient names follow the mod’s Korean/English lang files.">도감 목록은 media/dishes_500.json에서 불러오며, 재료 이름은 모드의 한국어/영어 lang 파일과 맞췄습니다.</p>
+        </div>
+      </section>
+
+      <!-- ===== 레시피 시트 ===== -->
+      <section class="panel" id="rh-panel-sheet" role="tabpanel" aria-labelledby="rh-tab-sheet">
+        <div class="card">
+          <h2 class="h2" data-ko="조리기구 8종 &amp; 식기 3종 레시피 시트" data-en="Kitchen Stations (8) &amp; Tableware (3) Recipe Sheet">조리기구 8종 & 식기 3종 레시피 시트</h2>
+          <p class="sub" data-ko="마크 26.3 원본 텍스처 기준 레시피 시트입니다. 이미지를 누르거나 오른쪽 위 버튼으로 확대 / 원래 크기를 바꿀 수 있습니다." data-en="Recipe sheet based on Minecraft 26.3 vanilla textures. Tap the image or the top-right button to switch between zoomed and fit-to-width.">마크 26.3 원본 텍스처 기준 레시피 시트입니다. 이미지를 누르거나 오른쪽 위 버튼으로 확대 / 원래 크기를 바꿀 수 있습니다.</p>
+          <div class="book-wrap" id="rhBookWrap">
+            <div class="book-view" id="rhBookView">
+              <img id="rhRecImg" src="media/rh-recipe-sheet-1-kitchen.png"
+                   alt="REAL HARVEST MOD 조리기구 8종 &amp; 식기 3종 레시피 시트"
+                   data-ko-alt="REAL HARVEST MOD 조리기구 8종 &amp; 식기 3종 레시피 시트"
+                   data-en-alt="REAL HARVEST MOD kitchen stations (8) &amp; tableware (3) recipe sheet">
+            </div>
+            <button class="zoom-btn" id="rhZoomBtn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>
+              <span class="z-in" data-ko="확대" data-en="Zoom">확대</span>
+              <span class="z-out" data-ko="원래 크기" data-en="Fit width">원래 크기</span>
+            </button>
+          </div>
+          <p class="book-hint" data-ko="도감 이미지를 누르거나 오른쪽 위 버튼을 누르면 확대 / 원래 크기로 전환됩니다." data-en="Tap the sheet image or the top-right button to switch between zoomed and fit-to-width.">도감 이미지를 누르거나 오른쪽 위 버튼을 누르면 확대 / 원래 크기로 전환됩니다.</p>
+        </div>
+        <div class="card">
+          <h2 class="h2" data-ko="실제 요리 5단계 흐름" data-en="5-Step Cooking Flow">실제 요리 5단계 흐름</h2>
+          <ol class="steps">
+            <li data-html data-ko-html="<b>재배·수확</b> — 경작지에 씨앗을 심고 4단계 성장(뼛가루 사용 가능) 후 수확합니다. 작물 116종(과일·채소·뿌리·곡식/콩/견과)." data-en-html="<b>Grow &amp; harvest</b> — plant seeds on farmland, grow through 4 stages (bonemeal works) and harvest. 116 crops across fruits, vegetables, roots and grains/beans/nuts."></li>
+            <li data-html data-ko-html="<b>싱크대 우클릭</b> — 작물 1개를 씻어 <code>씻은 재료</code> 4종(과일·채소·뿌리·곡식)으로 만듭니다." data-en-html="<b>Right-click the Kitchen Sink</b> — wash 1 crop into one of 4 <code>washed ingredients</code> (fruit, vegetable, root, grain)."></li>
+            <li data-html data-ko-html="<b>도마 우클릭</b> — 씻은 재료를 <code>다진 재료</code> 3종(과일·채소·뿌리)으로 만듭니다(제작대 보조 조합도 가능)." data-en-html="<b>Right-click the Chopping Board</b> — turn washed ingredients into 3 <code>chopped ingredients</code> (fruit, vegetable, root); a crafting-table helper recipe also exists."></li>
+            <li data-html data-ko-html="<b>요리용 작업대 우클릭</b> — 인벤토리 재료로 만들 수 있는 500종 요리 중 하나를 찾아 재료를 소모하고 요리를 지급합니다(스마트 조리)." data-en-html="<b>Right-click the Cooking Table</b> — it finds one of the 500 dishes your inventory can make, consumes the ingredients and gives you the dish (smart cooking)."></li>
+            <li data-html data-ko-html="<b>식탁 차리기</b> — 테이블 100종 · 의자 100종 · 접시·젓가락·숟가락으로 카페·식당을 꾸밉니다." data-en-html="<b>Set the table</b> — decorate a café or restaurant with 100 tables, 100 chairs and the plate, chopsticks and spoon."></li>
+          </ol>
+          <p class="g-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.2"/></svg>
+            <span data-ko="냄비·프라이팬·믹서기·오븐·전자레인지 같은 다른 조리기구는 테마별 대표 요리 안내와 조리 연출(사운드·파티클)을 보여 줍니다." data-en="The other stations (Cooking Pot, Frying Pan, Blender, Oven, Microwave) show themed dish hints and cooking effects (sounds and particles).">냄비·프라이팬·믹서기·오븐·전자레인지 같은 다른 조리기구는 테마별 대표 요리 안내와 조리 연출(사운드·파티클)을 보여 줍니다.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== 버전·다운로드 ===== -->
+      <section class="panel" id="rh-panel-download" role="tabpanel" aria-labelledby="rh-tab-download">
+        <div class="card">
+          <h2 class="h2" data-ko="버전 · 다운로드" data-en="Versions &amp; Downloads">버전 · 다운로드</h2>
+          <p class="sub" data-ko="실제 모드 파일 3종을 이 브라우저에서 바로 내려받습니다. 세 버전 모두 작물 116종·세계 요리 500종·가구 200종을 담고 있습니다." data-en="Download the actual mod files right in this browser. All three versions include 116 crops, 500 world dishes and 200 furniture pieces.">실제 모드 파일 3종을 이 브라우저에서 바로 내려받습니다. 세 버전 모두 작물 116종·세계 요리 500종·가구 200종을 담고 있습니다.</p>
+        </div>
+        <div class="dl-list">
+          <article class="dl-card" data-plat="rh-fabric">
+            <div class="dl-top">
+              <svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M15 4v3h3"/><path d="M9 12h6M9 15.5h6"/></svg>
+              <div class="dl-head">
+                <h3 class="dl-title">Fabric <span class="plat-pill">Java 26.3</span></h3>
+                <p class="dl-meta">real-harvest-fabric-1.0.0.jar · 1.86 MB (1,954,407 bytes) · <span data-ko="버전 1.0.0" data-en="Version 1.0.0">버전 1.0.0</span></p>
+              </div>
+            </div>
+            <p class="dl-req">Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25</p>
+            <div class="dl-changes">
+              <h4 data-ko="포함 콘텐츠 · 검증" data-en="What’s included · Verified">포함 콘텐츠 · 검증</h4>
+              <ul>
+                <li data-ko="작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종" data-en="116 crops · 12 fruit trees · 7 processed ingredients · 8 kitchen stations · 3 tableware · 200 furniture">작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종</li>
+                <li data-ko="세계 요리 500종 — 요리용 작업대(cooking_table) 전용 realharvest:cooking" data-en="500 world dishes — Cooking Table (cooking_table)–only realharvest:cooking recipes">세계 요리 500종 — 요리용 작업대(cooking_table) 전용 realharvest:cooking</li>
+                <li data-ko="총 349블록 · 974아이템 · 842레시피(일반 조합 342 + 요리 500) · 레시피 충돌 0건" data-en="349 blocks · 974 items · 842 recipes (342 crafting + 500 cooking) · zero recipe conflicts">총 349블록 · 974아이템 · 842레시피(일반 조합 342 + 요리 500) · 레시피 충돌 0건</li>
+                <li data-ko="뼛가루 4단계 성장 · 싱크대/도마 손질 · 스마트 조리 · 의자 4방향 회전" data-en="4-stage bonemeal growth · sink/board processing · smart cooking · 4-way chair facing">뼛가루 4단계 성장 · 싱크대/도마 손질 · 스마트 조리 · 의자 4방향 회전</li>
+              </ul>
+            </div>
+            <div class="dl-warn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.2"/></svg>
+              <p data-ko="헤드리스 26.3 Fabric 전용 서버에서 블록·아이템·레시피 등록과 RCON 동작 테스트 24/24를 통과했습니다. 실제 인게임 렌더링과 우클릭 조리 체감은 기기에서 확인이 필요합니다." data-en="Passed block, item and recipe registration plus 24/24 RCON behaviour tests on a headless 26.3 Fabric server. In-game rendering and right-click cooking feel still need a check on your device.">헤드리스 26.3 Fabric 전용 서버에서 블록·아이템·레시피 등록과 RCON 동작 테스트 24/24를 통과했습니다. 실제 인게임 렌더링과 우클릭 조리 체감은 기기에서 확인이 필요합니다.</p>
+            </div>
+            <div class="dl-actions">
+              <a class="btn-green" href="downloads/real-harvest-fabric-1.0.0.jar" download data-rhd="fabric">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+                <span data-ko="다운로드" data-en="Download">다운로드</span> · 1.86 MB
+              </a>
+              <span class="dl-count" data-rhcount="fabric">내 브라우저 다운로드 0회</span>
+            </div>
+          </article>
+
+          <article class="dl-card" data-plat="rh-forge">
+            <div class="dl-top">
+              <svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M15 4v3h3"/><path d="M9 12h6M9 15.5h6"/></svg>
+              <div class="dl-head">
+                <h3 class="dl-title">Forge <span class="plat-pill">Java 26.3</span></h3>
+                <p class="dl-meta">real-harvest-forge-1.0.0.jar · 1.84 MB (1,934,517 bytes) · <span data-ko="버전 1.0.0" data-en="Version 1.0.0">버전 1.0.0</span></p>
+              </div>
+            </div>
+            <p class="dl-req">Forge 26.3-66.1.13 · Java 25</p>
+            <div class="dl-changes">
+              <h4 data-ko="포함 콘텐츠 · 검증" data-en="What’s included · Verified">포함 콘텐츠 · 검증</h4>
+              <ul>
+                <li data-ko="작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종" data-en="116 crops · 12 fruit trees · 7 processed ingredients · 8 kitchen stations · 3 tableware · 200 furniture">작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종</li>
+                <li data-ko="세계 요리 500종 — 요리용 작업대(cooking_table) 전용 realharvest:cooking" data-en="500 world dishes — Cooking Table (cooking_table)–only realharvest:cooking recipes">세계 요리 500종 — 요리용 작업대(cooking_table) 전용 realharvest:cooking</li>
+                <li data-ko="총 349블록 · 974아이템 · 839레시피(일반 조합 339 + 요리 500) · 레시피 중복 0건" data-en="349 blocks · 974 items · 839 recipes (339 crafting + 500 cooking) · zero duplicate recipes">총 349블록 · 974아이템 · 839레시피(일반 조합 339 + 요리 500) · 레시피 중복 0건</li>
+                <li data-ko="한글/영어 언어 키 1,118개 완비 · 아이템·모델·텍스처 참조 누락 0건" data-en="1,118 Korean/English lang keys complete · zero missing item, model or texture references">한글/영어 언어 키 1,118개 완비 · 아이템·모델·텍스처 참조 누락 0건</li>
+              </ul>
+            </div>
+            <div class="dl-warn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.2"/></svg>
+              <p data-ko="헤드리스 26.3 Forge 전용 서버에서 RCON 테스트 22/22를 통과했습니다(빌드 오류 0, 레시피 중복 0). 실제 인게임 렌더링과 우클릭 조리 체감은 기기에서 확인이 필요합니다." data-en="Passed 22/22 RCON tests on a headless 26.3 Forge server (zero build errors, zero duplicate recipes). In-game rendering and right-click cooking feel still need a check on your device.">헤드리스 26.3 Forge 전용 서버에서 RCON 테스트 22/22를 통과했습니다(빌드 오류 0, 레시피 중복 0). 실제 인게임 렌더링과 우클릭 조리 체감은 기기에서 확인이 필요합니다.</p>
+            </div>
+            <div class="dl-actions">
+              <a class="btn-green" href="downloads/real-harvest-forge-1.0.0.jar" download data-rhd="forge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+                <span data-ko="다운로드" data-en="Download">다운로드</span> · 1.84 MB
+              </a>
+              <span class="dl-count" data-rhcount="forge">내 브라우저 다운로드 0회</span>
+            </div>
+          </article>
+
+          <article class="dl-card" data-plat="rh-bedrock">
+            <div class="dl-top">
+              <svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+              <div class="dl-head">
+                <h3 class="dl-title">Bedrock Addon <span class="plat-pill gold">v1.0.0</span></h3>
+                <p class="dl-meta">real-harvest-bedrock.mcaddon · 1.71 MB (1,788,146 bytes) · <span data-ko="버전 1.0.0" data-en="Version 1.0.0">버전 1.0.0</span></p>
+              </div>
+            </div>
+            <p class="dl-req">Minecraft Bedrock · @minecraft/server 2.0.0 · min_engine_version 1.21.90</p>
+            <div class="dl-changes">
+              <h4 data-ko="포함 콘텐츠 · 검증" data-en="What’s included · Verified">포함 콘텐츠 · 검증</h4>
+              <ul>
+                <li data-ko="작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종" data-en="116 crops · 12 fruit trees · 7 processed ingredients · 8 kitchen stations · 3 tableware · 200 furniture">작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종</li>
+                <li data-ko="세계 요리 500종 — rh:cooking_table 전용(rh_cooking_table 태그)" data-en="500 world dishes — rh:cooking_table only (rh_cooking_table tag)">세계 요리 500종 — rh:cooking_table 전용(rh_cooking_table 태그)</li>
+                <li data-ko="총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,211/1,211 통과" data-en="348 blocks · 754 items · 839 recipes · 1,211/1,211 static, ZIP and script checks passed">총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,211/1,211 통과</li>
+                <li data-ko="행동 팩 + 리소스 팩 포함(.mcaddon) · 싱크대 씻기 · 도마 다지기 · 조리기구 8종 반응" data-en="Behavior + resource packs in one .mcaddon · sink washing · board chopping · all 8 station responses">행동 팩 + 리소스 팩 포함(.mcaddon) · 싱크대 씻기 · 도마 다지기 · 조리기구 8종 반응</li>
+              </ul>
+            </div>
+            <div class="dl-warn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.2"/></svg>
+              <p data-ko="정적·ZIP·스크립트 검사 1,211/1,211을 통과했습니다. 실제 Bedrock 클라이언트 화면·지오메트리·조합 UI 표시는 기기에서 확인이 필요합니다." data-en="Passed 1,211/1,211 static, ZIP and script checks. Rendering, geometry and crafting UI on a real Bedrock client still need a check on your device.">정적·ZIP·스크립트 검사 1,211/1,211을 통과했습니다. 실제 Bedrock 클라이언트 화면·지오메트리·조합 UI 표시는 기기에서 확인이 필요합니다.</p>
+            </div>
+            <div class="dl-actions">
+              <a class="btn-green" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+                <span data-ko="다운로드" data-en="Download">다운로드</span> · 1.71 MB
+              </a>
+              <span class="dl-count" data-rhcount="bedrock">내 브라우저 다운로드 0회</span>
+            </div>
+          </article>
+        </div>
+        <p class="dl-foot-note" data-ko="‘내 브라우저 다운로드 횟수’는 이 브라우저(localStorage)에만 저장되는 개인 카운트이며 실제 전체 다운로드 수가 아닙니다." data-en="The ‘downloads in this browser’ count is a personal count stored only in this browser (localStorage) — not the real total download count.">‘내 브라우저 다운로드 횟수’는 이 브라우저(localStorage)에만 저장되는 개인 카운트이며 실제 전체 다운로드 수가 아닙니다.</p>
+      </section>
+
+      <!-- ===== 설치 가이드 ===== -->
+      <section class="panel" id="rh-panel-guide" role="tabpanel" aria-labelledby="rh-tab-guide">
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Android · Bedrock (.mcaddon)" data-en="Android · Bedrock (.mcaddon)">Android · Bedrock (.mcaddon)</h2>
+            <span class="g-badge">v1.0.0</span>
+          </div>
+          <p class="sub" data-ko="ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다." data-en="Open the file with a file manager like ZArchiver, import it into Minecraft, then activate the behavior and resource packs.">ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다.</p>
+          <ol class="steps">
+            <li data-html data-ko-html="<code>real-harvest-bedrock.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>real-harvest-bedrock.mcaddon</code> file."></li>
+            <li data-html data-ko-html="<b>ZArchiver</b>(또는 Files by Google)로 파일을 열고 앱 목록에서 <b>Minecraft</b>를 선택합니다." data-en-html="Open it with <b>ZArchiver</b> (or Files by Google) and choose <b>Minecraft</b> from the app list."></li>
+            <li data-html data-ko-html="마인크래프트를 실행해 <b>새 월드 만들기</b>(또는 기존 월드 편집)로 들어갑니다." data-en-html="Launch Minecraft and go to <b>Create New World</b> (or Edit an existing world)."></li>
+            <li data-html data-ko-html="<b>리소스 팩</b>과 <b>행동 팩</b>에서 <code>리얼 하베스트 모드</code>를 모두 활성화합니다." data-en-html="Activate both the <b>Resource Pack</b> and <b>Behavior Pack</b> named <code>Real Harvest Mod</code>."></li>
+          </ol>
+          <p class="g-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.2"/></svg>
+            <span data-ko="@minecraft/server 2.0.0 · min_engine_version 1.21.90 이상에서 동작합니다. 베드락은 싱크대·도마·조리기구 8종이 소모 없이 반응/연출 위주로 동작하며, 요리 500종은 요리용 작업대(rh:cooking_table)에서 제작합니다." data-en="Works on @minecraft/server 2.0.0 and min_engine_version 1.21.90+. On Bedrock the 8 stations respond with effects without consuming ingredients, and the 500 dishes are crafted at the Cooking Table (rh:cooking_table).">@minecraft/server 2.0.0 · min_engine_version 1.21.90 이상에서 동작합니다. 베드락은 싱크대·도마·조리기구 8종이 소모 없이 반응/연출 위주로 동작하며, 요리 500종은 요리용 작업대(rh:cooking_table)에서 제작합니다.</span>
+          </p>
+          <div class="g-dl">
+            <a class="btn-outline" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko=".mcaddon 다운로드" data-en="Download .mcaddon">.mcaddon 다운로드</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Java 26.3 · Fabric (.jar)" data-en="Java 26.3 · Fabric (.jar)">Java 26.3 · Fabric (.jar)</h2>
+            <span class="g-badge gold">1.0.0</span>
+          </div>
+          <ol class="steps">
+            <li data-html data-ko-html="<b>Fabric 공식 설치 관리자</b>로 Minecraft 26.3 프로필을 만듭니다(Fabric Loader 0.20.1+)." data-en-html="Create a Minecraft 26.3 profile with the <b>official Fabric installer</b> (Fabric Loader 0.20.1+)."></li>
+            <li data-html data-ko-html="<b>Fabric API 0.170.0+26.3</b>을 내려받아 <code>.minecraft/mods</code> 폴더에 넣습니다." data-en-html="Download <b>Fabric API 0.170.0+26.3</b> and put it in the <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<code>real-harvest-fabric-1.0.0.jar</code>를 같은 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>real-harvest-fabric-1.0.0.jar</code> into the same <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Fabric 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Fabric profile with <b>Java 25</b>."></li>
+          </ol>
+          <div class="g-dl">
+            <a class="btn-outline" href="downloads/real-harvest-fabric-1.0.0.jar" download data-rhd="fabric">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko="Fabric .jar 다운로드" data-en="Download Fabric .jar">Fabric .jar 다운로드</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="g-head">
+            <h2 class="h2" data-ko="Java 26.3 · Forge (.jar)" data-en="Java 26.3 · Forge (.jar)">Java 26.3 · Forge (.jar)</h2>
+            <span class="g-badge gold">1.0.0</span>
+          </div>
+          <ol class="steps">
+            <li data-html data-ko-html="<b>Forge 26.3-66.1.13</b> 설치 관리자로 Minecraft 26.3 프로필을 만듭니다." data-en-html="Create a Minecraft 26.3 profile with the <b>Forge 26.3-66.1.13</b> installer."></li>
+            <li data-html data-ko-html="<code>real-harvest-forge-1.0.0.jar</code>를 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>real-harvest-forge-1.0.0.jar</code> into the <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Forge 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Forge profile with <b>Java 25</b>."></li>
+            <li data-ko="Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다." data-en="Do not put the Fabric and Forge jars in the same mods folder — install only one.">Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다.</li>
+          </ol>
+          <div class="g-dl">
+            <a class="btn-outline" href="downloads/real-harvest-forge-1.0.0.jar" download data-rhd="forge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+              <span data-ko="Forge .jar 다운로드" data-en="Download Forge .jar">Forge .jar 다운로드</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h2" data-ko="조작법 요약" data-en="Controls Summary">조작법 요약</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-ko="동작" data-en="Action">동작</th>
+                  <th>Java (Fabric · Forge)</th>
+                  <th>Bedrock</th>
+                </tr>
+              </thead>
+              <tbody id="rhCtlBody"></tbody>
+            </table>
+          </div>
+          <p class="tbl-hint" data-ko="표는 좌우로 밀어서 볼 수 있습니다." data-en="Swipe the table sideways to see all columns.">표는 좌우로 밀어서 볼 수 있습니다.</p>
+          <p class="g-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.2"/></svg>
+            <span data-ko="세 버전 모두 헤드리스 서버·정적 검사를 통과했습니다. 실제 인게임 렌더링과 플레이어 우클릭 조리 체감은 기기에서 확인이 필요합니다." data-en="All three versions passed headless server and static checks. Actual in-game rendering and the feel of player right-click cooking still need a check on your device.">세 버전 모두 헤드리스 서버·정적 검사를 통과했습니다. 실제 인게임 렌더링과 플레이어 우클릭 조리 체감은 기기에서 확인이 필요합니다.</span>
+          </p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ============ REAL HARVEST MOD 호환성 사이드바 ============ -->
+    <aside class="sidecol">
+      <div class="compat">
+        <h2 class="compat-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1bd96a"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#04210f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-ko="호환성" data-en="Compatibility">호환성</span>
+        </h2>
+        <div class="kv">
+          <span class="k" data-ko="지원 버전" data-en="Minecraft Version">지원 버전</span>
+          <span class="v">Minecraft 26.3</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="플랫폼" data-en="Mod Loaders">플랫폼</span>
+          <span class="v">Fabric / Forge / Bedrock Addon</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="최신 버전" data-en="Latest Version">최신 버전</span>
+          <span class="v">Fabric 1.0.0 · Forge 1.0.0 · Bedrock 1.0.0</span>
+        </div>
+        <div class="kv stack">
+          <span class="k" data-ko="포함 콘텐츠" data-en="Included Content">포함 콘텐츠</span>
+          <span class="v" data-ko="작물 116종 · 과일나무 12종 · 세계 요리 500종 · 조리기구 8종 · 식기 3종 · 가구 200종" data-en="116 crops · 12 fruit trees · 500 world dishes · 8 kitchen stations · 3 tableware · 200 furniture">작물 116종 · 과일나무 12종 · 세계 요리 500종 · 조리기구 8종 · 식기 3종 · 가구 200종</span>
+        </div>
+        <div class="kv">
+          <span class="k" data-ko="제작" data-en="Created by">제작</span>
+          <span class="v" data-ko="황선우 (NEVERSUB MOD)" data-en="Hwang Seon-woo (NEVERSUB MOD)">황선우 (NEVERSUB MOD)</span>
+        </div>
+
+        <div class="quick-title" data-ko="빠른 다운로드" data-en="QUICK DOWNLOAD">빠른 다운로드</div>
+        <div class="quick">
+          <a class="quick-btn" href="downloads/real-harvest-fabric-1.0.0.jar" download data-rhd="fabric">
+            <span>Fabric .jar</span><span class="q-file">1.86 MB</span>
+          </a>
+          <a class="quick-btn" href="downloads/real-harvest-forge-1.0.0.jar" download data-rhd="forge">
+            <span>Forge .jar</span><span class="q-file">1.84 MB</span>
+          </a>
+          <a class="quick-btn" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
+            <span>Bedrock .mcaddon</span><span class="q-file">1.71 MB</span>
+          </a>
+        </div>
+        <div class="other-mode">
+          <div class="quick-title" data-ko="다른 모드" data-en="MORE MODES">다른 모드</div>
+          <button class="other-mode-btn car-link" type="button" data-mode="car">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l1.6-4.2A2 2 0 0 1 7.5 5.5h9a2 2 0 0 1 1.9 1.3L20 11v5h-2.2"/><path d="M6.2 16H4v-5h16"/><circle cx="7.5" cy="16" r="1.8"/><circle cx="16.5" cy="16" r="1.8"/><path d="M9.3 16h5.4"/></svg>
+            <span class="om-txt">
+              <b>CAR MOD</b>
+              <span class="om-sub" data-ko="자동차 3종 · 고속도로 · 29종 레시피" data-en="3 cars · highways · 29 recipes">자동차 3종 · 고속도로 · 29종 레시피</span>
+            </span>
+            <span class="om-go" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+</div><!-- /#mode-rh -->
 
 <footer class="footer">
   <div class="wrap">
@@ -943,6 +1685,10 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
     syncBookAlt();
     updateAllBookmarkUI();
     updateAllCountUI();
+    renderRhControls();
+    updateRhCountUI();
+    renderDishes();
+    applyNavLabels();
     var cv = $('#modalCap');
     if (!modal.hidden && lightboxIdx >= 0) {
       cv.textContent = L(GALLERY[lightboxIdx].cap);
@@ -1526,6 +2272,265 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
   }
 
   /* ==========================================================
+     멀티 모드 뷰 라우팅 (#list / #car-mod / #real-harvest)
+     ========================================================== */
+  var VIEW = 'list';
+  var TAB_STATE = { car: 'desc', rh: 'desc' };
+  var NAV_LABELS = {
+    car: { trailer: { ko:'트레일러', en:'Trailer' }, recipes: { ko:'레시피', en:'Recipes' } },
+    rh:  { trailer: { ko:'홍보영상', en:'Promo Video' }, recipes: { ko:'요리 도감', en:'Dish Codex' } }
+  };
+  function viewFromHash(){
+    var h = String(location.hash || '').toLowerCase();
+    if (h === '#car-mod' || h === '#car') return 'car';
+    if (h === '#real-harvest' || h === '#rh') return 'rh';
+    return 'list';
+  }
+  function hashForView(v){ return v === 'car' ? '#car-mod' : (v === 'rh' ? '#real-harvest' : '#list'); }
+  function applyNavLabels(){
+    var mode = VIEW === 'rh' ? 'rh' : 'car';
+    $$('[data-navkey]').forEach(function(el){
+      var key = el.getAttribute('data-navkey');
+      var t = NAV_LABELS[mode] && NAV_LABELS[mode][key];
+      if (t) el.textContent = L(t);
+    });
+  }
+  function setView(view, opts){
+    opts = opts || {};
+    if (view !== 'car' && view !== 'rh') view = 'list';
+    VIEW = view;
+    var isList = view === 'list';
+    document.body.classList.toggle('is-list', isList);
+    var listEl = document.getElementById('view-list');
+    var carEl = document.getElementById('mode-car');
+    var rhEl = document.getElementById('mode-rh');
+    if (listEl) listEl.hidden = !isList;
+    if (carEl) carEl.hidden = view !== 'car';
+    if (rhEl) rhEl.hidden = view !== 'rh';
+    $$('.mode-btn').forEach(function(b){
+      var on = b.getAttribute('data-mode') === view;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $$('[data-mode-only]').forEach(function(el){
+      el.hidden = el.getAttribute('data-mode-only') !== view;
+    });
+    closeMenu();
+    applyNavLabels();
+    if (!isList) {
+      goTab(TAB_STATE[view] || 'desc', false);
+      if (view === 'rh') loadDishes();
+    }
+    document.title = isList
+      ? 'NEVERSUB MOD — CAR MOD · REAL HARVEST MOD'
+      : (view === 'car' ? 'CAR MOD — NEVERSUB MOD' : 'REAL HARVEST MOD — NEVERSUB MOD');
+    if (opts.scroll !== false) {
+      try { window.scrollTo(0, 0); } catch (e) {}
+    }
+  }
+  function navigateView(view){
+    var h = hashForView(view);
+    if (String(location.hash || '').toLowerCase() === h) setView(view, {});
+    else location.hash = h;
+  }
+
+  /* ==========================================================
+     REAL HARVEST MOD — 500종 요리 도감 (media/dishes_500.json fetch)
+     ========================================================== */
+  var RH_CATS = [
+    { id:'all', ko:'전체', en:'All' },
+    { id:'core', ko:'핵심 요리', en:'Core Dishes' },
+    { id:'juice', ko:'주스', en:'Juice' },
+    { id:'smoothie', ko:'스무디·라씨', en:'Smoothies & Lassi' },
+    { id:'salad', ko:'샐러드', en:'Salads' },
+    { id:'soup', ko:'수프·스튜', en:'Soups & Stews' },
+    { id:'curry_rice', ko:'커리·라이스', en:'Curry & Rice' },
+    { id:'stir_fry', ko:'볶음·해시', en:'Stir-Fry & Hash' },
+    { id:'taco_wrap', ko:'타코·랩·토스트', en:'Tacos, Wraps & Toast' },
+    { id:'noodles', ko:'국수·파스타·리조또', en:'Noodles, Pasta & Risotto' },
+    { id:'pickle_sauce', ko:'잼·피클·소스·김치', en:'Jams, Pickles, Sauces & Kimchi' },
+    { id:'bake_dessert', ko:'파이·케이크·쿠키·구이', en:'Pies, Cakes, Cookies & Roasts' },
+    { id:'tea_detox', ko:'차·디톡스 워터', en:'Tea & Detox Water' }
+  ];
+  var RH_STATIONS = {
+    cooking_pot:{ ko:'냄비', en:'Cooking Pot' },
+    chopping_board:{ ko:'도마', en:'Chopping Board' },
+    blender:{ ko:'믹서기', en:'Blender' },
+    frying_pan:{ ko:'프라이팬', en:'Frying Pan' },
+    oven:{ ko:'오븐', en:'Oven' },
+    microwave:{ ko:'전자레인지', en:'Microwave' }
+  };
+  var ING_LABELS = {"minecraft:bowl":["그릇","Bowl"],"minecraft:bread":["빵","Bread"],"minecraft:egg":["달걀","Egg"],"minecraft:glass_bottle":["유리병","Glass Bottle"],"minecraft:milk_bucket":["우유 양동이","Milk Bucket"],"minecraft:sugar":["설탕","Sugar"],"minecraft:wheat":["밀","Wheat"],"realharvest:almond":["아몬드","Almond"],"realharvest:apricot":["살구","Apricot"],"realharvest:artichoke":["아티초크","Artichoke"],"realharvest:arugula":["루꼴라","Arugula"],"realharvest:asparagus":["아스파라거스","Asparagus"],"realharvest:avocado":["아보카도","Avocado"],"realharvest:banana":["바나나","Banana"],"realharvest:barley":["보리","Barley"],"realharvest:bean_sprout":["콩나물","Bean Sprout"],"realharvest:beet":["비트","Beet"],"realharvest:bell_pepper":["파프리카","Bell Pepper"],"realharvest:black_bean":["검은콩","Black Bean"],"realharvest:blueberry":["블루베리","Blueberry"],"realharvest:bok_choy":["청경채","Bok Choy"],"realharvest:broccoli":["브로콜리","Broccoli"],"realharvest:brussels_sprout":["방울양배추","Brussels Sprout"],"realharvest:buckwheat":["메밀","Buckwheat"],"realharvest:burdock":["우엉","Burdock"],"realharvest:cabbage":["양배추","Cabbage"],"realharvest:cassava":["카사바","Cassava"],"realharvest:cauliflower":["콜리플라워","Cauliflower"],"realharvest:celery":["샐러리","Celery"],"realharvest:cherry":["체리","Cherry"],"realharvest:cherry_tomato":["방울토마토","Cherry Tomato"],"realharvest:chickpea":["병아리콩","Chickpea"],"realharvest:chili_pepper":["고추","Chili Pepper"],"realharvest:chopped_fruit":["다진 과일","Chopped Fruit"],"realharvest:chopped_root":["다진 뿌리채소","Chopped Root"],"realharvest:chopped_vegetable":["다진 채소","Chopped Vegetable"],"realharvest:coconut":["코코넛","Coconut"],"realharvest:cooked_rice":["쌀밥","Cooked Rice"],"realharvest:corn":["옥수수","Corn"],"realharvest:cranberry":["크랜베리","Cranberry"],"realharvest:cucumber":["오이","Cucumber"],"realharvest:date_fruit":["대추야자","Date"],"realharvest:deodeok":["더덕","Deodeok"],"realharvest:dragon_fruit":["용과","Dragon Fruit"],"realharvest:durian":["두리안","Durian"],"realharvest:edamame":["에다마메","Edamame"],"realharvest:eggplant":["가지","Eggplant"],"realharvest:fava_bean":["잠두","Fava Bean"],"realharvest:fennel":["펜넬","Fennel"],"realharvest:fig":["무화과","Fig"],"realharvest:foxtail_millet":["조","Foxtail Millet"],"realharvest:garlic":["마늘","Garlic"],"realharvest:garlic_chive":["부추","Garlic Chive"],"realharvest:ginger":["생강","Ginger"],"realharvest:grape":["포도","Grape"],"realharvest:green_onion":["대파","Green Onion"],"realharvest:guava":["구아바","Guava"],"realharvest:jackfruit":["잭프루트","Jackfruit"],"realharvest:jalapeno":["할라피뇨","Jalapeno"],"realharvest:jicama":["히카마","Jicama"],"realharvest:kale":["케일","Kale"],"realharvest:kidney_bean":["강낭콩","Kidney Bean"],"realharvest:kiwi":["키위","Kiwi"],"realharvest:kohlrabi":["콜라비","Kohlrabi"],"realharvest:korean_melon":["참외","Korean Melon"],"realharvest:leek":["리크","Leek"],"realharvest:lemon":["레몬","Lemon"],"realharvest:lentil":["렌틸콩","Lentil"],"realharvest:lettuce":["상추","Lettuce"],"realharvest:lotus_root":["연근","Lotus Root"],"realharvest:lychee":["리치","Lychee"],"realharvest:mango":["망고","Mango"],"realharvest:mangosteen":["망고스틴","Mangosteen"],"realharvest:mung_bean":["녹두","Mung Bean"],"realharvest:napa_cabbage":["배추","Napa Cabbage"],"realharvest:oat":["귀리","Oat"],"realharvest:okra":["오크라","Okra"],"realharvest:olive":["올리브","Olive"],"realharvest:onion":["양파","Onion"],"realharvest:orange":["오렌지","Orange"],"realharvest:papaya":["파파야","Papaya"],"realharvest:parsnip":["파스닙","Parsnip"],"realharvest:passion_fruit":["패션프루트","Passion Fruit"],"realharvest:pea":["완두콩","Pea"],"realharvest:peach":["복숭아","Peach"],"realharvest:peanut":["땅콩","Peanut"],"realharvest:pear":["배","Pear"],"realharvest:perilla_leaf":["깻잎","Perilla Leaf"],"realharvest:perilla_seed":["들깨","Perilla Seed"],"realharvest:persimmon":["감","Persimmon"],"realharvest:pineapple":["파인애플","Pineapple"],"realharvest:plum":["자두","Plum"],"realharvest:pomegranate":["석류","Pomegranate"],"realharvest:quinoa":["퀴노아","Quinoa"],"realharvest:radish":["무","Radish"],"realharvest:raspberry":["라즈베리","Raspberry"],"realharvest:red_bean":["팥","Red Bean"],"realharvest:rhubarb":["루바브","Rhubarb"],"realharvest:rice":["쌀","Rice"],"realharvest:rutabaga":["루타바가","Rutabaga"],"realharvest:sesame":["참깨","Sesame"],"realharvest:shiitake":["표고버섯","Shiitake"],"realharvest:sorghum":["수수","Sorghum"],"realharvest:soybean":["대두","Soybean"],"realharvest:spelt":["스펠트밀","Spelt"],"realharvest:spinach":["시금치","Spinach"],"realharvest:starfruit":["스타프루트","Starfruit"],"realharvest:strawberry":["딸기","Strawberry"],"realharvest:sunflower_seed":["해바라기씨","Sunflower Seed"],"realharvest:sweet_potato":["고구마","Sweet Potato"],"realharvest:tangerine":["귤","Tangerine"],"realharvest:taro":["토란","Taro"],"realharvest:tomatillo":["토마티요","Tomatillo"],"realharvest:tomato":["토마토","Tomato"],"realharvest:turmeric":["강황","Turmeric"],"realharvest:turnip":["순무","Turnip"],"realharvest:washed_fruit":["씻은 과일","Washed Fruit"],"realharvest:washed_vegetable":["씻은 채소","Washed Vegetable"],"realharvest:yam":["마","Yam"],"realharvest:young_radish":["알타리무","Young Radish"],"realharvest:yuca":["유카","Yuca"],"realharvest:zucchini":["애호박","Zucchini"]};
+  var DISHES = null;
+  var DISH_ERR = false;
+  var DISH_LOADING = false;
+  var DISH_PAGE = 48;
+  var DISH_STATE = { cat:'all', q:'', limit: DISH_PAGE };
+
+  function loadDishes(){
+    if (DISHES || DISH_LOADING) return;
+    DISH_LOADING = true;
+    DISH_ERR = false;
+    renderDishes();
+    fetch('media/dishes_500.json')
+      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function(data){ DISH_LOADING = false; DISHES = Array.isArray(data) ? data : []; renderDishes(); })
+      .catch(function(){ DISH_LOADING = false; DISH_ERR = true; renderDishes(); });
+  }
+  function ingLabel(id){
+    var t = ING_LABELS[id];
+    if (t) return LANG === 'en' ? t[1] : t[0];
+    return String(id || '').split(':').pop().replace(/_/g, ' ');
+  }
+  function dishIngs(d){
+    var counts = {}, order = [];
+    (d.ingredients || []).forEach(function(id){
+      if (!counts[id]) { counts[id] = 0; order.push(id); }
+      counts[id]++;
+    });
+    return order.map(function(id){ return ingLabel(id) + (counts[id] > 1 ? ' ×' + counts[id] : ''); });
+  }
+  function dishHay(d){
+    var parts = [d.ko || '', d.en || '', d.dish_id || ''];
+    var st = RH_STATIONS[d.station];
+    if (st) parts.push(st.ko, st.en);
+    (d.ingredients || []).forEach(function(id){
+      parts.push(id, ingLabel(id));
+      var t = ING_LABELS[id];
+      if (t) parts.push(t[0], t[1]);
+    });
+    return parts.join(' ').toLowerCase();
+  }
+  function filteredDishes(){
+    if (!DISHES) return [];
+    var q = DISH_STATE.q.trim().toLowerCase();
+    var tokens = q ? q.split(/\s+/) : [];
+    return DISHES.filter(function(d){
+      if (DISH_STATE.cat !== 'all' && d.category !== DISH_STATE.cat) return false;
+      if (!tokens.length) return true;
+      var hay = dishHay(d);
+      return tokens.every(function(t){ return hay.indexOf(t) >= 0; });
+    });
+  }
+  function catLabel(id){ for (var i = 0; i < RH_CATS.length; i++){ if (RH_CATS[i].id === id) return L(RH_CATS[i]); } return id; }
+  function stationLabel(id){ var st = RH_STATIONS[id]; return st ? L(st) : String(id || ''); }
+  function renderDishChips(){
+    var box = document.getElementById('rhDishChips');
+    if (!box) return;
+    var counts = { all: DISHES ? DISHES.length : 0 };
+    if (DISHES) DISHES.forEach(function(d){ counts[d.category] = (counts[d.category] || 0) + 1; });
+    box.innerHTML = RH_CATS.map(function(c){
+      var n = counts[c.id] || 0;
+      var on = DISH_STATE.cat === c.id;
+      return '<button class="chip' + (on ? ' on' : '') + '" type="button" data-rhcat="' + c.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(L(c)) + '<span class="chip-n">' + n + '</span></button>';
+    }).join('');
+  }
+  function renderDishes(){
+    var grid = document.getElementById('rhDishGrid');
+    var cnt = document.getElementById('rhDishCount');
+    var more = document.getElementById('rhDishMore');
+    if (!grid) return;
+    renderDishChips();
+    if (!DISHES) {
+      if (cnt) cnt.textContent = '';
+      if (more) more.hidden = true;
+      if (DISH_ERR) {
+        grid.innerHTML = '<div class="dish-state">' + esc(L({ ko:'요리 도감을 불러오지 못했어요. 새로고침하거나 잠시 후 다시 시도해 주세요.', en:'Could not load the dish codex. Please refresh or try again.' })) + '</div>';
+      } else {
+        grid.innerHTML = '<div class="dish-state">' + esc(L({ ko:'요리 도감 500종을 불러오는 중…', en:'Loading 500 dishes…' })) + '</div>';
+      }
+      return;
+    }
+    var list = filteredDishes();
+    if (cnt) {
+      cnt.textContent = LANG === 'ko'
+        ? (list.length + '종 표시 · 전체 ' + DISHES.length + '종')
+        : (list.length + ' of ' + DISHES.length + ' dishes shown');
+    }
+    if (!list.length) {
+      grid.innerHTML = '<div class="dish-empty">' + esc(L({ ko:'검색 결과가 없습니다. 다른 검색어나 카테고리를 선택해 보세요.', en:'No dishes found. Try another search term or category.' })) + '</div>';
+      if (more) more.hidden = true;
+      return;
+    }
+    var shown = list.slice(0, DISH_STATE.limit);
+    grid.innerHTML = shown.map(function(d){
+      var name = LANG === 'en' ? d.en : d.ko;
+      var alt = LANG === 'en' ? d.ko : d.en;
+      var ings = dishIngs(d).map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('');
+      return '<article class="dish">' +
+        '<div class="dish-top">' +
+          '<h3 class="dish-name">' + esc(name) + '<span class="dish-alt">' + esc(alt) + '</span></h3>' +
+          '<span class="dish-station">' + esc(stationLabel(d.station)) + '</span>' +
+        '</div>' +
+        '<div class="dish-tags">' +
+          '<span class="rtag dish-cat">' + esc(catLabel(d.category)) + '</span>' +
+          '<span class="rtag dish-id">' + esc(d.dish_id) + '</span>' +
+        '</div>' +
+        '<ul class="dish-ing">' + ings + '</ul>' +
+      '</article>';
+    }).join('');
+    if (more) {
+      if (list.length > DISH_STATE.limit) {
+        var remain = list.length - DISH_STATE.limit;
+        more.hidden = false;
+        more.textContent = LANG === 'ko'
+          ? ('더 보기 (+' + Math.min(DISH_PAGE, remain) + ' · 남은 ' + remain + '종)')
+          : ('Show more (+' + Math.min(DISH_PAGE, remain) + ' · ' + remain + ' left)');
+      } else {
+        more.hidden = true;
+      }
+    }
+  }
+
+  function toggleRhZoom(){
+    var w = document.getElementById('rhBookWrap');
+    if (w) w.classList.toggle('zoomed');
+  }
+
+  /* ---------- REAL HARVEST MOD 조작법 표 ---------- */
+  var RH_GUIDE_ROWS = [
+    { a:{ ko:'작물 심기 · 수확', en:'Planting & harvesting' }, j:{ ko:'경작지에 씨앗을 심어 4단계 성장(뼛가루 가능) 후 수확', en:'Plant seeds on farmland, grow through 4 stages (bonemeal works) and harvest' }, b:{ ko:'동일', en:'Same' } },
+    { a:{ ko:'씻기 (싱크대)', en:'Washing (Kitchen Sink)' }, j:{ ko:'작물을 들고 싱크대 우클릭 — 씻은 재료 4종(과일·채소·뿌리·곡식)', en:'Right-click the Kitchen Sink holding a crop — 4 washed ingredients (fruit, vegetable, root, grain)' }, b:{ ko:'동일 (소모 없이 연출)', en:'Same (effect only, no consumption)' } },
+    { a:{ ko:'다지기 (도마)', en:'Chopping (Chopping Board)' }, j:{ ko:'씻은 재료를 들고 도마 우클릭 — 다진 재료 3종(과일·채소·뿌리)', en:'Right-click the Chopping Board holding a washed ingredient — 3 chopped ingredients (fruit, vegetable, root)' }, b:{ ko:'동일 (곡식은 안내)', en:'Same (grain shows a hint)' } },
+    { a:{ ko:'요리 (요리용 작업대)', en:'Cooking (Cooking Table)' }, j:{ ko:'요리용 작업대 우클릭 — 인벤토리로 만들 수 있는 500종 요리 중 하나를 자동 완성', en:'Right-click the Cooking Table — auto-crafts one of the 500 dishes your inventory can make' }, b:{ ko:'동일', en:'Same' } },
+    { a:{ ko:'다른 조리기구 5종', en:'Other 5 stations' }, j:{ ko:'냄비·프라이팬·믹서기·오븐·전자레인지 — 대표 요리 안내 + 조리 연출(사운드·파티클)', en:'Cooking Pot, Frying Pan, Blender, Oven, Microwave — dish hints and cooking effects (sounds, particles)' }, b:{ ko:'동일 (소모 없음)', en:'Same (no consumption)' } },
+    { a:{ ko:'과일나무', en:'Fruit trees' }, j:{ ko:'묘목을 심어 키우고 과일 잎을 우클릭/파괴하면 열매와 묘목을 획득', en:'Grow saplings; use or break fruit leaves for fruit and saplings' }, b:{ ko:'동일', en:'Same' } },
+    { a:{ ko:'의자', en:'Chairs' }, j:{ ko:'의자를 우클릭하면 앉아 쉬는 연출(사운드·파티클)', en:'Right-click a chair for a sit-and-rest effect (sound, particles)' }, b:{ ko:'우클릭 시 회전/연출', en:'Right-click rotation/effect' } },
+    { a:{ ko:'운영자 확인 명령 (Java)', en:'Operator check commands (Java)' }, j:{ ko:'/realharvest_test info | grow <pos> [n] | harvest <pos> | seedroll <pos> [n]', en:'/realharvest_test info | grow <pos> [n] | harvest <pos> | seedroll <pos> [n]' }, b:{ ko:'—', en:'—' } }
+  ];
+  function renderRhControls(){
+    var tb = document.getElementById('rhCtlBody');
+    if (!tb) return;
+    tb.innerHTML = RH_GUIDE_ROWS.map(function(r){
+      return '<tr><td>' + esc(L(r.a)) + '</td><td>' + esc(L(r.j)) + '</td><td>' + esc(L(r.b)) + '</td></tr>';
+    }).join('');
+  }
+
+  /* ---------- REAL HARVEST MOD 다운로드 카운트 (localStorage) ---------- */
+  function getRhCount(key){
+    var n = parseInt(LS.get('nsm_rh_dl_' + key) || '0', 10);
+    return isNaN(n) ? 0 : n;
+  }
+  function rhCountText(key){
+    var cnt = getRhCount(key);
+    return LANG === 'ko' ? ('내 브라우저 다운로드 ' + cnt + '회') : (cnt + (cnt === 1 ? ' download in this browser' : ' downloads in this browser'));
+  }
+  function updateRhCountUI(){
+    ['fabric', 'forge', 'bedrock'].forEach(function(key){
+      var txt = rhCountText(key);
+      $$('[data-rhcount="' + key + '"]').forEach(function(el){ el.textContent = txt; });
+    });
+  }
+  function bumpRhCount(key){
+    if (key !== 'fabric' && key !== 'forge' && key !== 'bedrock') return;
+    var n = getRhCount(key) + 1;
+    LS.set('nsm_rh_dl_' + key, String(n));
+    updateRhCountUI();
+    var file = 'real-harvest-' + (key === 'bedrock' ? 'bedrock.mcaddon' : key + '-1.0.0.jar');
+    toast(LANG === 'ko' ? (file + ' 다운로드를 시작했어요') : ('Downloading ' + file));
+  }
+
+  /* ==========================================================
      탭 · 네비 · 모바일 메뉴 · 토스트
      ========================================================== */
   var toastTimer = null;
@@ -1543,7 +2548,10 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
     if (!mm.hidden) { mm.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
   }
   function goTab(name, scrollTarget){
-    var tabs = $$('.tab');
+    if (VIEW === 'list') return;
+    var viewEl = document.getElementById(VIEW === 'rh' ? 'mode-rh' : 'mode-car');
+    if (!viewEl) return;
+    var tabs = $$('.tab', viewEl);
     var found = false;
     tabs.forEach(function(t){
       var on = t.getAttribute('data-tab') === name;
@@ -1552,13 +2560,16 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
       t.setAttribute('aria-selected', on ? 'true' : 'false');
     });
     if (!found) return;
-    $$('.panel').forEach(function(p){ p.classList.toggle('on', p.id === 'panel-' + name); });
+    TAB_STATE[VIEW] = name;
+    var prefix = VIEW === 'rh' ? 'rh-panel-' : 'panel-';
+    $$('.panel', viewEl).forEach(function(p){ p.classList.toggle('on', p.id === prefix + name); });
     $$('.nav-menu .nav-link').forEach(function(l){
       l.classList.toggle('on', l.getAttribute('data-goto') === name);
     });
     closeMenu();
-    if (name === 'download') preloadDownloads();
-    var target = scrollTarget === false ? null : (scrollTarget || document.querySelector('.tabs'));
+    if (name === 'download' && VIEW === 'car') preloadDownloads();
+    if (name === 'recipes' && VIEW === 'rh') loadDishes();
+    var target = scrollTarget === false ? null : (scrollTarget || viewEl.querySelector('.tabs'));
     if (target && target.scrollIntoView) {
       setTimeout(function(){ target.scrollIntoView({ behavior:'smooth', block:'start' }); }, 20);
     }
@@ -1581,14 +2592,39 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
       return;
     }
 
+    var backdrop = t.closest('#modalClose, #modalBackdrop');
+    if (backdrop) { closeLightbox(); return; }
+
+    var openMode = t.closest('[data-open-mode]');
+    if (openMode) { navigateView(openMode.getAttribute('data-open-mode')); return; }
+
+    var toList = t.closest('[data-goto-list]');
+    if (toList) { navigateView('list'); return; }
+
+    var brandBtn = t.closest('[data-brand]');
+    if (brandBtn) {
+      if (VIEW !== 'list') navigateView('list');
+      else { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); } }
+      return;
+    }
+
+    var modeBtn = t.closest('[data-mode]');
+    if (modeBtn) {
+      var mv = modeBtn.getAttribute('data-mode');
+      if (mv === 'car' || mv === 'rh') navigateView(mv);
+      return;
+    }
+
     var tabBtn = t.closest('[data-tab]');
     if (tabBtn) { goTab(tabBtn.getAttribute('data-tab')); return; }
 
     var go = t.closest('[data-goto]');
     if (go) {
       var v = go.getAttribute('data-goto');
-      if (v === 'trailer') goTab('desc', document.getElementById('trailerCard'));
-      else goTab(v);
+      if (v === 'trailer') {
+        var tc = VIEW === 'rh' ? document.getElementById('rhTrailerCard') : document.getElementById('trailerCard');
+        goTab('desc', tc);
+      } else goTab(v);
       return;
     }
 
@@ -1610,8 +2646,27 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
     var bookBtn = t.closest('.book-btn');
     if (bookBtn) { showBook(Number(bookBtn.getAttribute('data-book'))); return; }
 
+    var rhChip = t.closest('[data-rhcat]');
+    if (rhChip) {
+      DISH_STATE.cat = rhChip.getAttribute('data-rhcat');
+      DISH_STATE.limit = DISH_PAGE;
+      renderDishes();
+      return;
+    }
+
+    var moreDish = t.closest('[data-more-dishes]');
+    if (moreDish) {
+      DISH_STATE.limit += DISH_PAGE;
+      renderDishes();
+      return;
+    }
+
+    var rhd = t.closest('[data-rhd]');
+    if (rhd) { bumpRhCount(rhd.getAttribute('data-rhd')); return; }
+
     var chip = t.closest('.chip');
     if (chip) {
+      if (VIEW !== 'car') return;
       RECIPE_STATE.cat = chip.getAttribute('data-cat');
       renderRecipes();
       return;
@@ -1619,8 +2674,6 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
 
     var gal = t.closest('[data-gal]');
     if (gal) { openLightbox(Number(gal.getAttribute('data-gal'))); return; }
-
-    if (t.closest('#modalClose') || t.closest('#modalBackdrop')) { closeLightbox(); return; }
   });
 
   /* ---------- 입력 · 키보드 ---------- */
@@ -1633,6 +2686,23 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
   }
   document.getElementById('recImg').addEventListener('click', toggleZoom);
   document.getElementById('zoomBtn').addEventListener('click', function(e){ e.stopPropagation(); toggleZoom(); });
+
+  var rhSearchEl = document.getElementById('rhDishSearch');
+  if (rhSearchEl) {
+    rhSearchEl.addEventListener('input', function(){
+      DISH_STATE.q = rhSearchEl.value || '';
+      DISH_STATE.limit = DISH_PAGE;
+      renderDishes();
+    });
+  }
+  var rhRecImg = document.getElementById('rhRecImg');
+  if (rhRecImg) rhRecImg.addEventListener('click', toggleRhZoom);
+  var rhZoomBtn = document.getElementById('rhZoomBtn');
+  if (rhZoomBtn) rhZoomBtn.addEventListener('click', function(e){ e.stopPropagation(); toggleRhZoom(); });
+
+  window.addEventListener('hashchange', function(){
+    setView(viewFromHash(), {});
+  });
 
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') {
@@ -1651,8 +2721,9 @@ td:first-child{font-weight:700; color:var(--text); white-space:nowrap}
   });
   showBook(0);
   syncBookAlt();
-  goTab('desc', false);
-  setTimeout(preloadDownloads, 800);
+  setView(viewFromHash(), { scroll: false });
+  loadDishes();
+  if (VIEW === 'car') setTimeout(preloadDownloads, 800);
 })();
 </script>
 </body>

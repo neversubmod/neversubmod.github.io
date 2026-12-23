@@ -1,0 +1,6366 @@
+[
+  {
+    "dish_id": "strawberry_juice",
+    "ko": "딸기 주스",
+    "en": "Strawberry Juice",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "orange_juice",
+    "ko": "오렌지 주스",
+    "en": "Orange Juice",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:orange",
+      "realharvest:orange",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_smoothie",
+    "ko": "망고 스무디",
+    "en": "Mango Smoothie",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:mango",
+      "realharvest:mango",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "kiwi_juice",
+    "ko": "키위 주스",
+    "en": "Kiwi Juice",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:kiwi",
+      "realharvest:kiwi",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "grape_juice",
+    "ko": "포도 주스",
+    "en": "Grape Juice",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:grape",
+      "realharvest:grape",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "tomato_juice",
+    "ko": "토마토 주스",
+    "en": "Tomato Juice",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:tomato",
+      "realharvest:tomato",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cooked_rice",
+    "ko": "쌀밥",
+    "en": "Cooked Rice",
+    "category": "core",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:rice",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bibimbap",
+    "ko": "비빔밥",
+    "en": "Bibimbap",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:spinach",
+      "realharvest:bean_sprout",
+      "realharvest:chili_pepper"
+    ]
+  },
+  {
+    "dish_id": "fried_rice",
+    "ko": "볶음밥",
+    "en": "Fried Rice",
+    "category": "core",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:chopped_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:green_onion",
+      "realharvest:pea"
+    ]
+  },
+  {
+    "dish_id": "rice_cake",
+    "ko": "떡",
+    "en": "Rice Cake",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "buckwheat_noodles",
+    "ko": "메밀국수",
+    "en": "Buckwheat Noodles",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:buckwheat",
+      "realharvest:buckwheat",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "doenjang_soup",
+    "ko": "된장국",
+    "en": "Doenjang Soup",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:soybean",
+      "realharvest:soybean",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "corn_soup",
+    "ko": "옥수수수프",
+    "en": "Corn Soup",
+    "category": "core",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:corn",
+      "realharvest:corn",
+      "minecraft:bowl",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "vegetable_stew",
+    "ko": "야채스튜",
+    "en": "Vegetable Stew",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:chopped_root",
+      "realharvest:tomato",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "radish_soup",
+    "ko": "무국",
+    "en": "Radish Soup",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:radish",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kimchi",
+    "ko": "김치",
+    "en": "Kimchi",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:napa_cabbage",
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:chili_pepper",
+      "realharvest:garlic",
+      "realharvest:green_onion"
+    ]
+  },
+  {
+    "dish_id": "salad",
+    "ko": "야채샐러드",
+    "en": "Vegetable Salad",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "roasted_sweet_potato",
+    "ko": "군고구마",
+    "en": "Roasted Sweet Potato",
+    "category": "core",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sweet_potato"
+    ]
+  },
+  {
+    "dish_id": "strawberry_cake",
+    "ko": "딸기케이크",
+    "en": "Strawberry Cake",
+    "category": "core",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "tofu",
+    "ko": "두부",
+    "en": "Tofu",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:soybean",
+      "realharvest:soybean"
+    ]
+  },
+  {
+    "dish_id": "roasted_corn",
+    "ko": "군옥수수",
+    "en": "Roasted Corn",
+    "category": "core",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:corn"
+    ]
+  },
+  {
+    "dish_id": "peanut_butter",
+    "ko": "땅콩버터",
+    "en": "Peanut Butter",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:peanut",
+      "realharvest:peanut",
+      "realharvest:peanut",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "curry_rice",
+    "ko": "카레라이스",
+    "en": "Curry Rice",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:onion",
+      "realharvest:bell_pepper",
+      "realharvest:ginger"
+    ]
+  },
+  {
+    "dish_id": "fruit_bowl",
+    "ko": "과일화채",
+    "en": "Fruit Punch",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:chopped_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:washed_fruit",
+      "realharvest:kiwi"
+    ]
+  },
+  {
+    "dish_id": "guacamole",
+    "ko": "과카몰리",
+    "en": "Guacamole",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:avocado",
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:tomato",
+      "realharvest:onion",
+      "realharvest:chili_pepper"
+    ]
+  },
+  {
+    "dish_id": "taco",
+    "ko": "타코",
+    "en": "Taco",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:corn",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:lettuce",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "salsa",
+    "ko": "살사",
+    "en": "Salsa",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:tomato",
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "realharvest:jalapeno",
+      "realharvest:bell_pepper"
+    ]
+  },
+  {
+    "dish_id": "bruschetta",
+    "ko": "브루스케타",
+    "en": "Bruschetta",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:tomato",
+      "realharvest:tomato",
+      "realharvest:garlic",
+      "realharvest:olive",
+      "minecraft:bread"
+    ]
+  },
+  {
+    "dish_id": "minestrone",
+    "ko": "미네스트로네",
+    "en": "Minestrone",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:zucchini",
+      "realharvest:onion",
+      "realharvest:garlic",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "caprese",
+    "ko": "카프레제",
+    "en": "Caprese",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:arugula",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "risotto",
+    "ko": "리조또",
+    "en": "Risotto",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:onion",
+      "realharvest:garlic",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sushi",
+    "ko": "초밥",
+    "en": "Sushi",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:cucumber",
+      "realharvest:avocado"
+    ]
+  },
+  {
+    "dish_id": "miso_soup",
+    "ko": "미소된장국",
+    "en": "Miso Soup",
+    "category": "core",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:soybean",
+      "realharvest:soybean",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "edamame_bowl",
+    "ko": "에다마메볼",
+    "en": "Edamame Bowl",
+    "category": "core",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:edamame",
+      "realharvest:edamame",
+      "realharvest:edamame",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "ramen",
+    "ko": "라멘",
+    "en": "Ramen",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "minecraft:wheat",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "dhal",
+    "ko": "달 커리",
+    "en": "Dhal",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:lentil",
+      "realharvest:lentil",
+      "realharvest:turmeric",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "mango_lassi",
+    "ko": "망고 라씨",
+    "en": "Mango Lassi",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:mango",
+      "realharvest:mango",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "ratatouille",
+    "ko": "라타투이",
+    "en": "Ratatouille",
+    "category": "core",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:eggplant",
+      "realharvest:zucchini",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "french_onion_soup",
+    "ko": "프렌치 어니언 수프",
+    "en": "French Onion Soup",
+    "category": "core",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:onion",
+      "realharvest:onion",
+      "realharvest:onion",
+      "minecraft:bread",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "hummus",
+    "ko": "후무스",
+    "en": "Hummus",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:chickpea",
+      "realharvest:chickpea",
+      "realharvest:sesame",
+      "realharvest:olive",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "falafel",
+    "ko": "팔라펠",
+    "en": "Falafel",
+    "category": "core",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:chickpea",
+      "realharvest:chickpea",
+      "realharvest:fava_bean",
+      "realharvest:onion",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "pad_thai",
+    "ko": "팟타이",
+    "en": "Pad Thai",
+    "category": "core",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:rice",
+      "minecraft:egg",
+      "realharvest:bean_sprout",
+      "realharvest:peanut"
+    ]
+  },
+  {
+    "dish_id": "blueberry_pancake",
+    "ko": "블루베리 팬케이크",
+    "en": "Blueberry Pancake",
+    "category": "core",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:blueberry",
+      "realharvest:blueberry",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "avocado_toast",
+    "ko": "아보카도 토스트",
+    "en": "Avocado Toast",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:avocado",
+      "minecraft:bread",
+      "realharvest:tomato"
+    ]
+  },
+  {
+    "dish_id": "chopped_salad",
+    "ko": "촙드 샐러드",
+    "en": "Chopped Salad",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:chopped_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "fruit_salsa",
+    "ko": "과일 살사",
+    "en": "Fruit Salsa",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:chopped_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:jalapeno",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "veggie_hash",
+    "ko": "야채 해시",
+    "en": "Veggie Hash",
+    "category": "core",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "minecraft:egg",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "veggie_wrap",
+    "ko": "야채 랩",
+    "en": "Veggie Wrap",
+    "category": "core",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "minecraft:wheat"
+    ]
+  },
+  {
+    "dish_id": "smoothie_bowl",
+    "ko": "스무디 볼",
+    "en": "Smoothie Bowl",
+    "category": "core",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:chopped_fruit",
+      "realharvest:washed_fruit",
+      "realharvest:oat",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "blueberry_juice",
+    "ko": "블루베리 주스",
+    "en": "Blueberry Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:blueberry",
+      "realharvest:blueberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "raspberry_juice",
+    "ko": "라즈베리 주스",
+    "en": "Raspberry Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:raspberry",
+      "realharvest:raspberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "banana_juice",
+    "ko": "바나나 주스",
+    "en": "Banana Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:banana",
+      "realharvest:banana",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_juice",
+    "ko": "망고 주스",
+    "en": "Mango Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:mango",
+      "realharvest:mango",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pineapple_juice",
+    "ko": "파인애플 주스",
+    "en": "Pineapple Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pineapple",
+      "realharvest:pineapple",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_juice",
+    "ko": "복숭아 주스",
+    "en": "Peach Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:peach",
+      "realharvest:peach",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pear_juice",
+    "ko": "배 주스",
+    "en": "Pear Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pear",
+      "realharvest:pear",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "persimmon_juice",
+    "ko": "감 주스",
+    "en": "Persimmon Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:persimmon",
+      "realharvest:persimmon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "tangerine_juice",
+    "ko": "귤 주스",
+    "en": "Tangerine Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:tangerine",
+      "realharvest:tangerine",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "lemon_juice",
+    "ko": "레몬 주스",
+    "en": "Lemon Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:lemon",
+      "realharvest:lemon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cherry_juice",
+    "ko": "체리 주스",
+    "en": "Cherry Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cherry",
+      "realharvest:cherry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "plum_juice",
+    "ko": "자두 주스",
+    "en": "Plum Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:plum",
+      "realharvest:plum",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "apricot_juice",
+    "ko": "살구 주스",
+    "en": "Apricot Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:apricot",
+      "realharvest:apricot",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "fig_juice",
+    "ko": "무화과 주스",
+    "en": "Fig Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:fig",
+      "realharvest:fig",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pomegranate_juice",
+    "ko": "석류 주스",
+    "en": "Pomegranate Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pomegranate",
+      "realharvest:pomegranate",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "dragon_fruit_juice",
+    "ko": "용과 주스",
+    "en": "Dragon Fruit Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:dragon_fruit",
+      "realharvest:dragon_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "coconut_juice",
+    "ko": "코코넛 주스",
+    "en": "Coconut Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:coconut",
+      "realharvest:coconut",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cherry_tomato_juice",
+    "ko": "방울토마토 주스",
+    "en": "Cherry Tomato Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cherry_tomato",
+      "realharvest:cherry_tomato",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "korean_melon_juice",
+    "ko": "참외 주스",
+    "en": "Korean Melon Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:korean_melon",
+      "realharvest:korean_melon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "avocado_juice",
+    "ko": "아보카도 주스",
+    "en": "Avocado Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:avocado",
+      "realharvest:avocado",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "papaya_juice",
+    "ko": "파파야 주스",
+    "en": "Papaya Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:papaya",
+      "realharvest:papaya",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "guava_juice",
+    "ko": "구아바 주스",
+    "en": "Guava Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:guava",
+      "realharvest:guava",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "passion_fruit_juice",
+    "ko": "패션프루트 주스",
+    "en": "Passion Fruit Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:passion_fruit",
+      "realharvest:passion_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "lychee_juice",
+    "ko": "리치 주스",
+    "en": "Lychee Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:lychee",
+      "realharvest:lychee",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "durian_juice",
+    "ko": "두리안 주스",
+    "en": "Durian Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:durian",
+      "realharvest:durian",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mangosteen_juice",
+    "ko": "망고스틴 주스",
+    "en": "Mangosteen Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:mangosteen",
+      "realharvest:mangosteen",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "starfruit_juice",
+    "ko": "스타프루트 주스",
+    "en": "Starfruit Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:starfruit",
+      "realharvest:starfruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "jackfruit_juice",
+    "ko": "잭프루트 주스",
+    "en": "Jackfruit Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:jackfruit",
+      "realharvest:jackfruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "date_fruit_juice",
+    "ko": "대추야자 주스",
+    "en": "Date Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:date_fruit",
+      "realharvest:date_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "olive_juice",
+    "ko": "올리브 주스",
+    "en": "Olive Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:olive",
+      "realharvest:olive",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cranberry_juice",
+    "ko": "크랜베리 주스",
+    "en": "Cranberry Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cranberry",
+      "realharvest:cranberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cucumber_juice",
+    "ko": "오이 주스",
+    "en": "Cucumber Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cucumber",
+      "realharvest:cucumber",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "celery_juice",
+    "ko": "샐러리 주스",
+    "en": "Celery Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:celery",
+      "realharvest:celery",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "beet_juice",
+    "ko": "비트 주스",
+    "en": "Beet Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:beet",
+      "realharvest:beet",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "ginger_juice",
+    "ko": "생강 주스",
+    "en": "Ginger Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:ginger",
+      "realharvest:ginger",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "turmeric_juice",
+    "ko": "강황 주스",
+    "en": "Turmeric Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:turmeric",
+      "realharvest:turmeric",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "rhubarb_juice",
+    "ko": "루바브 주스",
+    "en": "Rhubarb Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:rhubarb",
+      "realharvest:rhubarb",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "kale_juice",
+    "ko": "케일 주스",
+    "en": "Kale Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:kale",
+      "realharvest:kale",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "spinach_juice",
+    "ko": "시금치 주스",
+    "en": "Spinach Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:spinach",
+      "realharvest:spinach",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "arugula_juice",
+    "ko": "루꼴라 주스",
+    "en": "Arugula Juice",
+    "category": "juice",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:arugula",
+      "realharvest:arugula",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "strawberry_smoothie",
+    "ko": "딸기 스무디",
+    "en": "Strawberry Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "blueberry_smoothie",
+    "ko": "블루베리 스무디",
+    "en": "Blueberry Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:blueberry",
+      "realharvest:blueberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "raspberry_smoothie",
+    "ko": "라즈베리 스무디",
+    "en": "Raspberry Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:raspberry",
+      "realharvest:raspberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "banana_smoothie",
+    "ko": "바나나 스무디",
+    "en": "Banana Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:banana",
+      "realharvest:banana",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pineapple_smoothie",
+    "ko": "파인애플 스무디",
+    "en": "Pineapple Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pineapple",
+      "realharvest:pineapple",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_smoothie",
+    "ko": "복숭아 스무디",
+    "en": "Peach Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:peach",
+      "realharvest:peach",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pear_smoothie",
+    "ko": "배 스무디",
+    "en": "Pear Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pear",
+      "realharvest:pear",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "persimmon_smoothie",
+    "ko": "감 스무디",
+    "en": "Persimmon Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:persimmon",
+      "realharvest:persimmon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "tangerine_smoothie",
+    "ko": "귤 스무디",
+    "en": "Tangerine Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:tangerine",
+      "realharvest:tangerine",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "lemon_smoothie",
+    "ko": "레몬 스무디",
+    "en": "Lemon Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:lemon",
+      "realharvest:lemon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cherry_smoothie",
+    "ko": "체리 스무디",
+    "en": "Cherry Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cherry",
+      "realharvest:cherry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "plum_smoothie",
+    "ko": "자두 스무디",
+    "en": "Plum Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:plum",
+      "realharvest:plum",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "apricot_smoothie",
+    "ko": "살구 스무디",
+    "en": "Apricot Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:apricot",
+      "realharvest:apricot",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "fig_smoothie",
+    "ko": "무화과 스무디",
+    "en": "Fig Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:fig",
+      "realharvest:fig",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pomegranate_smoothie",
+    "ko": "석류 스무디",
+    "en": "Pomegranate Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pomegranate",
+      "realharvest:pomegranate",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "dragon_fruit_smoothie",
+    "ko": "용과 스무디",
+    "en": "Dragon Fruit Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:dragon_fruit",
+      "realharvest:dragon_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "coconut_smoothie",
+    "ko": "코코넛 스무디",
+    "en": "Coconut Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:coconut",
+      "realharvest:coconut",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cherry_tomato_smoothie",
+    "ko": "방울토마토 스무디",
+    "en": "Cherry Tomato Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cherry_tomato",
+      "realharvest:cherry_tomato",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "korean_melon_smoothie",
+    "ko": "참외 스무디",
+    "en": "Korean Melon Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:korean_melon",
+      "realharvest:korean_melon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "avocado_smoothie",
+    "ko": "아보카도 스무디",
+    "en": "Avocado Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:avocado",
+      "realharvest:avocado",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "papaya_smoothie",
+    "ko": "파파야 스무디",
+    "en": "Papaya Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:papaya",
+      "realharvest:papaya",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "guava_smoothie",
+    "ko": "구아바 스무디",
+    "en": "Guava Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:guava",
+      "realharvest:guava",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "passion_fruit_smoothie",
+    "ko": "패션프루트 스무디",
+    "en": "Passion Fruit Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:passion_fruit",
+      "realharvest:passion_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "lychee_smoothie",
+    "ko": "리치 스무디",
+    "en": "Lychee Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:lychee",
+      "realharvest:lychee",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cranberry_smoothie",
+    "ko": "크랜베리 스무디",
+    "en": "Cranberry Smoothie",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cranberry",
+      "realharvest:cranberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "banana_lassi",
+    "ko": "바나나 라씨",
+    "en": "Banana Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:banana",
+      "realharvest:banana",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "strawberry_lassi",
+    "ko": "딸기 라씨",
+    "en": "Strawberry Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "blueberry_lassi",
+    "ko": "블루베리 라씨",
+    "en": "Blueberry Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:blueberry",
+      "realharvest:blueberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "peach_lassi",
+    "ko": "복숭아 라씨",
+    "en": "Peach Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:peach",
+      "realharvest:peach",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "pear_lassi",
+    "ko": "배 라씨",
+    "en": "Pear Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pear",
+      "realharvest:pear",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "pineapple_lassi",
+    "ko": "파인애플 라씨",
+    "en": "Pineapple Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pineapple",
+      "realharvest:pineapple",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "guava_lassi",
+    "ko": "구아바 라씨",
+    "en": "Guava Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:guava",
+      "realharvest:guava",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "papaya_lassi",
+    "ko": "파파야 라씨",
+    "en": "Papaya Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:papaya",
+      "realharvest:papaya",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "pomegranate_lassi",
+    "ko": "석류 라씨",
+    "en": "Pomegranate Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pomegranate",
+      "realharvest:pomegranate",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "passion_fruit_lassi",
+    "ko": "패션프루트 라씨",
+    "en": "Passion Fruit Lassi",
+    "category": "smoothie",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:passion_fruit",
+      "realharvest:passion_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "lettuce_tomato_salad",
+    "ko": "상추 토마토 샐러드",
+    "en": "Lettuce & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:lettuce",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "spinach_strawberry_salad",
+    "ko": "시금치 딸기 샐러드",
+    "en": "Spinach & Strawberry Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:spinach",
+      "realharvest:strawberry",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "kale_orange_salad",
+    "ko": "케일 오렌지 샐러드",
+    "en": "Kale & Orange Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:kale",
+      "realharvest:orange",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "arugula_pear_salad",
+    "ko": "루꼴라 배 샐러드",
+    "en": "Arugula & Pear Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:arugula",
+      "realharvest:pear",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "bok_choy_mango_salad",
+    "ko": "청경채 망고 샐러드",
+    "en": "Bok Choy & Mango Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:bok_choy",
+      "realharvest:mango",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "cabbage_corn_salad",
+    "ko": "양배추 옥수수 샐러드",
+    "en": "Cabbage & Corn Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:cabbage",
+      "realharvest:corn",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "napa_cabbage_radish_salad",
+    "ko": "배추 무 샐러드",
+    "en": "Napa Cabbage & Radish Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:napa_cabbage",
+      "realharvest:radish",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "perilla_leaf_plum_salad",
+    "ko": "깻잎 자두 샐러드",
+    "en": "Perilla Leaf & Plum Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:perilla_leaf",
+      "realharvest:plum",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "celery_avocado_salad",
+    "ko": "샐러리 아보카도 샐러드",
+    "en": "Celery & Avocado Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:celery",
+      "realharvest:avocado",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "cucumber_tomato_salad",
+    "ko": "오이 토마토 샐러드",
+    "en": "Cucumber & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:cucumber",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "broccoli_chickpea_salad",
+    "ko": "브로콜리 병아리콩 샐러드",
+    "en": "Broccoli & Chickpea Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:broccoli",
+      "realharvest:chickpea",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_olive_salad",
+    "ko": "콜리플라워 올리브 샐러드",
+    "en": "Cauliflower & Olive Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:cauliflower",
+      "realharvest:olive",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_corn_salad",
+    "ko": "파프리카 옥수수 샐러드",
+    "en": "Bell Pepper & Corn Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:bell_pepper",
+      "realharvest:corn",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "tomato_olive_salad",
+    "ko": "토마토 올리브 샐러드",
+    "en": "Tomato & Olive Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:tomato",
+      "realharvest:olive",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "radish_cucumber_salad",
+    "ko": "무 오이 샐러드",
+    "en": "Radish & Cucumber Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:radish",
+      "realharvest:cucumber",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "beet_orange_salad",
+    "ko": "비트 오렌지 샐러드",
+    "en": "Beet & Orange Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:beet",
+      "realharvest:orange",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "young_radish_pear_salad",
+    "ko": "알타리무 배 샐러드",
+    "en": "Young Radish & Pear Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:young_radish",
+      "realharvest:pear",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "kohlrabi_peach_salad",
+    "ko": "콜라비 복숭아 샐러드",
+    "en": "Kohlrabi & Peach Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:kohlrabi",
+      "realharvest:peach",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "avocado_tomato_salad",
+    "ko": "아보카도 토마토 샐러드",
+    "en": "Avocado & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:avocado",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "olive_cucumber_salad",
+    "ko": "올리브 오이 샐러드",
+    "en": "Olive & Cucumber Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:olive",
+      "realharvest:cucumber",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "artichoke_lemon_salad",
+    "ko": "아티초크 레몬 샐러드",
+    "en": "Artichoke & Lemon Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:artichoke",
+      "realharvest:lemon",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "brussels_sprout_cranberry_salad",
+    "ko": "방울양배추 크랜베리 샐러드",
+    "en": "Brussels Sprout & Cranberry Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:brussels_sprout",
+      "realharvest:cranberry",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "fennel_orange_salad",
+    "ko": "펜넬 오렌지 샐러드",
+    "en": "Fennel & Orange Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:fennel",
+      "realharvest:orange",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "okra_tomato_salad",
+    "ko": "오크라 토마토 샐러드",
+    "en": "Okra & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:okra",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "tomatillo_bell_pepper_salad",
+    "ko": "토마티요 파프리카 샐러드",
+    "en": "Tomatillo & Bell Pepper Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:tomatillo",
+      "realharvest:bell_pepper",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "corn_bell_pepper_salad",
+    "ko": "옥수수 파프리카 샐러드",
+    "en": "Corn & Bell Pepper Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:corn",
+      "realharvest:bell_pepper",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "pea_lettuce_salad",
+    "ko": "완두콩 상추 샐러드",
+    "en": "Pea & Lettuce Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:pea",
+      "realharvest:lettuce",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "edamame_radish_salad",
+    "ko": "에다마메 무 샐러드",
+    "en": "Edamame & Radish Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:edamame",
+      "realharvest:radish",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "chickpea_cucumber_salad",
+    "ko": "병아리콩 오이 샐러드",
+    "en": "Chickpea & Cucumber Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:chickpea",
+      "realharvest:cucumber",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "red_bean_corn_salad",
+    "ko": "팥 옥수수 샐러드",
+    "en": "Red Bean & Corn Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:red_bean",
+      "realharvest:corn",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "black_bean_tomato_salad",
+    "ko": "검은콩 토마토 샐러드",
+    "en": "Black Bean & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:black_bean",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "kidney_bean_onion_salad",
+    "ko": "강낭콩 양파 샐러드",
+    "en": "Kidney Bean & Onion Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:kidney_bean",
+      "realharvest:onion",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "fava_bean_bell_pepper_salad",
+    "ko": "잠두 파프리카 샐러드",
+    "en": "Fava Bean & Bell Pepper Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:fava_bean",
+      "realharvest:bell_pepper",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "lentil_tomato_salad",
+    "ko": "렌틸콩 토마토 샐러드",
+    "en": "Lentil & Tomato Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:lentil",
+      "realharvest:tomato",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "quinoa_cucumber_salad",
+    "ko": "퀴노아 오이 샐러드",
+    "en": "Quinoa & Cucumber Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:quinoa",
+      "realharvest:cucumber",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "mung_bean_arugula_salad",
+    "ko": "녹두 루꼴라 샐러드",
+    "en": "Mung Bean & Arugula Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_vegetable",
+      "realharvest:chopped_vegetable",
+      "realharvest:mung_bean",
+      "realharvest:arugula",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "grape_lettuce_salad",
+    "ko": "포도 상추 샐러드",
+    "en": "Grape & Lettuce Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:grape",
+      "realharvest:lettuce",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "strawberry_arugula_salad",
+    "ko": "딸기 루꼴라 샐러드",
+    "en": "Strawberry & Arugula Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:strawberry",
+      "realharvest:arugula",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "peach_arugula_salad",
+    "ko": "복숭아 루꼴라 샐러드",
+    "en": "Peach & Arugula Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:peach",
+      "realharvest:arugula",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "pomegranate_kale_salad",
+    "ko": "석류 케일 샐러드",
+    "en": "Pomegranate & Kale Salad",
+    "category": "salad",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:washed_fruit",
+      "realharvest:chopped_fruit",
+      "realharvest:pomegranate",
+      "realharvest:kale",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "shiitake_soup",
+    "ko": "표고버섯 수프",
+    "en": "Shiitake Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:shiitake",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "broccoli_soup",
+    "ko": "브로콜리 수프",
+    "en": "Broccoli Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:broccoli",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_soup",
+    "ko": "콜리플라워 수프",
+    "en": "Cauliflower Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cauliflower",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_soup",
+    "ko": "시금치 수프",
+    "en": "Spinach Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:spinach",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kale_soup",
+    "ko": "케일 수프",
+    "en": "Kale Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:kale",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "napa_cabbage_soup",
+    "ko": "배추 수프",
+    "en": "Napa Cabbage Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:napa_cabbage",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cabbage_soup",
+    "ko": "양배추 수프",
+    "en": "Cabbage Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cabbage",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "zucchini_soup",
+    "ko": "애호박 수프",
+    "en": "Zucchini Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:zucchini",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "eggplant_soup",
+    "ko": "가지 수프",
+    "en": "Eggplant Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:eggplant",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_soup",
+    "ko": "파프리카 수프",
+    "en": "Bell Pepper Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "onion_soup",
+    "ko": "양파 수프",
+    "en": "Onion Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:onion",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "garlic_soup",
+    "ko": "마늘 수프",
+    "en": "Garlic Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:garlic",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "leek_soup",
+    "ko": "리크 수프",
+    "en": "Leek Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:leek",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "fennel_soup",
+    "ko": "펜넬 수프",
+    "en": "Fennel Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:fennel",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "celery_soup",
+    "ko": "샐러리 수프",
+    "en": "Celery Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:celery",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "asparagus_soup",
+    "ko": "아스파라거스 수프",
+    "en": "Asparagus Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:asparagus",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "okra_soup",
+    "ko": "오크라 수프",
+    "en": "Okra Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:okra",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "artichoke_soup",
+    "ko": "아티초크 수프",
+    "en": "Artichoke Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:artichoke",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "brussels_sprout_soup",
+    "ko": "방울양배추 수프",
+    "en": "Brussels Sprout Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:brussels_sprout",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bok_choy_soup",
+    "ko": "청경채 수프",
+    "en": "Bok Choy Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bok_choy",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "tomato_soup",
+    "ko": "토마토 수프",
+    "en": "Tomato Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:tomato",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "avocado_soup",
+    "ko": "아보카도 수프",
+    "en": "Avocado Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:avocado",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_soup",
+    "ko": "고구마 수프",
+    "en": "Sweet Potato Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "lotus_root_soup",
+    "ko": "연근 수프",
+    "en": "Lotus Root Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:lotus_root",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "taro_soup",
+    "ko": "토란 수프",
+    "en": "Taro Soup",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:taro",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "chickpea_stew",
+    "ko": "병아리콩 스튜",
+    "en": "Chickpea Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:chickpea",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "lentil_stew",
+    "ko": "렌틸콩 스튜",
+    "en": "Lentil Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:lentil",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kidney_bean_stew",
+    "ko": "강낭콩 스튜",
+    "en": "Kidney Bean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:kidney_bean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "black_bean_stew",
+    "ko": "검은콩 스튜",
+    "en": "Black Bean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:black_bean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "fava_bean_stew",
+    "ko": "잠두 스튜",
+    "en": "Fava Bean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:fava_bean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "red_bean_stew",
+    "ko": "팥 스튜",
+    "en": "Red Bean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:red_bean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_stew",
+    "ko": "완두콩 스튜",
+    "en": "Pea Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:pea",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "edamame_stew",
+    "ko": "에다마메 스튜",
+    "en": "Edamame Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:edamame",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "soybean_stew",
+    "ko": "대두 스튜",
+    "en": "Soybean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:soybean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "mung_bean_stew",
+    "ko": "녹두 스튜",
+    "en": "Mung Bean Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:mung_bean",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "barley_stew",
+    "ko": "보리 스튜",
+    "en": "Barley Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:barley",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "quinoa_stew",
+    "ko": "퀴노아 스튜",
+    "en": "Quinoa Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:quinoa",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spelt_stew",
+    "ko": "스펠트밀 스튜",
+    "en": "Spelt Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:spelt",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sorghum_stew",
+    "ko": "수수 스튜",
+    "en": "Sorghum Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:sorghum",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "foxtail_millet_stew",
+    "ko": "조 스튜",
+    "en": "Foxtail Millet Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:foxtail_millet",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "buckwheat_stew",
+    "ko": "메밀 스튜",
+    "en": "Buckwheat Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:buckwheat",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "corn_stew",
+    "ko": "옥수수 스튜",
+    "en": "Corn Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:corn",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "yam_stew",
+    "ko": "마 스튜",
+    "en": "Yam Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:yam",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "burdock_stew",
+    "ko": "우엉 스튜",
+    "en": "Burdock Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:burdock",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "deodeok_stew",
+    "ko": "더덕 스튜",
+    "en": "Deodeok Stew",
+    "category": "soup",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:deodeok",
+      "realharvest:chopped_vegetable",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "chickpea_curry",
+    "ko": "병아리콩 커리",
+    "en": "Chickpea Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:chickpea",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "lentil_curry",
+    "ko": "렌틸콩 커리",
+    "en": "Lentil Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:lentil",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kidney_bean_curry",
+    "ko": "강낭콩 커리",
+    "en": "Kidney Bean Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:kidney_bean",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "black_bean_curry",
+    "ko": "검은콩 커리",
+    "en": "Black Bean Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:black_bean",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "fava_bean_curry",
+    "ko": "잠두 커리",
+    "en": "Fava Bean Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:fava_bean",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "mung_bean_curry",
+    "ko": "녹두 커리",
+    "en": "Mung Bean Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:mung_bean",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "soybean_curry",
+    "ko": "대두 커리",
+    "en": "Soybean Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:soybean",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_curry",
+    "ko": "완두콩 커리",
+    "en": "Pea Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:pea",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_curry",
+    "ko": "시금치 커리",
+    "en": "Spinach Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:spinach",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "eggplant_curry",
+    "ko": "가지 커리",
+    "en": "Eggplant Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:eggplant",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "zucchini_curry",
+    "ko": "애호박 커리",
+    "en": "Zucchini Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:zucchini",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_curry",
+    "ko": "콜리플라워 커리",
+    "en": "Cauliflower Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cauliflower",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "broccoli_curry",
+    "ko": "브로콜리 커리",
+    "en": "Broccoli Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:broccoli",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "okra_curry",
+    "ko": "오크라 커리",
+    "en": "Okra Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:okra",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_curry",
+    "ko": "고구마 커리",
+    "en": "Sweet Potato Curry",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "realharvest:onion",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "corn_rice_bowl",
+    "ko": "옥수수 라이스볼",
+    "en": "Corn Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:corn",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "edamame_rice_bowl",
+    "ko": "에다마메 라이스볼",
+    "en": "Edamame Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:edamame",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_rice_bowl",
+    "ko": "완두콩 라이스볼",
+    "en": "Pea Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:pea",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_rice_bowl",
+    "ko": "시금치 라이스볼",
+    "en": "Spinach Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:spinach",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bean_sprout_rice_bowl",
+    "ko": "콩나물 라이스볼",
+    "en": "Bean Sprout Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:bean_sprout",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "shiitake_rice_bowl",
+    "ko": "표고버섯 라이스볼",
+    "en": "Shiitake Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:shiitake",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_rice_bowl",
+    "ko": "고구마 라이스볼",
+    "en": "Sweet Potato Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:sweet_potato",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "radish_rice_bowl",
+    "ko": "무 라이스볼",
+    "en": "Radish Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:radish",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "soybean_rice_bowl",
+    "ko": "대두 라이스볼",
+    "en": "Soybean Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:soybean",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "red_bean_rice_bowl",
+    "ko": "팥 라이스볼",
+    "en": "Red Bean Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:red_bean",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kidney_bean_rice_bowl",
+    "ko": "강낭콩 라이스볼",
+    "en": "Kidney Bean Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:kidney_bean",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "chickpea_rice_bowl",
+    "ko": "병아리콩 라이스볼",
+    "en": "Chickpea Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:chickpea",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "broccoli_rice_bowl",
+    "ko": "브로콜리 라이스볼",
+    "en": "Broccoli Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:broccoli",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cabbage_rice_bowl",
+    "ko": "양배추 라이스볼",
+    "en": "Cabbage Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:cabbage",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "asparagus_rice_bowl",
+    "ko": "아스파라거스 라이스볼",
+    "en": "Asparagus Rice Bowl",
+    "category": "curry_rice",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cooked_rice",
+      "realharvest:asparagus",
+      "realharvest:chopped_vegetable",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "sesame_rice_ball",
+    "ko": "참깨 주먹밥",
+    "en": "Sesame Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:sesame"
+    ]
+  },
+  {
+    "dish_id": "perilla_seed_rice_ball",
+    "ko": "들깨 주먹밥",
+    "en": "Perilla Seed Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:perilla_seed"
+    ]
+  },
+  {
+    "dish_id": "peanut_rice_ball",
+    "ko": "땅콩 주먹밥",
+    "en": "Peanut Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:peanut"
+    ]
+  },
+  {
+    "dish_id": "almond_rice_ball",
+    "ko": "아몬드 주먹밥",
+    "en": "Almond Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:almond"
+    ]
+  },
+  {
+    "dish_id": "sunflower_seed_rice_ball",
+    "ko": "해바라기씨 주먹밥",
+    "en": "Sunflower Seed Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "soybean_rice_ball",
+    "ko": "대두 주먹밥",
+    "en": "Soybean Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:soybean"
+    ]
+  },
+  {
+    "dish_id": "red_bean_rice_ball",
+    "ko": "팥 주먹밥",
+    "en": "Red Bean Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:red_bean"
+    ]
+  },
+  {
+    "dish_id": "mung_bean_rice_ball",
+    "ko": "녹두 주먹밥",
+    "en": "Mung Bean Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:mung_bean"
+    ]
+  },
+  {
+    "dish_id": "edamame_rice_ball",
+    "ko": "에다마메 주먹밥",
+    "en": "Edamame Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:edamame"
+    ]
+  },
+  {
+    "dish_id": "pea_rice_ball",
+    "ko": "완두콩 주먹밥",
+    "en": "Pea Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:pea"
+    ]
+  },
+  {
+    "dish_id": "corn_rice_ball",
+    "ko": "옥수수 주먹밥",
+    "en": "Corn Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:corn"
+    ]
+  },
+  {
+    "dish_id": "barley_rice_ball",
+    "ko": "보리 주먹밥",
+    "en": "Barley Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:barley"
+    ]
+  },
+  {
+    "dish_id": "oat_rice_ball",
+    "ko": "귀리 주먹밥",
+    "en": "Oat Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:oat"
+    ]
+  },
+  {
+    "dish_id": "quinoa_rice_ball",
+    "ko": "퀴노아 주먹밥",
+    "en": "Quinoa Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:quinoa"
+    ]
+  },
+  {
+    "dish_id": "foxtail_millet_rice_ball",
+    "ko": "조 주먹밥",
+    "en": "Foxtail Millet Rice Ball",
+    "category": "curry_rice",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:rice",
+      "realharvest:foxtail_millet"
+    ]
+  },
+  {
+    "dish_id": "bok_choy_stir_fry",
+    "ko": "청경채 볶음",
+    "en": "Bok Choy Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:bok_choy",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "broccoli_stir_fry",
+    "ko": "브로콜리 볶음",
+    "en": "Broccoli Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:broccoli",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "napa_cabbage_stir_fry",
+    "ko": "배추 볶음",
+    "en": "Napa Cabbage Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:napa_cabbage",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "cabbage_stir_fry",
+    "ko": "양배추 볶음",
+    "en": "Cabbage Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:cabbage",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "spinach_stir_fry",
+    "ko": "시금치 볶음",
+    "en": "Spinach Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:spinach",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "kale_stir_fry",
+    "ko": "케일 볶음",
+    "en": "Kale Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:kale",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "green_onion_stir_fry",
+    "ko": "대파 볶음",
+    "en": "Green Onion Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:green_onion",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "garlic_chive_stir_fry",
+    "ko": "부추 볶음",
+    "en": "Garlic Chive Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:garlic_chive",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "onion_stir_fry",
+    "ko": "양파 볶음",
+    "en": "Onion Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:onion",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_stir_fry",
+    "ko": "파프리카 볶음",
+    "en": "Bell Pepper Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "zucchini_stir_fry",
+    "ko": "애호박 볶음",
+    "en": "Zucchini Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:zucchini",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "eggplant_stir_fry",
+    "ko": "가지 볶음",
+    "en": "Eggplant Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:eggplant",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "shiitake_stir_fry",
+    "ko": "표고버섯 볶음",
+    "en": "Shiitake Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:shiitake",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "bean_sprout_stir_fry",
+    "ko": "콩나물 볶음",
+    "en": "Bean Sprout Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:bean_sprout",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "celery_stir_fry",
+    "ko": "샐러리 볶음",
+    "en": "Celery Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:celery",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "asparagus_stir_fry",
+    "ko": "아스파라거스 볶음",
+    "en": "Asparagus Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:asparagus",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "okra_stir_fry",
+    "ko": "오크라 볶음",
+    "en": "Okra Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:okra",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "pea_stir_fry",
+    "ko": "완두콩 볶음",
+    "en": "Pea Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:pea",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "edamame_stir_fry",
+    "ko": "에다마메 볶음",
+    "en": "Edamame Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:edamame",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "corn_stir_fry",
+    "ko": "옥수수 볶음",
+    "en": "Corn Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:corn",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_stir_fry",
+    "ko": "고구마 볶음",
+    "en": "Sweet Potato Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "lotus_root_stir_fry",
+    "ko": "연근 볶음",
+    "en": "Lotus Root Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:lotus_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "kohlrabi_stir_fry",
+    "ko": "콜라비 볶음",
+    "en": "Kohlrabi Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:kohlrabi",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "tomato_stir_fry",
+    "ko": "토마토 볶음",
+    "en": "Tomato Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:tomato",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "cucumber_stir_fry",
+    "ko": "오이 볶음",
+    "en": "Cucumber Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:cucumber",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "perilla_leaf_stir_fry",
+    "ko": "깻잎 볶음",
+    "en": "Perilla Leaf Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:perilla_leaf",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "chili_pepper_stir_fry",
+    "ko": "고추 볶음",
+    "en": "Chili Pepper Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:chili_pepper",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "leek_stir_fry",
+    "ko": "리크 볶음",
+    "en": "Leek Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:leek",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "fennel_stir_fry",
+    "ko": "펜넬 볶음",
+    "en": "Fennel Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:fennel",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "brussels_sprout_stir_fry",
+    "ko": "방울양배추 볶음",
+    "en": "Brussels Sprout Stir-Fry",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:brussels_sprout",
+      "realharvest:chopped_vegetable",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_hash",
+    "ko": "고구마 해시",
+    "en": "Sweet Potato Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "lotus_root_hash",
+    "ko": "연근 해시",
+    "en": "Lotus Root Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:lotus_root",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "taro_hash",
+    "ko": "토란 해시",
+    "en": "Taro Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:taro",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "yam_hash",
+    "ko": "마 해시",
+    "en": "Yam Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:yam",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "cassava_hash",
+    "ko": "카사바 해시",
+    "en": "Cassava Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:cassava",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "yuca_hash",
+    "ko": "유카 해시",
+    "en": "Yuca Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:yuca",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "jicama_hash",
+    "ko": "히카마 해시",
+    "en": "Jicama Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:jicama",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "rutabaga_hash",
+    "ko": "루타바가 해시",
+    "en": "Rutabaga Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:rutabaga",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "burdock_hash",
+    "ko": "우엉 해시",
+    "en": "Burdock Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:burdock",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "deodeok_hash",
+    "ko": "더덕 해시",
+    "en": "Deodeok Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:deodeok",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "radish_hash",
+    "ko": "무 해시",
+    "en": "Radish Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:radish",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "turnip_hash",
+    "ko": "순무 해시",
+    "en": "Turnip Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:turnip",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "beet_hash",
+    "ko": "비트 해시",
+    "en": "Beet Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:beet",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "parsnip_hash",
+    "ko": "파스닙 해시",
+    "en": "Parsnip Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:parsnip",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "kohlrabi_hash",
+    "ko": "콜라비 해시",
+    "en": "Kohlrabi Hash",
+    "category": "stir_fry",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:kohlrabi",
+      "realharvest:chopped_root",
+      "realharvest:chopped_vegetable",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "chickpea_taco",
+    "ko": "병아리콩 타코",
+    "en": "Chickpea Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:chickpea",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "lentil_taco",
+    "ko": "렌틸콩 타코",
+    "en": "Lentil Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:lentil",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "black_bean_taco",
+    "ko": "검은콩 타코",
+    "en": "Black Bean Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:black_bean",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "red_bean_taco",
+    "ko": "팥 타코",
+    "en": "Red Bean Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:red_bean",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "kidney_bean_taco",
+    "ko": "강낭콩 타코",
+    "en": "Kidney Bean Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:kidney_bean",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "shiitake_taco",
+    "ko": "표고버섯 타코",
+    "en": "Shiitake Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:shiitake",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "corn_taco",
+    "ko": "옥수수 타코",
+    "en": "Corn Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:corn",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_taco",
+    "ko": "콜리플라워 타코",
+    "en": "Cauliflower Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cauliflower",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "broccoli_taco",
+    "ko": "브로콜리 타코",
+    "en": "Broccoli Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:broccoli",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_taco",
+    "ko": "고구마 타코",
+    "en": "Sweet Potato Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "edamame_taco",
+    "ko": "에다마메 타코",
+    "en": "Edamame Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:edamame",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "avocado_taco",
+    "ko": "아보카도 타코",
+    "en": "Avocado Taco",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:avocado",
+      "realharvest:corn",
+      "realharvest:tomato",
+      "realharvest:onion"
+    ]
+  },
+  {
+    "dish_id": "spinach_wrap",
+    "ko": "시금치 랩",
+    "en": "Spinach Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:spinach",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "kale_wrap",
+    "ko": "케일 랩",
+    "en": "Kale Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:kale",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "lettuce_wrap",
+    "ko": "상추 랩",
+    "en": "Lettuce Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:lettuce",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "arugula_wrap",
+    "ko": "루꼴라 랩",
+    "en": "Arugula Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:arugula",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "bok_choy_wrap",
+    "ko": "청경채 랩",
+    "en": "Bok Choy Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:bok_choy",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "perilla_leaf_wrap",
+    "ko": "깻잎 랩",
+    "en": "Perilla Leaf Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:perilla_leaf",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "broccoli_wrap",
+    "ko": "브로콜리 랩",
+    "en": "Broccoli Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:broccoli",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_wrap",
+    "ko": "콜리플라워 랩",
+    "en": "Cauliflower Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cauliflower",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "eggplant_wrap",
+    "ko": "가지 랩",
+    "en": "Eggplant Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:eggplant",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "zucchini_wrap",
+    "ko": "애호박 랩",
+    "en": "Zucchini Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:zucchini",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_wrap",
+    "ko": "파프리카 랩",
+    "en": "Bell Pepper Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "cucumber_wrap",
+    "ko": "오이 랩",
+    "en": "Cucumber Wrap",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cucumber",
+      "minecraft:wheat",
+      "realharvest:chopped_vegetable"
+    ]
+  },
+  {
+    "dish_id": "tomato_sandwich",
+    "ko": "토마토 샌드위치",
+    "en": "Tomato Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:tomato",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "cucumber_sandwich",
+    "ko": "오이 샌드위치",
+    "en": "Cucumber Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cucumber",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "lettuce_sandwich",
+    "ko": "상추 샌드위치",
+    "en": "Lettuce Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:lettuce",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "arugula_sandwich",
+    "ko": "루꼴라 샌드위치",
+    "en": "Arugula Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:arugula",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "avocado_sandwich",
+    "ko": "아보카도 샌드위치",
+    "en": "Avocado Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:avocado",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "radish_sandwich",
+    "ko": "무 샌드위치",
+    "en": "Radish Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:radish",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "beet_sandwich",
+    "ko": "비트 샌드위치",
+    "en": "Beet Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:beet",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_sandwich",
+    "ko": "고구마 샌드위치",
+    "en": "Sweet Potato Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "corn_sandwich",
+    "ko": "옥수수 샌드위치",
+    "en": "Corn Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:corn",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "chickpea_sandwich",
+    "ko": "병아리콩 샌드위치",
+    "en": "Chickpea Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:chickpea",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "shiitake_sandwich",
+    "ko": "표고버섯 샌드위치",
+    "en": "Shiitake Sandwich",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:shiitake",
+      "minecraft:bread",
+      "realharvest:washed_vegetable"
+    ]
+  },
+  {
+    "dish_id": "tomato_toast",
+    "ko": "토마토 토스트",
+    "en": "Tomato Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:tomato",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "blueberry_toast",
+    "ko": "블루베리 토스트",
+    "en": "Blueberry Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:blueberry",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_toast",
+    "ko": "복숭아 토스트",
+    "en": "Peach Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:peach",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "strawberry_toast",
+    "ko": "딸기 토스트",
+    "en": "Strawberry Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:strawberry",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "banana_toast",
+    "ko": "바나나 토스트",
+    "en": "Banana Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:banana",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_toast",
+    "ko": "망고 토스트",
+    "en": "Mango Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:mango",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "fig_toast",
+    "ko": "무화과 토스트",
+    "en": "Fig Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:fig",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "olive_toast",
+    "ko": "올리브 토스트",
+    "en": "Olive Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:olive",
+      "minecraft:bread",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cucumber_toast",
+    "ko": "오이 토스트",
+    "en": "Cucumber Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cucumber",
+      "minecraft:bread",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "radish_toast",
+    "ko": "무 토스트",
+    "en": "Radish Toast",
+    "category": "taco_wrap",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:radish",
+      "minecraft:bread",
+      "realharvest:olive"
+    ]
+  },
+  {
+    "dish_id": "broccoli_noodle_soup",
+    "ko": "브로콜리 국수",
+    "en": "Broccoli Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:broccoli",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_noodle_soup",
+    "ko": "시금치 국수",
+    "en": "Spinach Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:spinach",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "shiitake_noodle_soup",
+    "ko": "표고버섯 국수",
+    "en": "Shiitake Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:shiitake",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "corn_noodle_soup",
+    "ko": "옥수수 국수",
+    "en": "Corn Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:corn",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cabbage_noodle_soup",
+    "ko": "양배추 국수",
+    "en": "Cabbage Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cabbage",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bok_choy_noodle_soup",
+    "ko": "청경채 국수",
+    "en": "Bok Choy Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bok_choy",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "zucchini_noodle_soup",
+    "ko": "애호박 국수",
+    "en": "Zucchini Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:zucchini",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "eggplant_noodle_soup",
+    "ko": "가지 국수",
+    "en": "Eggplant Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:eggplant",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kale_noodle_soup",
+    "ko": "케일 국수",
+    "en": "Kale Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:kale",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "leek_noodle_soup",
+    "ko": "리크 국수",
+    "en": "Leek Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:leek",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "onion_noodle_soup",
+    "ko": "양파 국수",
+    "en": "Onion Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:onion",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bean_sprout_noodle_soup",
+    "ko": "콩나물 국수",
+    "en": "Bean Sprout Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bean_sprout",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "edamame_noodle_soup",
+    "ko": "에다마메 국수",
+    "en": "Edamame Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:edamame",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_noodle_soup",
+    "ko": "완두콩 국수",
+    "en": "Pea Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:pea",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "okra_noodle_soup",
+    "ko": "오크라 국수",
+    "en": "Okra Noodle Soup",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:okra",
+      "minecraft:wheat",
+      "realharvest:green_onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "tomato_pasta",
+    "ko": "토마토 파스타",
+    "en": "Tomato Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:tomato",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "broccoli_pasta",
+    "ko": "브로콜리 파스타",
+    "en": "Broccoli Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:broccoli",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_pasta",
+    "ko": "시금치 파스타",
+    "en": "Spinach Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:spinach",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "shiitake_pasta",
+    "ko": "표고버섯 파스타",
+    "en": "Shiitake Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:shiitake",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "zucchini_pasta",
+    "ko": "애호박 파스타",
+    "en": "Zucchini Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:zucchini",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "eggplant_pasta",
+    "ko": "가지 파스타",
+    "en": "Eggplant Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:eggplant",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_pasta",
+    "ko": "파프리카 파스타",
+    "en": "Bell Pepper Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "garlic_pasta",
+    "ko": "마늘 파스타",
+    "en": "Garlic Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:garlic",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "olive_pasta",
+    "ko": "올리브 파스타",
+    "en": "Olive Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:olive",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "artichoke_pasta",
+    "ko": "아티초크 파스타",
+    "en": "Artichoke Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:artichoke",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "asparagus_pasta",
+    "ko": "아스파라거스 파스타",
+    "en": "Asparagus Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:asparagus",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_pasta",
+    "ko": "콜리플라워 파스타",
+    "en": "Cauliflower Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cauliflower",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_pasta",
+    "ko": "완두콩 파스타",
+    "en": "Pea Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:pea",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "kale_pasta",
+    "ko": "케일 파스타",
+    "en": "Kale Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:kale",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "arugula_pasta",
+    "ko": "루꼴라 파스타",
+    "en": "Arugula Pasta",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:arugula",
+      "minecraft:wheat",
+      "realharvest:tomato",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "shiitake_risotto",
+    "ko": "표고버섯 리조또",
+    "en": "Shiitake Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:shiitake",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "spinach_risotto",
+    "ko": "시금치 리조또",
+    "en": "Spinach Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:spinach",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "broccoli_risotto",
+    "ko": "브로콜리 리조또",
+    "en": "Broccoli Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:broccoli",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "asparagus_risotto",
+    "ko": "아스파라거스 리조또",
+    "en": "Asparagus Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:asparagus",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "cauliflower_risotto",
+    "ko": "콜리플라워 리조또",
+    "en": "Cauliflower Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:cauliflower",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "zucchini_risotto",
+    "ko": "애호박 리조또",
+    "en": "Zucchini Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:zucchini",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "pea_risotto",
+    "ko": "완두콩 리조또",
+    "en": "Pea Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:pea",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "corn_risotto",
+    "ko": "옥수수 리조또",
+    "en": "Corn Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:corn",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "beet_risotto",
+    "ko": "비트 리조또",
+    "en": "Beet Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:beet",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "radish_risotto",
+    "ko": "무 리조또",
+    "en": "Radish Risotto",
+    "category": "noodles",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:rice",
+      "realharvest:radish",
+      "realharvest:onion",
+      "minecraft:bowl"
+    ]
+  },
+  {
+    "dish_id": "strawberry_jam",
+    "ko": "딸기 잼",
+    "en": "Strawberry Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:strawberry",
+      "realharvest:strawberry",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "blueberry_jam",
+    "ko": "블루베리 잼",
+    "en": "Blueberry Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:blueberry",
+      "realharvest:blueberry",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "raspberry_jam",
+    "ko": "라즈베리 잼",
+    "en": "Raspberry Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:raspberry",
+      "realharvest:raspberry",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_jam",
+    "ko": "복숭아 잼",
+    "en": "Peach Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:peach",
+      "realharvest:peach",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "apricot_jam",
+    "ko": "살구 잼",
+    "en": "Apricot Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:apricot",
+      "realharvest:apricot",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "plum_jam",
+    "ko": "자두 잼",
+    "en": "Plum Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:plum",
+      "realharvest:plum",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "fig_jam",
+    "ko": "무화과 잼",
+    "en": "Fig Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:fig",
+      "realharvest:fig",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "orange_jam",
+    "ko": "오렌지 잼",
+    "en": "Orange Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:orange",
+      "realharvest:orange",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_jam",
+    "ko": "망고 잼",
+    "en": "Mango Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:mango",
+      "realharvest:mango",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cranberry_jam",
+    "ko": "크랜베리 잼",
+    "en": "Cranberry Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cranberry",
+      "realharvest:cranberry",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cherry_jam",
+    "ko": "체리 잼",
+    "en": "Cherry Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cherry",
+      "realharvest:cherry",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "grape_jam",
+    "ko": "포도 잼",
+    "en": "Grape Jam",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:grape",
+      "realharvest:grape",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cucumber_pickle",
+    "ko": "오이 피클",
+    "en": "Cucumber Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cucumber",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "radish_pickle",
+    "ko": "무 피클",
+    "en": "Radish Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:radish",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "turnip_pickle",
+    "ko": "순무 피클",
+    "en": "Turnip Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:turnip",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "napa_cabbage_pickle",
+    "ko": "배추 피클",
+    "en": "Napa Cabbage Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:napa_cabbage",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "cabbage_pickle",
+    "ko": "양배추 피클",
+    "en": "Cabbage Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cabbage",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "onion_pickle",
+    "ko": "양파 피클",
+    "en": "Onion Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:onion",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "garlic_pickle",
+    "ko": "마늘 피클",
+    "en": "Garlic Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:garlic",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "chili_pepper_pickle",
+    "ko": "고추 피클",
+    "en": "Chili Pepper Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:chili_pepper",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "bell_pepper_pickle",
+    "ko": "파프리카 피클",
+    "en": "Bell Pepper Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "eggplant_pickle",
+    "ko": "가지 피클",
+    "en": "Eggplant Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:eggplant",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "zucchini_pickle",
+    "ko": "애호박 피클",
+    "en": "Zucchini Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:zucchini",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "okra_pickle",
+    "ko": "오크라 피클",
+    "en": "Okra Pickle",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:okra",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "tomato_sauce",
+    "ko": "토마토 소스",
+    "en": "Tomato Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:tomato",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "chili_pepper_sauce",
+    "ko": "고추 소스",
+    "en": "Chili Pepper Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:chili_pepper",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "garlic_sauce",
+    "ko": "마늘 소스",
+    "en": "Garlic Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:garlic",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "sesame_sauce",
+    "ko": "참깨 소스",
+    "en": "Sesame Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:sesame",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "peanut_sauce",
+    "ko": "땅콩 소스",
+    "en": "Peanut Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:peanut",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "olive_sauce",
+    "ko": "올리브 소스",
+    "en": "Olive Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:olive",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "shiitake_sauce",
+    "ko": "표고버섯 소스",
+    "en": "Shiitake Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:shiitake",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "perilla_seed_sauce",
+    "ko": "들깨 소스",
+    "en": "Perilla Seed Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:perilla_seed",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "soybean_sauce",
+    "ko": "대두 소스",
+    "en": "Soybean Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:soybean",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "ginger_sauce",
+    "ko": "생강 소스",
+    "en": "Ginger Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:ginger",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "cranberry_sauce",
+    "ko": "크랜베리 소스",
+    "en": "Cranberry Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:cranberry",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "plum_sauce",
+    "ko": "자두 소스",
+    "en": "Plum Sauce",
+    "category": "pickle_sauce",
+    "station": "cooking_pot",
+    "ingredients": [
+      "realharvest:plum",
+      "minecraft:sugar",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "radish_kimchi",
+    "ko": "무 김치",
+    "en": "Radish Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:radish",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "cucumber_kimchi",
+    "ko": "오이 김치",
+    "en": "Cucumber Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cucumber",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "green_onion_kimchi",
+    "ko": "대파 김치",
+    "en": "Green Onion Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:green_onion",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "garlic_chive_kimchi",
+    "ko": "부추 김치",
+    "en": "Garlic Chive Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:garlic_chive",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "young_radish_kimchi",
+    "ko": "알타리무 김치",
+    "en": "Young Radish Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:young_radish",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "cabbage_kimchi",
+    "ko": "양배추 김치",
+    "en": "Cabbage Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:cabbage",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "kale_kimchi",
+    "ko": "케일 김치",
+    "en": "Kale Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:kale",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "perilla_leaf_kimchi",
+    "ko": "깻잎 김치",
+    "en": "Perilla Leaf Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:perilla_leaf",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "eggplant_kimchi",
+    "ko": "가지 김치",
+    "en": "Eggplant Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:eggplant",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "zucchini_kimchi",
+    "ko": "애호박 김치",
+    "en": "Zucchini Kimchi",
+    "category": "pickle_sauce",
+    "station": "chopping_board",
+    "ingredients": [
+      "realharvest:zucchini",
+      "realharvest:chili_pepper",
+      "realharvest:garlic"
+    ]
+  },
+  {
+    "dish_id": "strawberry_pie",
+    "ko": "딸기 파이",
+    "en": "Strawberry Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:strawberry",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "peach_pie",
+    "ko": "복숭아 파이",
+    "en": "Peach Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:peach",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "blueberry_pie",
+    "ko": "블루베리 파이",
+    "en": "Blueberry Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:blueberry",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "cherry_pie",
+    "ko": "체리 파이",
+    "en": "Cherry Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:cherry",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "plum_pie",
+    "ko": "자두 파이",
+    "en": "Plum Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:plum",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "persimmon_pie",
+    "ko": "감 파이",
+    "en": "Persimmon Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:persimmon",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "mango_pie",
+    "ko": "망고 파이",
+    "en": "Mango Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:mango",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "banana_pie",
+    "ko": "바나나 파이",
+    "en": "Banana Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:banana",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_pie",
+    "ko": "고구마 파이",
+    "en": "Sweet Potato Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "fig_pie",
+    "ko": "무화과 파이",
+    "en": "Fig Pie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:fig",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg"
+    ]
+  },
+  {
+    "dish_id": "banana_cake",
+    "ko": "바나나 케이크",
+    "en": "Banana Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:banana",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "blueberry_cake",
+    "ko": "블루베리 케이크",
+    "en": "Blueberry Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:blueberry",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "peach_cake",
+    "ko": "복숭아 케이크",
+    "en": "Peach Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:peach",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "mango_cake",
+    "ko": "망고 케이크",
+    "en": "Mango Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:mango",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "orange_cake",
+    "ko": "오렌지 케이크",
+    "en": "Orange Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:orange",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "lemon_cake",
+    "ko": "레몬 케이크",
+    "en": "Lemon Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:lemon",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_cake",
+    "ko": "고구마 케이크",
+    "en": "Sweet Potato Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "corn_cake",
+    "ko": "옥수수 케이크",
+    "en": "Corn Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:corn",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "fig_cake",
+    "ko": "무화과 케이크",
+    "en": "Fig Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:fig",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "plum_cake",
+    "ko": "자두 케이크",
+    "en": "Plum Cake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:plum",
+      "minecraft:wheat",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:milk_bucket"
+    ]
+  },
+  {
+    "dish_id": "banana_pancake",
+    "ko": "바나나 팬케이크",
+    "en": "Banana Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:banana",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "strawberry_pancake",
+    "ko": "딸기 팬케이크",
+    "en": "Strawberry Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:strawberry",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "corn_pancake",
+    "ko": "옥수수 팬케이크",
+    "en": "Corn Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:corn",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_pancake",
+    "ko": "고구마 팬케이크",
+    "en": "Sweet Potato Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "buckwheat_pancake",
+    "ko": "메밀 팬케이크",
+    "en": "Buckwheat Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:buckwheat",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "oat_pancake",
+    "ko": "귀리 팬케이크",
+    "en": "Oat Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:oat",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "rice_pancake",
+    "ko": "쌀 팬케이크",
+    "en": "Rice Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:rice",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_pancake",
+    "ko": "망고 팬케이크",
+    "en": "Mango Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:mango",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_pancake",
+    "ko": "복숭아 팬케이크",
+    "en": "Peach Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:peach",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cranberry_pancake",
+    "ko": "크랜베리 팬케이크",
+    "en": "Cranberry Pancake",
+    "category": "bake_dessert",
+    "station": "frying_pan",
+    "ingredients": [
+      "realharvest:cranberry",
+      "minecraft:wheat",
+      "minecraft:egg",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "sesame_cookie",
+    "ko": "참깨 쿠키",
+    "en": "Sesame Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sesame",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peanut_cookie",
+    "ko": "땅콩 쿠키",
+    "en": "Peanut Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:peanut",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "almond_cookie",
+    "ko": "아몬드 쿠키",
+    "en": "Almond Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:almond",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "sunflower_seed_cookie",
+    "ko": "해바라기씨 쿠키",
+    "en": "Sunflower Seed Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sunflower_seed",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "corn_cookie",
+    "ko": "옥수수 쿠키",
+    "en": "Corn Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:corn",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "oat_cookie",
+    "ko": "귀리 쿠키",
+    "en": "Oat Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:oat",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "sweet_potato_cookie",
+    "ko": "고구마 쿠키",
+    "en": "Sweet Potato Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:sweet_potato",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "buckwheat_cookie",
+    "ko": "메밀 쿠키",
+    "en": "Buckwheat Cookie",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:buckwheat",
+      "minecraft:wheat",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "roasted_shiitake",
+    "ko": "구운 표고버섯",
+    "en": "Roasted Shiitake",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:shiitake",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_garlic",
+    "ko": "구운 마늘",
+    "en": "Roasted Garlic",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:garlic",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_onion",
+    "ko": "구운 양파",
+    "en": "Roasted Onion",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:onion",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_bell_pepper",
+    "ko": "구운 파프리카",
+    "en": "Roasted Bell Pepper",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:bell_pepper",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_eggplant",
+    "ko": "구운 가지",
+    "en": "Roasted Eggplant",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:eggplant",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_asparagus",
+    "ko": "구운 아스파라거스",
+    "en": "Roasted Asparagus",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:asparagus",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "roasted_lotus_root",
+    "ko": "구운 연근",
+    "en": "Roasted Lotus Root",
+    "category": "bake_dessert",
+    "station": "oven",
+    "ingredients": [
+      "realharvest:lotus_root",
+      "realharvest:sunflower_seed"
+    ]
+  },
+  {
+    "dish_id": "ginger_tea",
+    "ko": "생강 차",
+    "en": "Ginger Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:ginger",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "turmeric_tea",
+    "ko": "강황 차",
+    "en": "Turmeric Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:turmeric",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "lemon_tea",
+    "ko": "레몬 차",
+    "en": "Lemon Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:lemon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "peach_tea",
+    "ko": "복숭아 차",
+    "en": "Peach Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:peach",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pomegranate_tea",
+    "ko": "석류 차",
+    "en": "Pomegranate Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:pomegranate",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "persimmon_tea",
+    "ko": "감 차",
+    "en": "Persimmon Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:persimmon",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "date_fruit_tea",
+    "ko": "대추야자 차",
+    "en": "Date Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:date_fruit",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "fig_tea",
+    "ko": "무화과 차",
+    "en": "Fig Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:fig",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "plum_tea",
+    "ko": "자두 차",
+    "en": "Plum Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:plum",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "orange_tea",
+    "ko": "오렌지 차",
+    "en": "Orange Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:orange",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "mango_tea",
+    "ko": "망고 차",
+    "en": "Mango Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:mango",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "pear_tea",
+    "ko": "배 차",
+    "en": "Pear Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:pear",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "strawberry_tea",
+    "ko": "딸기 차",
+    "en": "Strawberry Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:strawberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "blueberry_tea",
+    "ko": "블루베리 차",
+    "en": "Blueberry Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:blueberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cranberry_tea",
+    "ko": "크랜베리 차",
+    "en": "Cranberry Tea",
+    "category": "tea_detox",
+    "station": "microwave",
+    "ingredients": [
+      "realharvest:cranberry",
+      "minecraft:glass_bottle",
+      "minecraft:sugar"
+    ]
+  },
+  {
+    "dish_id": "cucumber_detox_water",
+    "ko": "오이 디톡스 워터",
+    "en": "Cucumber Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:cucumber",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "lemon_detox_water",
+    "ko": "레몬 디톡스 워터",
+    "en": "Lemon Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:lemon",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "strawberry_detox_water",
+    "ko": "딸기 디톡스 워터",
+    "en": "Strawberry Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:strawberry",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "orange_detox_water",
+    "ko": "오렌지 디톡스 워터",
+    "en": "Orange Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:orange",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "ginger_detox_water",
+    "ko": "생강 디톡스 워터",
+    "en": "Ginger Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:ginger",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "turmeric_detox_water",
+    "ko": "강황 디톡스 워터",
+    "en": "Turmeric Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:turmeric",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "grape_detox_water",
+    "ko": "포도 디톡스 워터",
+    "en": "Grape Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:grape",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "kiwi_detox_water",
+    "ko": "키위 디톡스 워터",
+    "en": "Kiwi Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:kiwi",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "tomato_detox_water",
+    "ko": "토마토 디톡스 워터",
+    "en": "Tomato Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:tomato",
+      "minecraft:glass_bottle"
+    ]
+  },
+  {
+    "dish_id": "pineapple_detox_water",
+    "ko": "파인애플 디톡스 워터",
+    "en": "Pineapple Detox Water",
+    "category": "tea_detox",
+    "station": "blender",
+    "ingredients": [
+      "realharvest:pineapple",
+      "minecraft:glass_bottle"
+    ]
+  }
+]
