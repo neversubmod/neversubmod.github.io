@@ -565,6 +565,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 .mc-chips{display:flex; flex-wrap:wrap; gap:6px}
 .mc-chip{display:inline-flex; align-items:center; min-height:26px; padding:0 9px; border-radius:999px; font-size:11px; font-weight:700; color:#d7e2ea; background:var(--surface); border:1px solid var(--line2); white-space:nowrap}
 .mc-chip.gold{color:var(--gold); background:rgba(250,204,21,.1); border-color:rgba(250,204,21,.4); white-space:normal; text-align:left; line-height:1.4; padding:3px 9px}
+.mc-chip.wrap{white-space:normal; line-height:1.4; padding:3px 9px}
 .mc-go{display:flex; align-items:center; gap:6px; margin-top:2px; padding-top:10px; border-top:1px solid var(--line); font-size:12.5px; font-weight:800; color:var(--green)}
 .rh-card .mc-go{color:var(--gold)}
 .landing-foot{margin:16px 2px 0; text-align:center; font-size:11.5px; color:var(--faint); line-height:1.6}
@@ -874,6 +875,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 .official-maps{margin-top:4px}
 .official-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
 .mc-badge.map{color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
+.mc-badge.edition{left:auto; right:12px; top:12px; bottom:auto; font-size:clamp(14px,1.7vw,19px); padding:4px 10px; border-radius:8px; letter-spacing:.8px; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
 .kp-card .mc-go{color:var(--gold)}
 .mc-kicker{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:11.5px; font-weight:800; letter-spacing:1.1px; color:var(--gold); line-height:1.3}
 @media(hover:hover){
@@ -923,6 +925,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 .kp-dl-btn{display:inline-flex; align-items:center; gap:8px; min-height:50px; padding:0 18px; border-radius:11px; background:linear-gradient(180deg,#2ee07a,#16a34a); color:var(--ink); font-weight:800; font-size:14px; text-decoration:none; box-shadow:0 4px 16px rgba(27,217,106,.24); white-space:nowrap}
 .kp-dl-btn:active{transform:translateY(1px)}
 .kp-dl-btn svg{width:18px; height:18px}
+.kp-dl-btn.sec{background:var(--surface2); color:var(--text); border:1px solid var(--line2); box-shadow:none; font-weight:700}
+.kp-dl-btn.sec svg{color:var(--gold)}
 .kp-dl-note{font-size:11.5px; color:var(--faint); line-height:1.6; overflow-wrap:anywhere}
 .kp-bedrock{margin-top:14px; padding:13px 14px; border-radius:12px; border:1px solid rgba(250,204,21,.4); background:rgba(250,204,21,.07)}
 .kp-bedrock h3{margin:0 0 6px; display:flex; align-items:center; gap:7px; font-size:13.5px; font-weight:800; color:var(--gold)}
@@ -1116,15 +1120,17 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
                      data-ko-alt="한반도 맵 미리보기 — 독도 흰 등대와 태극기"
                      data-en-alt="Korean Peninsula Map preview — Dokdo white lighthouse and Taegeukgi flag">
                 <span class="mc-badge map" data-ko="공식 맵 1" data-en="OFFICIAL MAP 1">공식 맵 1</span>
+                <span class="mc-badge edition">LARGE EDITION</span>
               </span>
               <span class="mc-body">
                 <span class="mc-head"><b class="mc-name" data-ko="한반도 맵" data-en="Korean Peninsula Map">한반도 맵</b><span class="mc-ver">v1.0</span></span>
-                <span class="mc-kicker">KOREAN PENINSULA MAP · JAVA 26.3</span>
-                <span class="mc-desc" data-ko="실제 한반도 지형을 512 × 768 블록으로 재현한 서바이벌 월드. 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 흰 등대와 태극기가 있습니다." data-en="A survival world recreating the real Korean Peninsula in 512 × 768 blocks. Spawn in Sejong and travel to Seoul, Busan, Jeju, Baekdu Mountain's Cheonji lake, Ulleungdo and Dokdo — with a white lighthouse and Taegeukgi on Dokdo.">실제 한반도 지형을 512 × 768 블록으로 재현한 서바이벌 월드. 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 흰 등대와 태극기가 있습니다.</span>
+                <span class="mc-kicker">KOREAN PENINSULA MAP · LARGE EDITION · JAVA 26.3</span>
+                <span class="mc-desc" data-ko="LARGE EDITION — 실제 한반도 지형을 1,024 × 1,536 블록(면적 4배 · 6,144청크)으로 재현한 서바이벌 월드. 1블록 ≈ 0.72 km(~1:720) 규모로 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 10×7 태극기와 흰 등대, 울릉도엔 5칸 도동항 부두가 있습니다." data-en="LARGE EDITION — a survival world recreating the real Korean Peninsula in 1,024 × 1,536 blocks (4× the area · 6,144 chunks). At 1 block ≈ 0.72 km (~1:720), spawn in Sejong and travel to Seoul, Busan, Jeju, Baekdu Mountain's Cheonji lake, Ulleungdo and Dokdo — with a 10×7 Taegeukgi flag and white lighthouse on Dokdo and a 5-bay Dodong Port pier on Ulleungdo.">LARGE EDITION — 실제 한반도 지형을 1,024 × 1,536 블록(면적 4배 · 6,144청크)으로 재현한 서바이벌 월드. 1블록 ≈ 0.72 km(~1:720) 규모로 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 10×7 태극기와 흰 등대, 울릉도엔 5칸 도동항 부두가 있습니다.</span>
                 <span class="mc-chips">
                   <span class="mc-chip">Java 26.3</span>
-                  <span class="mc-chip">512 × 768</span>
-                  <span class="mc-chip gold" data-ko="독도 · 울릉도 · 백두산 천지 · 제주도" data-en="Dokdo · Ulleungdo · Baekdu Cheonji · Jeju">독도 · 울릉도 · 백두산 천지 · 제주도</span>
+                  <span class="mc-chip wrap" data-ko="1,024 × 1,536 (면적 4배 · 6,144청크)" data-en="1,024 × 1,536 (4× the area · 6,144 chunks)">1,024 × 1,536 (면적 4배 · 6,144청크)</span>
+                  <span class="mc-chip wrap" data-ko="1블록 ≈ 0.72 km (~1:720)" data-en="1 block ≈ 0.72 km (~1:720)">1블록 ≈ 0.72 km (~1:720)</span>
+                  <span class="mc-chip gold" data-ko="독도 10×7 태극기 · 흰 등대 · 울릉도 5칸 도동항 부두" data-en="Dokdo 10×7 Taegeukgi · white lighthouse · Ulleungdo 5-bay Dodong Port pier">독도 10×7 태극기 · 흰 등대 · 울릉도 5칸 도동항 부두</span>
                 </span>
                 <span class="mc-go"><span data-ko="맵 설명 보기" data-en="View map details">맵 설명 보기</span><span aria-hidden="true">→</span></span>
               </span>
@@ -1317,16 +1323,17 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="kp-hero-in">
         <div class="kp-badges">
           <span class="kp-badge" data-ko="공식 맵 1" data-en="OFFICIAL MAP 1">공식 맵 1</span>
+          <span class="kp-badge" data-ko="LARGE EDITION" data-en="LARGE EDITION">LARGE EDITION</span>
           <span class="kp-badge world">MINECRAFT 26.3 · JAVA</span>
-          <span class="kp-badge ghost">512 × 768</span>
+          <span class="kp-badge ghost">1,024 × 1,536</span>
           <span class="kp-badge ghost" data-ko="서바이벌 월드" data-en="Survival World">서바이벌 월드</span>
         </div>
         <h1 class="kp-title" data-ko="한반도 맵" data-en="Korean Peninsula Map">한반도 맵</h1>
-        <p class="kp-hero-sub" data-ko="KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 512 × 768 블록에 그대로 재현한 서바이벌 월드입니다. 1블록 ≈ 1.44 km, 세종특별자치시에서 스폰합니다." data-en="KOREAN PENINSULA MAP — A survival world that recreates the real Korean Peninsula in 512 × 768 blocks from Natural Earth 10m coastline data. 1 block ≈ 1.44 km; you spawn in Sejong City.">KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 512 × 768 블록에 그대로 재현한 서바이벌 월드입니다. 1블록 ≈ 1.44 km, 세종특별자치시에서 스폰합니다.</p>
+        <p class="kp-hero-sub" data-ko="KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 1,024 × 1,536 블록(면적 4배 · 6,144청크)에 그대로 재현한 LARGE EDITION 서바이벌 월드입니다. 1블록 ≈ 0.72 km (~1:720) 규모이며, 세종특별자치시에서 스폰합니다." data-en="KOREAN PENINSULA MAP — The LARGE EDITION survival world recreating the real Korean Peninsula in 1,024 × 1,536 blocks (4× the area · 6,144 chunks) from Natural Earth 10m coastline data. 1 block ≈ 0.72 km (~1:720); you spawn in Sejong City.">KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 1,024 × 1,536 블록(면적 4배 · 6,144청크)에 그대로 재현한 LARGE EDITION 서바이벌 월드입니다. 1블록 ≈ 0.72 km (~1:720) 규모이며, 세종특별자치시에서 스폰합니다.</p>
         <div class="kp-hero-cta">
-          <a class="btn-hero" href="downloads/korea-peninsula-java-26.3.zip" download>
+          <a class="btn-hero" href="downloads/korea-peninsula-java-26.3-1024x1536.zip" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-            <span data-ko="Java 26.3 월드 다운로드 (.zip, 4.8 MB)" data-en="Download Java 26.3 World (.zip, 4.8 MB)">Java 26.3 월드 다운로드 (.zip, 4.8 MB)</span>
+            <span data-ko="Java 26.3 대형 다운로드 (1,024×1,536 · 17.1 MB)" data-en="Download Java 26.3 Large (1,024×1,536 · 17.1 MB)">Java 26.3 대형 다운로드 (1,024×1,536 · 17.1 MB)</span>
           </a>
           <button class="btn-ghost" type="button" data-kp-scroll="kp-video" data-ko="홍보영상 보기" data-en="Watch promo video">홍보영상 보기</button>
           <button class="btn-ghost" type="button" data-kp-scroll="kp-map" data-ko="지도 미리보기" data-en="Map preview">지도 미리보기</button>
@@ -1358,13 +1365,13 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="kp-card-head">
         <div>
           <h2 class="h2" id="kpMapTitle" data-ko="실제 월드 지도 미리보기" data-en="Actual World Map Preview">실제 월드 지도 미리보기</h2>
-          <p class="sub" data-ko="월드 블록 데이터를 그대로 읽어 렌더링한 지도입니다. 눌러서 크게 보세요." data-en="Rendered directly from the world block data. Tap to enlarge.">월드 블록 데이터를 그대로 읽어 렌더링한 지도입니다. 눌러서 크게 보세요.</p>
+          <p class="sub" data-ko="LARGE EDITION — 월드 블록 데이터를 그대로 읽어 렌더링한 고해상도 지도(울릉도·독도 확대 인셋 포함)입니다. 눌러서 크게 보세요." data-en="LARGE EDITION — a high-resolution map rendered directly from the actual world block data (with enlarged Ulleungdo and Dokdo insets). Tap to enlarge.">LARGE EDITION — 월드 블록 데이터를 그대로 읽어 렌더링한 고해상도 지도(울릉도·독도 확대 인셋 포함)입니다. 눌러서 크게 보세요.</p>
         </div>
       </div>
       <button class="kp-map-btn" type="button" data-kp-zoom aria-label="한반도 맵 지도 미리보기 확대" data-ko-aria="한반도 맵 지도 미리보기 확대" data-en-aria="Enlarge the Korean Peninsula Map preview">
-        <img src="media/korea-peninsula-map-preview.png" alt="한반도 맵 지도 미리보기 — 실제 월드 블록 데이터 렌더링"
-             data-ko-alt="한반도 맵 지도 미리보기 — 실제 월드 블록 데이터 렌더링"
-             data-en-alt="Korean Peninsula Map preview — rendered from the actual world block data" loading="lazy">
+        <img src="media/kp_preview_large.png" alt="한반도 맵 지도 미리보기 (LARGE EDITION) — 실제 월드 블록 데이터 렌더링"
+             data-ko-alt="한반도 맵 지도 미리보기 (LARGE EDITION) — 실제 월드 블록 데이터 렌더링"
+             data-en-alt="Korean Peninsula Map preview (LARGE EDITION) — rendered from the actual world block data" loading="lazy">
         <span class="kp-zoom-hint">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg>
           <span data-ko="크게 보기" data-en="Enlarge">크게 보기</span>
@@ -1385,29 +1392,29 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <div class="kp-feat">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
           <div>
-            <h3 data-ko="512 × 768 블록 (1블록 ≈ 1.44 km)" data-en="512 × 768 Blocks (1 block ≈ 1.44 km)">512 × 768 블록 (1블록 ≈ 1.44 km)</h3>
-            <p data-ko="Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고봉 y=190 · 1,536청크 (Minecraft 26.3 Java, DataVersion 5023)" data-en="Based on Natural Earth 10m coastlines · 33.1–43.1°N, 124.0–132.4°E · sea level y=62 · highest peak y=190 · 1,536 chunks (Minecraft 26.3 Java, DataVersion 5023)">Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고봉 y=190 · 1,536청크 (Minecraft 26.3 Java, DataVersion 5023)</p>
+            <h3 data-ko="1,024 × 1,536 블록 (1블록 ≈ 0.72 km · ~1:720)" data-en="1,024 × 1,536 Blocks (1 block ≈ 0.72 km · ~1:720)">1,024 × 1,536 블록 (1블록 ≈ 0.72 km · ~1:720)</h3>
+            <p data-ko="Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고 y=192 · 6,144청크 · 면적 4배 (Minecraft 26.3 Java, DataVersion 5023)" data-en="Based on Natural Earth 10m coastlines · 33.1–43.1°N, 124.0–132.4°E · sea level y=62 · highest y=192 · 6,144 chunks · 4× the area (Minecraft 26.3 Java, DataVersion 5023)">Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고 y=192 · 6,144청크 · 면적 4배 (Minecraft 26.3 Java, DataVersion 5023)</p>
           </div>
         </div>
         <div class="kp-feat">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
           <div>
             <h3 data-ko="서바이벌 월드" data-en="Survival World">서바이벌 월드</h3>
-            <p data-ko="나무 5,207그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥 · 바닐라 블록 상태 66종" data-en="5,207 trees (oak, birch, spruce) · 8 ores (coal, iron, copper, gold, redstone, lapis, diamond, emerald) · 9 flowers · dirt/sand/gravel/clay/stone/deepslate strata · bedrock floor · 66 vanilla block states">나무 5,207그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥 · 바닐라 블록 상태 66종</p>
+            <p data-ko="나무 4,684그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥(y=-64) · 바이옴 10종 · 바닐라 블록 상태 66종" data-en="4,684 trees (oak, birch, spruce) · 8 ores (coal, iron, copper, gold, redstone, lapis, diamond, emerald) · 9 flowers · dirt/sand/gravel/clay/stone/deepslate strata · bedrock floor (y=-64) · 10 biomes · 66 vanilla block states">나무 4,684그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥(y=-64) · 바이옴 10종 · 바닐라 블록 상태 66종</p>
           </div>
         </div>
         <div class="kp-feat">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l5-9 4 5 3-4 6 8z"/><path d="M8 10l1.5-3L11 10"/></svg>
           <div>
             <h3 data-ko="백두산 천지 · 한라산 백록담" data-en="Baekdu Cheonji · Hallasan Baengnokdam">백두산 천지 · 한라산 백록담</h3>
-            <p data-ko="눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)" data-en="Snow-covered circular caldera lake Cheonji on Baekdu Mountain (water y=175, rim y=186) · snow-capped Hallasan and Baengnokdam lake on Jeju (water y=139) · east-high, west-low terrain (Taebaek, Baekdudaegan and Sobaek ranges)">눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)</p>
+            <p data-ko="2배로 넓어진 눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139, 능선 y=146) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)" data-en="Snow-covered circular caldera lake Cheonji on Baekdu Mountain, twice as wide (water y=175, rim y=186) · snow-capped Hallasan and Baengnokdam lake on Jeju (water y=139, ridge y=146) · east-high, west-low terrain (Taebaek, Baekdudaegan and Sobaek ranges)">2배로 넓어진 눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139, 능선 y=146) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)</p>
           </div>
         </div>
         <div class="kp-feat">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7c3 2 6 2 9 0s6-2 9 0M3 12c3 2 6 2 9 0s6-2 9 0M3 17c3 2 6 2 9 0s6-2 9 0"/></svg>
           <div>
             <h3 data-ko="하천 10개" data-en="10 Rivers">하천 10개</h3>
-            <p data-ko="한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 폭 1–3블록" data-en="Han, Bukhan, Namhan, Nakdong, Geum, Seomjin, Yeongsan, Imjin, Taedong and Duman rivers — carved into valleys at water y=62, 1–3 blocks wide">한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 폭 1–3블록</p>
+            <p data-ko="한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 하천 폭 2배 확대" data-en="Han, Bukhan, Namhan, Nakdong, Geum, Seomjin, Yeongsan, Imjin, Taedong and Duman rivers — carved into valleys at water y=62, twice as wide">한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 하천 폭 2배 확대</p>
           </div>
         </div>
       </div>
@@ -1415,7 +1422,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="kp-places">
         <div class="kp-place spawn">
           <span class="kp-place-k" data-ko="스폰 · 세종특별자치시" data-en="Spawn · Sejong City">스폰 · 세종특별자치시</span>
-          <span class="kp-place-v" data-ko="호수공원(타원형 호수 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판" data-en="Hosu Park (oval lake · oak bridge · trails) · Government Complex Sejong · spawn square and guide sign">호수공원(타원형 호수 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판</span>
+          <span class="kp-place-v" data-ko="호수공원(타원형 호수 20×14 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판 (스폰 410, 69, 1020)" data-en="Hosu Park (20×14 oval lake · oak bridge · trails) · Government Complex Sejong · spawn square and guide sign (spawn 410, 69, 1020)">호수공원(타원형 호수 20×14 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판 (스폰 410, 69, 1020)</span>
         </div>
         <div class="kp-place">
           <span class="kp-place-k" data-ko="서울" data-en="Seoul">서울</span>
@@ -1451,14 +1458,14 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         </div>
         <div class="kp-place">
           <span class="kp-place-k" data-ko="울릉도" data-en="Ulleungdo">울릉도</span>
-          <span class="kp-place-v" data-ko="성인봉 · 도동항 나무 부두 · 죽도 · 울릉도 표지판" data-en="Seonginbong peak · Dodong Port wooden pier · Jukdo islet · Ulleungdo sign">성인봉 · 도동항 나무 부두 · 죽도 · 울릉도 표지판</span>
+          <span class="kp-place-v" data-ko="성인봉 · 5칸 도동항 나무 부두(계단 7칸 · 10블록 데크) · 죽도 · 울릉도 표지판" data-en="Seonginbong peak · 5-bay Dodong Port wooden pier (7-step stair · 10-block deck) · Jukdo islet · Ulleungdo sign">성인봉 · 5칸 도동항 나무 부두(계단 7칸 · 10블록 데크) · 죽도 · 울릉도 표지판</span>
         </div>
         <div class="kp-place">
           <span class="kp-place-k" data-ko="독도" data-en="Dokdo">독도</span>
-          <span class="kp-place-v" data-ko="동도 · 서도(1–2블록 바다 수로) · 흰 등대 · 태극기 · ‘독도 (대한민국)’ 표지판" data-en="Dongdo · Seodo (1–2-block sea channel) · white lighthouse · Taegeukgi flag · ‘Dokdo (Republic of Korea)’ sign">동도 · 서도(1–2블록 바다 수로) · 흰 등대 · 태극기 · ‘독도 (대한민국)’ 표지판</span>
+          <span class="kp-place-v" data-ko="동도(13×16) · 서도(11×13, 3블록 바다 수로) · 흰 등대 · 10×7 태극기 · ‘독도 (대한민국)’ 표지판" data-en="Dongdo (13×16) · Seodo (11×13, 3-block sea channel) · white lighthouse · 10×7 Taegeukgi flag · ‘Dokdo (Republic of Korea)’ sign">동도(13×16) · 서도(11×13, 3블록 바다 수로) · 흰 등대 · 10×7 태극기 · ‘독도 (대한민국)’ 표지판</span>
         </div>
       </div>
-      <p class="kp-caution" data-ko="※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 1,536청크 전체 디코드로 검증했습니다." data-en="※ 30 signs are placed at real Korean Peninsula coordinates. Every coordinate, sign and landmark was verified by loading the world in a Minecraft 26.3 server and decoding all 1,536 chunks.">※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 1,536청크 전체 디코드로 검증했습니다.</p>
+      <p class="kp-caution" data-ko="※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 6,144청크 전체 디코드로 검증했습니다." data-en="※ 30 signs are placed at real Korean Peninsula coordinates. Every coordinate, sign and landmark was verified by loading the world in a Minecraft 26.3 server and decoding all 6,144 chunks.">※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 6,144청크 전체 디코드로 검증했습니다.</p>
     </section>
 
     <!-- 다운로드 -->
@@ -1466,17 +1473,21 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="kp-card-head">
         <div>
           <h2 class="h2" id="kpDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>
-          <p class="sub" data-ko="Java 26.3 월드 ZIP 하나로 바로 플레이할 수 있습니다. Bedrock은 Chunker에서 1분 만에 변환합니다." data-en="Play right away with the single Java 26.3 world ZIP. On Bedrock, convert it in a minute with Chunker.">Java 26.3 월드 ZIP 하나로 바로 플레이할 수 있습니다. Bedrock은 Chunker에서 1분 만에 변환합니다.</p>
+          <p class="sub" data-ko="LARGE EDITION(1,024 × 1,536)과 소형(512 × 768) 두 가지 Java 26.3 월드 ZIP을 제공합니다. 원하는 판을 받아 바로 플레이하세요. Bedrock은 Chunker에서 1분 만에 변환합니다." data-en="Choose the Java 26.3 world ZIP you want: LARGE EDITION (1,024 × 1,536) or the lighter Small edition (512 × 768). On Bedrock, convert it in a minute with Chunker.">LARGE EDITION(1,024 × 1,536)과 소형(512 × 768) 두 가지 Java 26.3 월드 ZIP을 제공합니다. 원하는 판을 받아 바로 플레이하세요. Bedrock은 Chunker에서 1분 만에 변환합니다.</p>
         </div>
       </div>
       <div class="kp-dl-row">
-        <a class="kp-dl-btn" href="downloads/korea-peninsula-java-26.3.zip" download>
+        <a class="kp-dl-btn" href="downloads/korea-peninsula-java-26.3-1024x1536.zip" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-          <span data-ko="Java 26.3 월드 (.zip, 4.8 MB)" data-en="Java 26.3 World (.zip, 4.8 MB)">Java 26.3 월드 (.zip, 4.8 MB)</span>
+          <span data-ko="Java 26.3 대형 (1,024×1,536 · 17.1 MB)" data-en="Java 26.3 Large (1,024×1,536 · 17.1 MB)">Java 26.3 대형 (1,024×1,536 · 17.1 MB)</span>
         </a>
-        <span class="kp-dl-note" data-ko="Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 블록 · 1,536청크 · 4.8 MB" data-en="Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 blocks · 1,536 chunks · 4.8 MB">Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 블록 · 1,536청크 · 4.8 MB</span>
+        <a class="kp-dl-btn sec" href="downloads/korea-peninsula-java-26.3.zip" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+          <span data-ko="Java 26.3 소형 (512×768 · 4.8 MB)" data-en="Java 26.3 Small (512×768 · 4.8 MB)">Java 26.3 소형 (512×768 · 4.8 MB)</span>
+        </a>
+        <span class="kp-dl-note" data-ko="메인: Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 블록 · 6,144청크 · 17.1 MB / 소형: 512 × 768 블록 · 1,536청크 · 4.8 MB" data-en="Main: Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 blocks · 6,144 chunks · 17.1 MB / Small: 512 × 768 blocks · 1,536 chunks · 4.8 MB">메인: Minecraft 26.3 · Java Edition (DataVersion 5023) · 1,024 × 1,536 블록 · 6,144청크 · 17.1 MB / 소형: 512 × 768 블록 · 1,536청크 · 4.8 MB</span>
       </div>
-      <p class="kp-caution" data-ko="설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀입니다." data-en="Install: unzip the archive, put the ‘Korean Peninsula Map’ folder into your .minecraft/saves folder, then open the world in Minecraft 26.3 (Java Edition). Game mode is Survival, difficulty Normal.">설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀입니다.</p>
+      <p class="kp-caution" data-ko="설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 대형과 소형은 폴더 이름이 같으니 원하는 한 판만 넣으세요. 게임 모드는 서바이벌, 난이도는 노멀입니다." data-en="Install: unzip the archive, put the ‘Korean Peninsula Map’ folder into your .minecraft/saves folder, then open the world in Minecraft 26.3 (Java Edition). Both editions use the same folder name, so add only one. Game mode is Survival, difficulty Normal.">설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 대형과 소형은 폴더 이름이 같으니 원하는 한 판만 넣으세요. 게임 모드는 서바이벌, 난이도는 노멀입니다.</p>
 
       <div class="kp-bedrock">
         <h3>
@@ -1486,7 +1497,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <p data-ko-html="Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요." data-en-html="This site does not offer a direct Bedrock <code>.mcworld</code> download (we had no tool to build and verify a Bedrock world here, so we did not include a fake or broken file). Instead, upload the <b>Java 26.3 world ZIP</b> above to <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a> to convert it to <code>.mcworld</code> in about a minute.">Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요.</p>
         <ol>
           <li data-ko-html="<a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> 접속 → <b>Open Java World</b>" data-en-html="Open <a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> → <b>Open Java World</b>">chunker.app 접속 → Open Java World</li>
-          <li data-ko-html="<code>downloads/korea-peninsula-java-26.3.zip</code> 파일을 그대로 업로드" data-en-html="Upload <code>downloads/korea-peninsula-java-26.3.zip</code> as-is"><code>downloads/korea-peninsula-java-26.3.zip</code> 파일을 그대로 업로드</li>
+          <li data-ko-html="위 대형 ZIP(<code>downloads/korea-peninsula-java-26.3-1024x1536.zip</code>, 원하면 소형 <code>downloads/korea-peninsula-java-26.3.zip</code>)을 그대로 업로드" data-en-html="Upload the Large ZIP (<code>downloads/korea-peninsula-java-26.3-1024x1536.zip</code>), or the Small <code>downloads/korea-peninsula-java-26.3.zip</code>, as-is">위 대형 ZIP(<code>downloads/korea-peninsula-java-26.3-1024x1536.zip</code>, 원하면 소형 <code>downloads/korea-peninsula-java-26.3.zip</code>)을 그대로 업로드</li>
           <li data-ko-html="대상 <b>Bedrock</b> 선택 → <b>Convert</b> → 완성된 <code>.mcworld</code> 다운로드" data-en-html="Choose target <b>Bedrock</b> → <b>Convert</b> → download the finished <code>.mcworld</code>">대상 Bedrock 선택 → Convert → 완성된 .mcworld 다운로드</li>
           <li data-ko-html="휴대폰: 파일을 열어 <b>Minecraft</b> 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기" data-en-html="Phone: open the file and choose <b>Minecraft</b> (ZArchiver · Files by Google) / Windows: double-click the file to import it into Minecraft">휴대폰: 파일을 열어 Minecraft 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기</li>
         </ol>
@@ -3034,11 +3045,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (!body || !box || !cap) return;
     lightboxIdx = -1;
     box.classList.remove('vert');
-    cap.textContent = L({ ko:'한반도 맵 — 실제 월드 블록 데이터 기반 지도 미리보기 (512 × 768)', en:'Korean Peninsula Map — preview rendered from the actual world block data (512 × 768)' });
+    cap.textContent = L({ ko:'한반도 맵 — 실제 월드 블록 데이터 기반 지도 미리보기 (1,024 × 1,536 · LARGE EDITION)', en:'Korean Peninsula Map — preview rendered from the actual world block data (1,024 × 1,536 · LARGE EDITION)' });
     body.innerHTML = '';
     var img = document.createElement('img');
-    img.src = 'media/korea-peninsula-map-preview.png';
-    img.alt = L({ ko:'한반도 맵 지도 미리보기', en:'Korean Peninsula Map preview' });
+    img.src = 'media/kp_preview_large.png';
+    img.alt = L({ ko:'한반도 맵 지도 미리보기 (LARGE EDITION)', en:'Korean Peninsula Map preview (LARGE EDITION)' });
     body.appendChild(img);
     modal.hidden = false;
     document.documentElement.classList.add('no-scroll');
