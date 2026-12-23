@@ -7,8 +7,8 @@
 <meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="vzD535DmKD2DzPDR5P512BSkpq_ZRbmrJeQ23szH_Lw">
 <title>NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD</title>
-<meta name="description" content="네버서브모드(NEVERSUB MOD) 공식 사이트 — 마인크래프트 26.3(Fabric/Forge/Bedrock) 자동차·고속도로 모드(CAR MOD), 작물 116종·세계 요리 500종 리얼 하베스트 모드(REAL HARVEST MOD) 다운로드 및 커뮤니티.">
-<meta name="keywords" content="네버서브모드, 네버서브 모드, NEVERSUB MOD, 마인크래프트 26.3 모드, 자동차 모드, 리얼 하베스트 모드, CAR MOD, REAL HARVEST MOD, Minecraft 26.3">
+<meta name="description" content="네버서브모드(NEVERSUB MOD) 공식 사이트 — 마인크래프트 26.3(Fabric/Forge/Bedrock) 자동차·고속도로 모드(CAR MOD), 작물 116종·세계 요리 500종 리얼 하베스트 모드(REAL HARVEST MOD), 공식 맵 한반도 맵(Korean Peninsula Map) 다운로드 및 커뮤니티.">
+<meta name="keywords" content="네버서브모드, 네버서브 모드, NEVERSUB MOD, 마인크래프트 26.3 모드, 자동차 모드, 리얼 하베스트 모드, CAR MOD, REAL HARVEST MOD, 한반도 맵, Korean Peninsula Map, 공식 맵, 독도, 울릉도, 백두산 천지, 제주도, 마인크래프트 맵, Minecraft 26.3">
 <meta property="og:title" content="NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD">
 <meta property="og:description" content="네버서브모드(NEVERSUB MOD) — 마인크래프트 26.3 자동차·고속도로 모드(CAR MOD)와 리얼 하베스트 모드(REAL HARVEST MOD, 작물 116종·세계 요리 500종) 공식 사이트 (Fabric / Forge / Bedrock)">
 <meta property="og:url" content="https://neversubmod.github.io/">
@@ -867,6 +867,84 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   .btn-nav-submit{padding:0 7px}
   .btn-nav-auth{padding:0 7px}
 }
+
+/* ==========================================================================
+   NEVERSUB MOD — 공식 맵 (한반도 맵 · #korea-peninsula)
+   ========================================================================== */
+.official-maps{margin-top:4px}
+.official-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.mc-badge.map{color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
+.kp-card .mc-go{color:var(--gold)}
+.mc-kicker{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:11.5px; font-weight:800; letter-spacing:1.1px; color:var(--gold); line-height:1.3}
+@media(hover:hover){
+  .mode-card.kp-card:hover{border-color:rgba(250,204,21,.7)}
+}
+
+/* 한반도 맵 상세 */
+.kp-hero{position:relative; overflow:hidden; border-radius:16px; border:1px solid var(--line2); background:#0b1015; box-shadow:0 10px 30px rgba(0,0,0,.28); min-height:300px; display:flex; align-items:flex-end}
+.kp-hero-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.kp-hero::after{content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,12,16,.18) 0%, rgba(8,12,16,.5) 46%, rgba(8,12,16,.95) 100%)}
+.kp-hero-in{position:relative; z-index:1; width:100%; padding:24px 22px 20px}
+.kp-badges{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px}
+.kp-badge{display:inline-flex; align-items:center; gap:5px; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:12px; font-weight:800; letter-spacing:.7px; padding:4px 9px; border-radius:999px; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
+.kp-badge.world{color:#04210f; background:linear-gradient(180deg,#2ee07a,#16a34a)}
+.kp-badge.ghost{color:#e6eef4; background:rgba(12,17,22,.62); border:1px solid var(--line2)}
+.kp-title{margin:0; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:clamp(32px,4.8vw,56px); font-weight:800; line-height:1.04; letter-spacing:.5px; text-shadow:0 3px 14px rgba(0,0,0,.6); width:fit-content; max-width:100%; overflow-wrap:anywhere}
+.kp-hero-sub{margin:10px 0 16px; font-size:13.5px; line-height:1.65; color:#dbe6ee; max-width:760px; overflow-wrap:anywhere}
+.kp-hero-cta{display:flex; flex-wrap:wrap; gap:9px; align-items:center}
+.kp-hero-cta a{text-decoration:none}
+.kp-hero-cta .btn-hero{font-size:16px; min-height:48px; padding:0 18px; white-space:normal; line-height:1.25; text-align:left}
+.kp-hero-cta .btn-ghost{min-height:48px; padding:0 16px; text-decoration:none}
+.kp-section{margin-top:20px}
+.kp-card{padding:18px}
+.kp-card-head{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:2px}
+.kp-card-head .h2{margin:0}
+.kp-card-head .sub{margin:5px 0 0}
+.kp-dur{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:11px; font-weight:700; color:var(--gold); border:1px solid rgba(250,204,21,.45); background:rgba(250,204,21,.1); border-radius:999px; padding:2px 8px; white-space:nowrap}
+.kp-video{position:relative; aspect-ratio:16/9; width:100%; border-radius:12px; overflow:hidden; background:#05080b; border:1px solid var(--line2); margin-top:12px}
+.kp-video video{display:block; width:100%; height:100%; object-fit:contain; background:#000}
+.kp-map-btn{display:block; position:relative; width:100%; padding:0; margin-top:12px; border-radius:12px; overflow:hidden; border:1px solid var(--line2); background:#0a1218; cursor:zoom-in; text-align:center}
+.kp-map-btn img{display:block; width:100%; height:auto; max-height:620px; object-fit:contain; margin:0 auto}
+.kp-zoom-hint{position:absolute; right:10px; bottom:10px; z-index:1; display:inline-flex; align-items:center; gap:5px; font-size:11px; font-weight:800; color:#fff; background:rgba(8,12,16,.8); border:1px solid var(--line2); border-radius:999px; padding:5px 10px; pointer-events:none}
+.kp-zoom-hint svg{width:13px; height:13px}
+.kp-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:12px}
+.kp-feat{display:flex; gap:10px; align-items:flex-start; padding:12px 13px; border-radius:11px; background:var(--surface); border:1px solid var(--line); min-width:0}
+.kp-feat svg{width:20px; height:20px; flex-shrink:0; margin-top:2px; color:var(--gold)}
+.kp-feat h3{margin:0 0 3px; font-size:13.5px; font-weight:800; line-height:1.35; overflow-wrap:anywhere}
+.kp-feat p{margin:0; font-size:12.3px; line-height:1.62; color:#c8d6e0; overflow-wrap:anywhere}
+.kp-places{display:flex; flex-direction:column; margin-top:12px; border:1px solid var(--line); border-radius:12px; overflow:hidden}
+.kp-place{display:flex; gap:10px; padding:11px 13px; border-top:1px solid var(--line); background:var(--surface); min-width:0}
+.kp-place:first-child{border-top:0}
+.kp-place-k{flex:0 0 128px; font-size:12.5px; font-weight:800; color:var(--gold); line-height:1.55; overflow-wrap:anywhere}
+.kp-place-v{flex:1; min-width:0; font-size:12.5px; color:#d7e2ea; line-height:1.62; overflow-wrap:anywhere}
+.kp-place.spawn{background:linear-gradient(90deg, rgba(27,217,106,.13), rgba(27,217,106,.02))}
+.kp-place.spawn .kp-place-k{color:#5cf09a}
+.kp-dl-row{display:flex; flex-wrap:wrap; gap:9px 12px; align-items:center; margin-top:13px}
+.kp-dl-btn{display:inline-flex; align-items:center; gap:8px; min-height:50px; padding:0 18px; border-radius:11px; background:linear-gradient(180deg,#2ee07a,#16a34a); color:var(--ink); font-weight:800; font-size:14px; text-decoration:none; box-shadow:0 4px 16px rgba(27,217,106,.24); white-space:nowrap}
+.kp-dl-btn:active{transform:translateY(1px)}
+.kp-dl-btn svg{width:18px; height:18px}
+.kp-dl-note{font-size:11.5px; color:var(--faint); line-height:1.6; overflow-wrap:anywhere}
+.kp-bedrock{margin-top:14px; padding:13px 14px; border-radius:12px; border:1px solid rgba(250,204,21,.4); background:rgba(250,204,21,.07)}
+.kp-bedrock h3{margin:0 0 6px; display:flex; align-items:center; gap:7px; font-size:13.5px; font-weight:800; color:var(--gold)}
+.kp-bedrock h3 svg{width:17px; height:17px; flex-shrink:0}
+.kp-bedrock p{margin:0 0 8px; font-size:12.3px; line-height:1.65; color:#d7e2ea; overflow-wrap:anywhere}
+.kp-bedrock ol{margin:0 0 6px; padding-left:19px; font-size:12.3px; line-height:1.72; color:#d7e2ea; overflow-wrap:anywhere}
+.kp-bedrock code{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:11.5px; background:rgba(255,255,255,.06); padding:1px 5px; border-radius:5px; overflow-wrap:anywhere}
+.kp-bedrock a, .kp-inline-link{color:var(--gold); text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere}
+.kp-caution{margin:8px 2px 0; font-size:11.5px; color:var(--faint); line-height:1.6}
+.kp-credit{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:20px; padding-top:14px; border-top:1px solid var(--line); font-size:12px; color:var(--quiet)}
+.kp-credit b{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-size:16px; letter-spacing:.8px; color:var(--gold)}
+@media(max-width:860px){
+  .official-grid{grid-template-columns:1fr}
+  .kp-grid{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .kp-hero-in{padding:16px 14px 15px}
+  .kp-place{flex-direction:column; gap:2px}
+  .kp-place-k{flex:none}
+  .kp-card{padding:13px}
+  .kp-map-btn img{max-height:none}
+}
 </style>
 </head>
 <body class="is-list">
@@ -1023,8 +1101,38 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       </section>
       </div><!-- /#modsPane -->
 
-      <!-- 커뮤니티 맵 -->
+      <!-- 맵 탭: 공식 맵 + 커뮤니티 맵 -->
       <div id="mapsPane" hidden>
+        <!-- 공식 맵 -->
+        <section class="official-maps" id="officialMaps" aria-label="공식 맵" data-ko-aria="공식 맵" data-en-aria="Official maps">
+          <div class="community-head">
+            <h2 class="community-title"><span data-ko="공식 맵" data-en="Official Maps">공식 맵</span><span class="community-count">1</span></h2>
+          </div>
+          <p class="community-sub" data-ko="NEVERSUB MOD가 직접 만든 공식 맵이에요. 카드를 누르면 미리보기·홍보영상·랜드마크·다운로드가 열립니다." data-en="Official maps made by NEVERSUB MOD. Tap the card to open the preview, promo video, landmarks and download.">NEVERSUB MOD가 직접 만든 공식 맵이에요. 카드를 누르면 미리보기·홍보영상·랜드마크·다운로드가 열립니다.</p>
+          <div class="official-grid">
+            <button class="mode-card kp-card" type="button" data-open-kp aria-label="한반도 맵 자세히 보기" data-ko-aria="한반도 맵 자세히 보기" data-en-aria="View Korean Peninsula Map details">
+              <span class="mc-thumb">
+                <img src="media/kp_hero.jpg" alt="한반도 맵 미리보기 — 독도 흰 등대와 태극기"
+                     data-ko-alt="한반도 맵 미리보기 — 독도 흰 등대와 태극기"
+                     data-en-alt="Korean Peninsula Map preview — Dokdo white lighthouse and Taegeukgi flag">
+                <span class="mc-badge map" data-ko="공식 맵 1" data-en="OFFICIAL MAP 1">공식 맵 1</span>
+              </span>
+              <span class="mc-body">
+                <span class="mc-head"><b class="mc-name" data-ko="한반도 맵" data-en="Korean Peninsula Map">한반도 맵</b><span class="mc-ver">v1.0</span></span>
+                <span class="mc-kicker">KOREAN PENINSULA MAP · JAVA 26.3</span>
+                <span class="mc-desc" data-ko="실제 한반도 지형을 512 × 768 블록으로 재현한 서바이벌 월드. 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 흰 등대와 태극기가 있습니다." data-en="A survival world recreating the real Korean Peninsula in 512 × 768 blocks. Spawn in Sejong and travel to Seoul, Busan, Jeju, Baekdu Mountain's Cheonji lake, Ulleungdo and Dokdo — with a white lighthouse and Taegeukgi on Dokdo.">실제 한반도 지형을 512 × 768 블록으로 재현한 서바이벌 월드. 세종에서 스폰해 서울·부산·제주·백두산 천지·울릉도·독도까지 — 독도엔 흰 등대와 태극기가 있습니다.</span>
+                <span class="mc-chips">
+                  <span class="mc-chip">Java 26.3</span>
+                  <span class="mc-chip">512 × 768</span>
+                  <span class="mc-chip gold" data-ko="독도 · 울릉도 · 백두산 천지 · 제주도" data-en="Dokdo · Ulleungdo · Baekdu Cheonji · Jeju">독도 · 울릉도 · 백두산 천지 · 제주도</span>
+                </span>
+                <span class="mc-go"><span data-ko="맵 설명 보기" data-en="View map details">맵 설명 보기</span><span aria-hidden="true">→</span></span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 커뮤니티 맵 -->
         <section class="community-section" id="mapSection" aria-label="커뮤니티 맵" data-ko-aria="커뮤니티 맵" data-en-aria="Community maps">
           <div class="community-head">
             <h2 class="community-title"><span data-ko="커뮤니티 맵" data-en="Community Maps">커뮤니티 맵</span><span class="community-count" id="mapCount" hidden></span></h2>
@@ -1190,6 +1298,208 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     <article class="card mod-detail-card" id="modDetail"></article>
   </div>
 </div><!-- /#view-mod -->
+
+<!-- ============ 공식 맵 상세: 한반도 맵 (#korea-peninsula) ============ -->
+<div class="mode-view page-view" id="view-kp" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <button class="back-btn" type="button" data-goto-maps>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        <span data-ko="맵 목록" data-en="All Maps">맵 목록</span>
+      </button>
+    </div>
+
+    <!-- 히어로 -->
+    <section class="kp-hero" aria-label="한반도 맵" data-ko-aria="한반도 맵" data-en-aria="Korean Peninsula Map">
+      <img class="kp-hero-img" src="media/kp_hero.jpg" alt="한반도 맵 — 독도 흰 등대와 태극기"
+           data-ko-alt="한반도 맵 — 독도 흰 등대와 태극기"
+           data-en-alt="Korean Peninsula Map — Dokdo white lighthouse and Taegeukgi flag">
+      <div class="kp-hero-in">
+        <div class="kp-badges">
+          <span class="kp-badge" data-ko="공식 맵 1" data-en="OFFICIAL MAP 1">공식 맵 1</span>
+          <span class="kp-badge world">MINECRAFT 26.3 · JAVA</span>
+          <span class="kp-badge ghost">512 × 768</span>
+          <span class="kp-badge ghost" data-ko="서바이벌 월드" data-en="Survival World">서바이벌 월드</span>
+        </div>
+        <h1 class="kp-title" data-ko="한반도 맵" data-en="Korean Peninsula Map">한반도 맵</h1>
+        <p class="kp-hero-sub" data-ko="KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 512 × 768 블록에 그대로 재현한 서바이벌 월드입니다. 1블록 ≈ 1.44 km, 세종특별자치시에서 스폰합니다." data-en="KOREAN PENINSULA MAP — A survival world that recreates the real Korean Peninsula in 512 × 768 blocks from Natural Earth 10m coastline data. 1 block ≈ 1.44 km; you spawn in Sejong City.">KOREAN PENINSULA MAP — Natural Earth 10m 해안선 데이터로 실제 한반도 지형을 512 × 768 블록에 그대로 재현한 서바이벌 월드입니다. 1블록 ≈ 1.44 km, 세종특별자치시에서 스폰합니다.</p>
+        <div class="kp-hero-cta">
+          <a class="btn-hero" href="downloads/korea-peninsula-java-26.3.zip" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+            <span data-ko="Java 26.3 월드 다운로드 (.zip, 4.8 MB)" data-en="Download Java 26.3 World (.zip, 4.8 MB)">Java 26.3 월드 다운로드 (.zip, 4.8 MB)</span>
+          </a>
+          <button class="btn-ghost" type="button" data-kp-scroll="kp-video" data-ko="홍보영상 보기" data-en="Watch promo video">홍보영상 보기</button>
+          <button class="btn-ghost" type="button" data-kp-scroll="kp-map" data-ko="지도 미리보기" data-en="Map preview">지도 미리보기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 홍보영상 -->
+    <section class="card kp-card kp-section" id="kp-video" aria-labelledby="kpVideoTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="kpVideoTitle" data-ko="공식 홍보영상" data-en="Official Promo Video">공식 홍보영상</h2>
+          <p class="sub" data-ko="심리스 25.6초 풀 트레일러 — 백두산 천지 → 경동지형 → 울릉도 → 독도 → 타이틀" data-en="Seamless 25.6-second full trailer — Baekdu Cheonji → Taebaek range → Ulleungdo → Dokdo → title">심리스 25.6초 풀 트레일러 — 백두산 천지 → 경동지형 → 울릉도 → 독도 → 타이틀</p>
+        </div>
+        <span class="kp-dur">25.6s</span>
+      </div>
+      <div class="kp-video">
+        <video controls preload="metadata" playsinline poster="media/kp_hero.jpg"
+               aria-label="한반도 맵 공식 홍보영상" data-ko-aria="한반도 맵 공식 홍보영상" data-en-aria="Korean Peninsula Map official promo video">
+          <source src="media/korea-peninsula-promo-seamless.mp4" type="video/mp4">
+          <span data-ko="브라우저가 영상을 재생하지 못하면 media/korea-peninsula-promo-seamless.mp4를 직접 열어 주세요." data-en="If your browser cannot play the video, open media/korea-peninsula-promo-seamless.mp4 directly.">브라우저가 영상을 재생하지 못하면 media/korea-peninsula-promo-seamless.mp4를 직접 열어 주세요.</span>
+        </video>
+      </div>
+      <p class="kp-caution" data-ko="※ 영상은 실제 월드 블록 데이터를 바탕으로 만든 장면입니다. 재생하면 8.5 MB 영상을 불러옵니다." data-en="※ The video is built from the actual world block data. Press play to load the 8.5 MB file.">※ 영상은 실제 월드 블록 데이터를 바탕으로 만든 장면입니다. 재생하면 8.5 MB 영상을 불러옵니다.</p>
+    </section>
+
+    <!-- 실제 월드 지도 미리보기 -->
+    <section class="card kp-card kp-section" id="kp-map" aria-labelledby="kpMapTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="kpMapTitle" data-ko="실제 월드 지도 미리보기" data-en="Actual World Map Preview">실제 월드 지도 미리보기</h2>
+          <p class="sub" data-ko="월드 블록 데이터를 그대로 읽어 렌더링한 지도입니다. 눌러서 크게 보세요." data-en="Rendered directly from the world block data. Tap to enlarge.">월드 블록 데이터를 그대로 읽어 렌더링한 지도입니다. 눌러서 크게 보세요.</p>
+        </div>
+      </div>
+      <button class="kp-map-btn" type="button" data-kp-zoom aria-label="한반도 맵 지도 미리보기 확대" data-ko-aria="한반도 맵 지도 미리보기 확대" data-en-aria="Enlarge the Korean Peninsula Map preview">
+        <img src="media/korea-peninsula-map-preview.png" alt="한반도 맵 지도 미리보기 — 실제 월드 블록 데이터 렌더링"
+             data-ko-alt="한반도 맵 지도 미리보기 — 실제 월드 블록 데이터 렌더링"
+             data-en-alt="Korean Peninsula Map preview — rendered from the actual world block data" loading="lazy">
+        <span class="kp-zoom-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg>
+          <span data-ko="크게 보기" data-en="Enlarge">크게 보기</span>
+        </span>
+      </button>
+    </section>
+
+    <!-- 포함 지형 & 랜드마크 -->
+    <section class="card kp-card kp-section" id="kp-features" aria-labelledby="kpFeatTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="kpFeatTitle" data-ko="포함 지형 &amp; 랜드마크" data-en="Terrain &amp; Landmarks Included">포함 지형 &amp; 랜드마크</h2>
+          <p class="sub" data-ko="실제 지형 데이터와 한반도 좌표를 바탕으로 만든 지형·도시·섬입니다." data-en="Terrain, cities and islands built from real elevation data and Korean Peninsula coordinates.">실제 지형 데이터와 한반도 좌표를 바탕으로 만든 지형·도시·섬입니다.</p>
+        </div>
+      </div>
+
+      <div class="kp-grid">
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+          <div>
+            <h3 data-ko="512 × 768 블록 (1블록 ≈ 1.44 km)" data-en="512 × 768 Blocks (1 block ≈ 1.44 km)">512 × 768 블록 (1블록 ≈ 1.44 km)</h3>
+            <p data-ko="Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고봉 y=190 · 1,536청크 (Minecraft 26.3 Java, DataVersion 5023)" data-en="Based on Natural Earth 10m coastlines · 33.1–43.1°N, 124.0–132.4°E · sea level y=62 · highest peak y=190 · 1,536 chunks (Minecraft 26.3 Java, DataVersion 5023)">Natural Earth 10m 해안선 기반 · 위도 33.1–43.1°N, 경도 124.0–132.4°E · 해수면 y=62 · 최고봉 y=190 · 1,536청크 (Minecraft 26.3 Java, DataVersion 5023)</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
+          <div>
+            <h3 data-ko="서바이벌 월드" data-en="Survival World">서바이벌 월드</h3>
+            <p data-ko="나무 5,207그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥 · 바닐라 블록 상태 66종" data-en="5,207 trees (oak, birch, spruce) · 8 ores (coal, iron, copper, gold, redstone, lapis, diamond, emerald) · 9 flowers · dirt/sand/gravel/clay/stone/deepslate strata · bedrock floor · 66 vanilla block states">나무 5,207그루(참나무·자작나무·가문비나무) · 광석 8종(석탄·철·구리·금·레드스톤·청금석·다이아몬드·에메랄드) · 꽃 9종 · 흙/모래/자갈/점토/돌/심층암 지층 · 기반암 바닥 · 바닐라 블록 상태 66종</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l5-9 4 5 3-4 6 8z"/><path d="M8 10l1.5-3L11 10"/></svg>
+          <div>
+            <h3 data-ko="백두산 천지 · 한라산 백록담" data-en="Baekdu Cheonji · Hallasan Baengnokdam">백두산 천지 · 한라산 백록담</h3>
+            <p data-ko="눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)" data-en="Snow-covered circular caldera lake Cheonji on Baekdu Mountain (water y=175, rim y=186) · snow-capped Hallasan and Baengnokdam lake on Jeju (water y=139) · east-high, west-low terrain (Taebaek, Baekdudaegan and Sobaek ranges)">눈 덮인 백두산 원형 칼데라 호수 천지(수면 y=175, 능선 y=186) · 제주 한라산 설원과 백록담(수면 y=139) · 동쪽이 높고 서쪽이 낮은 경동지형(태백산맥·백두대간·소백산맥)</p>
+          </div>
+        </div>
+        <div class="kp-feat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7c3 2 6 2 9 0s6-2 9 0M3 12c3 2 6 2 9 0s6-2 9 0M3 17c3 2 6 2 9 0s6-2 9 0"/></svg>
+          <div>
+            <h3 data-ko="하천 10개" data-en="10 Rivers">하천 10개</h3>
+            <p data-ko="한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 폭 1–3블록" data-en="Han, Bukhan, Namhan, Nakdong, Geum, Seomjin, Yeongsan, Imjin, Taedong and Duman rivers — carved into valleys at water y=62, 1–3 blocks wide">한강 · 북한강 · 남한강 · 낙동강 · 금강 · 섬진강 · 영산강 · 임진강 · 대동강 · 두만강 상류 — 골짜기를 따라 수면 y=62, 폭 1–3블록</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="kp-places">
+        <div class="kp-place spawn">
+          <span class="kp-place-k" data-ko="스폰 · 세종특별자치시" data-en="Spawn · Sejong City">스폰 · 세종특별자치시</span>
+          <span class="kp-place-v" data-ko="호수공원(타원형 호수 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판" data-en="Hosu Park (oval lake · oak bridge · trails) · Government Complex Sejong · spawn square and guide sign">호수공원(타원형 호수 · 참나무 다리 · 산책로) · 정부세종청사 · 스폰 광장과 안내 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="서울" data-en="Seoul">서울</span>
+          <span class="kp-place-v" data-ko="광화문 · N서울타워(남산)" data-en="Gwanghwamun Gate · N Seoul Tower (Namsan)">광화문 · N서울타워(남산)</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="부산" data-en="Busan">부산</span>
+          <span class="kp-place-v" data-ko="해운대 모래해변 · 다이아몬드 등대 · 광안교" data-en="Haeundae sandy beach · Diamond Lighthouse · Gwangan Bridge">해운대 모래해변 · 다이아몬드 등대 · 광안교</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="대전" data-en="Daejeon">대전</span>
+          <span class="kp-place-v" data-ko="한빛탑" data-en="Hanbit Tower">한빛탑</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="대구" data-en="Daegu">대구</span>
+          <span class="kp-place-v" data-ko="83타워" data-en="83 Tower">83타워</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="인천 · 광주 · 강릉" data-en="Incheon · Gwangju · Gangneung">인천 · 광주 · 강릉</span>
+          <span class="kp-place-v" data-ko="도시 비콘 · 표지판" data-en="City beacons · signs">도시 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="평양" data-en="Pyongyang">평양</span>
+          <span class="kp-place-v" data-ko="주체사상탑 · 비콘 · 표지판" data-en="Juche Tower · beacon · sign">주체사상탑 · 비콘 · 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="제주도" data-en="Jeju Island">제주도</span>
+          <span class="kp-place-v" data-ko="한라산 백록담 · 돌하르방 · 제주시 비콘" data-en="Hallasan Baengnokdam · Dolhareubang statue · Jeju City beacon">한라산 백록담 · 돌하르방 · 제주시 비콘</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="백두산 천지" data-en="Baekdu Mountain Cheonji">백두산 천지</span>
+          <span class="kp-place-v" data-ko="눈 덮인 원형 칼데라 호수 · 능선 y=186 · 수면 y=175 · 표지판과 비콘" data-en="Snow-covered circular caldera lake · rim y=186 · water y=175 · sign and beacon">눈 덮인 원형 칼데라 호수 · 능선 y=186 · 수면 y=175 · 표지판과 비콘</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="울릉도" data-en="Ulleungdo">울릉도</span>
+          <span class="kp-place-v" data-ko="성인봉 · 도동항 나무 부두 · 죽도 · 울릉도 표지판" data-en="Seonginbong peak · Dodong Port wooden pier · Jukdo islet · Ulleungdo sign">성인봉 · 도동항 나무 부두 · 죽도 · 울릉도 표지판</span>
+        </div>
+        <div class="kp-place">
+          <span class="kp-place-k" data-ko="독도" data-en="Dokdo">독도</span>
+          <span class="kp-place-v" data-ko="동도 · 서도(1–2블록 바다 수로) · 흰 등대 · 태극기 · ‘독도 (대한민국)’ 표지판" data-en="Dongdo · Seodo (1–2-block sea channel) · white lighthouse · Taegeukgi flag · ‘Dokdo (Republic of Korea)’ sign">동도 · 서도(1–2블록 바다 수로) · 흰 등대 · 태극기 · ‘독도 (대한민국)’ 표지판</span>
+        </div>
+      </div>
+      <p class="kp-caution" data-ko="※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 1,536청크 전체 디코드로 검증했습니다." data-en="※ 30 signs are placed at real Korean Peninsula coordinates. Every coordinate, sign and landmark was verified by loading the world in a Minecraft 26.3 server and decoding all 1,536 chunks.">※ 표지판 30개가 한반도 실제 좌표를 따라 배치되어 있습니다. 모든 좌표·표지판·랜드마크는 Minecraft 26.3 서버 로드와 1,536청크 전체 디코드로 검증했습니다.</p>
+    </section>
+
+    <!-- 다운로드 -->
+    <section class="card kp-card kp-section" id="kp-download" aria-labelledby="kpDlTitle">
+      <div class="kp-card-head">
+        <div>
+          <h2 class="h2" id="kpDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>
+          <p class="sub" data-ko="Java 26.3 월드 ZIP 하나로 바로 플레이할 수 있습니다. Bedrock은 Chunker에서 1분 만에 변환합니다." data-en="Play right away with the single Java 26.3 world ZIP. On Bedrock, convert it in a minute with Chunker.">Java 26.3 월드 ZIP 하나로 바로 플레이할 수 있습니다. Bedrock은 Chunker에서 1분 만에 변환합니다.</p>
+        </div>
+      </div>
+      <div class="kp-dl-row">
+        <a class="kp-dl-btn" href="downloads/korea-peninsula-java-26.3.zip" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+          <span data-ko="Java 26.3 월드 (.zip, 4.8 MB)" data-en="Java 26.3 World (.zip, 4.8 MB)">Java 26.3 월드 (.zip, 4.8 MB)</span>
+        </a>
+        <span class="kp-dl-note" data-ko="Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 블록 · 1,536청크 · 4.8 MB" data-en="Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 blocks · 1,536 chunks · 4.8 MB">Minecraft 26.3 · Java Edition (DataVersion 5023) · 512 × 768 블록 · 1,536청크 · 4.8 MB</span>
+      </div>
+      <p class="kp-caution" data-ko="설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀입니다." data-en="Install: unzip the archive, put the ‘Korean Peninsula Map’ folder into your .minecraft/saves folder, then open the world in Minecraft 26.3 (Java Edition). Game mode is Survival, difficulty Normal.">설치: ZIP 압축을 풀고 안의 ‘Korean Peninsula Map’ 폴더를 .minecraft/saves 폴더에 넣은 뒤 Minecraft 26.3(Java Edition)에서 월드를 열면 됩니다. 게임 모드는 서바이벌, 난이도는 노멀입니다.</p>
+
+      <div class="kp-bedrock">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+          <span data-ko="Bedrock Edition 안내" data-en="Bedrock Edition Guide">Bedrock Edition 안내</span>
+        </h3>
+        <p data-ko-html="Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요." data-en-html="This site does not offer a direct Bedrock <code>.mcworld</code> download (we had no tool to build and verify a Bedrock world here, so we did not include a fake or broken file). Instead, upload the <b>Java 26.3 world ZIP</b> above to <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a> to convert it to <code>.mcworld</code> in about a minute.">Bedrock용 <code>.mcworld</code> 파일은 이 사이트에서 직접 제공하지 않습니다(제작 환경에 Bedrock 월드를 만들고 검증할 도구가 없어 가짜·손상 파일을 넣지 않았습니다). 대신 위 <b>Java 26.3 월드 ZIP</b>을 <a href='https://chunker.app' target='_blank' rel='noopener'>Chunker (chunker.app)</a>에 올리면 1분 만에 <code>.mcworld</code>로 변환할 수 있어요.</p>
+        <ol>
+          <li data-ko-html="<a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> 접속 → <b>Open Java World</b>" data-en-html="Open <a href='https://chunker.app' target='_blank' rel='noopener'>chunker.app</a> → <b>Open Java World</b>">chunker.app 접속 → Open Java World</li>
+          <li data-ko-html="<code>downloads/korea-peninsula-java-26.3.zip</code> 파일을 그대로 업로드" data-en-html="Upload <code>downloads/korea-peninsula-java-26.3.zip</code> as-is"><code>downloads/korea-peninsula-java-26.3.zip</code> 파일을 그대로 업로드</li>
+          <li data-ko-html="대상 <b>Bedrock</b> 선택 → <b>Convert</b> → 완성된 <code>.mcworld</code> 다운로드" data-en-html="Choose target <b>Bedrock</b> → <b>Convert</b> → download the finished <code>.mcworld</code>">대상 Bedrock 선택 → Convert → 완성된 .mcworld 다운로드</li>
+          <li data-ko-html="휴대폰: 파일을 열어 <b>Minecraft</b> 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기" data-en-html="Phone: open the file and choose <b>Minecraft</b> (ZArchiver · Files by Google) / Windows: double-click the file to import it into Minecraft">휴대폰: 파일을 열어 Minecraft 선택(ZArchiver · Files by Google) / Windows: 파일을 더블클릭해 Minecraft로 가져오기</li>
+        </ol>
+        <p class="kp-caution" data-ko="※ Chunker 변환은 제작 환경에서 실제로 실행해 검증하지 못했습니다." data-en="※ The Chunker conversion has not been run or verified in our build environment.">※ Chunker 변환은 제작 환경에서 실제로 실행해 검증하지 못했습니다.</p>
+      </div>
+
+      <div class="kp-credit">
+        <span data-ko="이 맵의 제작자" data-en="Creator of this map">이 맵의 제작자</span>
+        <b>NEVERSUB MOD</b>
+      </div>
+    </section>
+  </div>
+</div><!-- /#view-kp -->
 
 <div class="mode-view" id="mode-car">
 <!-- ============ CAR MOD 히어로 ============ -->
@@ -2138,6 +2448,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     renderAdminView();
     renderModDetail();
     renderAuthBoxes();
+    if (VIEW === 'kp') document.title = (lang === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD';
   }
 
   /* ==========================================================
@@ -2715,6 +3026,25 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     document.documentElement.classList.remove('no-scroll');
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
   }
+  /* 공식 맵(한반도 맵) 지도 미리보기 확대 — 같은 라이트박스 모달 재사용 */
+  function openKpPreview(){
+    var body = document.getElementById('modalBody');
+    var box = document.getElementById('modalBox');
+    var cap = document.getElementById('modalCap');
+    if (!body || !box || !cap) return;
+    lightboxIdx = -1;
+    box.classList.remove('vert');
+    cap.textContent = L({ ko:'한반도 맵 — 실제 월드 블록 데이터 기반 지도 미리보기 (512 × 768)', en:'Korean Peninsula Map — preview rendered from the actual world block data (512 × 768)' });
+    body.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = 'media/korea-peninsula-map-preview.png';
+    img.alt = L({ ko:'한반도 맵 지도 미리보기', en:'Korean Peninsula Map preview' });
+    body.appendChild(img);
+    modal.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    lastFocus = document.activeElement;
+    document.getElementById('modalClose').focus();
+  }
 
   /* ==========================================================
      멀티 모드 뷰 라우팅 (#list / #car-mod / #real-harvest)
@@ -2735,6 +3065,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (h === '#submit') return { view: 'submit' };
     if (h === '#admin') return { view: 'admin' };
     if (h === '#maps') return { view: 'list', tab: 'maps' };
+    if (h === '#korea-peninsula' || h === '#kp') return { view: 'kp' };
     if (h.indexOf('#mod/') === 0) {
       var id = raw.slice(5);
       try { id = decodeURIComponent(id); } catch (e) {}
@@ -2758,7 +3089,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (typeof route === 'string') route = { view: route };
     route = route || { view: 'list' };
     var view = route.view;
-    if (view !== 'car' && view !== 'rh' && view !== 'submit' && view !== 'admin' && view !== 'mod') view = 'list';
+    if (view !== 'car' && view !== 'rh' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp') view = 'list';
     VIEW = view;
     MOD_ID = view === 'mod' ? route.docId : null;
     var isList = view === 'list';
@@ -2771,6 +3102,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     var subEl = document.getElementById('view-submit');
     var admEl = document.getElementById('view-admin');
     var modEl = document.getElementById('view-mod');
+    var kpEl = document.getElementById('view-kp');
     var modsPane = document.getElementById('modsPane');
     var mapsPane = document.getElementById('mapsPane');
     if (listEl) listEl.hidden = !isList;
@@ -2779,6 +3111,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (subEl) subEl.hidden = view !== 'submit';
     if (admEl) admEl.hidden = view !== 'admin';
     if (modEl) modEl.hidden = view !== 'mod';
+    if (kpEl) kpEl.hidden = view !== 'kp';
+    if (view !== 'kp') {
+      var kpVid = document.querySelector('#view-kp video');
+      if (kpVid && !kpVid.paused) { try { kpVid.pause(); } catch (e) {} }
+      closeLightbox();
+    }
     if (modsPane) modsPane.hidden = LIST_TAB !== 'mods';
     if (mapsPane) mapsPane.hidden = LIST_TAB !== 'maps';
     $$('.hub-tab').forEach(function(b){
@@ -2815,6 +3153,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           : 'NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD')
       : view === 'car' ? 'CAR MOD (자동차 모드) — NEVERSUB MOD'
       : view === 'rh' ? 'REAL HARVEST MOD (리얼 하베스트 모드) — NEVERSUB MOD'
+      : view === 'kp' ? ((LANG === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD')
       : view === 'submit' ? ((LANG === 'en' ? 'Upload a Mod or Map' : '모드 · 맵 올리기') + ' — NEVERSUB MOD')
       : view === 'admin' ? ((LANG === 'en' ? 'My Submissions' : '내 제출 내역') + ' — NEVERSUB MOD')
       : ((MOD_STATE.title || (LANG === 'en' ? 'Community Mod' : '커뮤니티 모드')) + ' — NEVERSUB MOD');
@@ -4276,6 +4615,18 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     }
     var hubTabBtn = t.closest('[data-list-tab]');
     if (hubTabBtn) { closeMenu(); location.hash = hubTabBtn.getAttribute('data-list-tab') === 'maps' ? '#maps' : '#list'; return; }
+    var openKpBtn = t.closest('[data-open-kp]');
+    if (openKpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#korea-peninsula'; return; }
+    var toMapsBtn = t.closest('[data-goto-maps]');
+    if (toMapsBtn) { closeMenu(); closeAuthMenu(); location.hash = '#maps'; return; }
+    var kpZoomBtn = t.closest('[data-kp-zoom]');
+    if (kpZoomBtn) { openKpPreview(); return; }
+    var kpScrollBtn = t.closest('[data-kp-scroll]');
+    if (kpScrollBtn) {
+      var kpTarget = document.getElementById(kpScrollBtn.getAttribute('data-kp-scroll'));
+      if (kpTarget && kpTarget.scrollIntoView) kpTarget.scrollIntoView({ behavior:'smooth', block:'start' });
+      return;
+    }
     var goAdminBtn = t.closest('[data-go-admin]');
     if (goAdminBtn) { closeMenu(); closeAuthMenu(); location.hash = '#admin'; return; }
     var retryCommunityBtn = t.closest('[data-retry-community]');
