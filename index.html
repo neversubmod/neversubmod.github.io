@@ -1131,6 +1131,60 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   .mode-seg{overflow-x:auto; -webkit-overflow-scrolling:touch; justify-content:flex-start}
   .mode-btn{flex:0 0 auto; font-size:10px; padding:0 5px}
 }
+
+/* ==========================================================================
+   NEVERSUB MOD — 공식 리소스 팩: txt 리소스팩 (#txt-resource-pack)
+   ========================================================================== */
+.hub-tabs{flex-wrap:wrap; max-width:100%}
+@media(max-width:560px){
+  .hub-tabs{display:flex; width:100%}
+  .hub-tab{flex:1 1 auto; padding:0 9px; font-size:12px; min-height:40px}
+}
+.mc-badge.pack{color:#04210f; background:linear-gradient(180deg,#a7f3d0,#34d399)}
+.mc-badge.early{left:auto; right:12px; top:12px; bottom:auto; font-size:12px; padding:4px 9px; border-radius:999px; letter-spacing:.8px; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308); box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.pack-card .mc-kicker{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:11.5px; font-weight:800; letter-spacing:1.1px; color:#5cf09a; line-height:1.3}
+.pack-card .mc-go{color:#5cf09a}
+@media(hover:hover){
+  .mode-card.pack-card:not(.locked):hover{border-color:rgba(52,211,153,.7)}
+}
+.mode-card.locked{border-style:dashed; border-color:rgba(250,204,21,.55)}
+.mode-card.locked .mc-thumb::before{content:''; position:absolute; inset:0; z-index:1; background:rgba(5,8,11,.55)}
+.pack-lock{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:3; width:52px; height:52px; border-radius:50%; background:rgba(8,12,16,.82); border:1px solid rgba(250,204,21,.6); display:flex; align-items:center; justify-content:center; color:#fde047}
+.pack-lock svg{width:22px; height:22px}
+.pack-cta{display:inline-flex; align-items:center; justify-content:center; gap:6px; align-self:flex-start; min-height:40px; padding:0 14px; border-radius:9px; background:linear-gradient(180deg,#fde047,#eab308); color:#2a1a00; font-weight:800; font-size:12.4px; margin-top:2px}
+.pack-hero{background:linear-gradient(135deg,#0e1b14 0%, #0b1015 55%, #1b1505 100%)}
+.pack-hero .kp-hero-in{padding-bottom:24px}
+.pack-early-line{margin-top:10px; display:block}
+.pack-lock-box{display:flex; flex-direction:column; align-items:center; gap:12px; text-align:center; padding:38px 18px}
+.pack-lock-icon{width:66px; height:66px; border-radius:50%; background:rgba(250,204,21,.12); border:1px solid rgba(250,204,21,.55); display:flex; align-items:center; justify-content:center; color:#fde047}
+.pack-lock-icon svg{width:28px; height:28px}
+.pack-lock-title{margin:0; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:clamp(26px,3.6vw,38px); font-weight:800; line-height:1.1; overflow-wrap:anywhere}
+.pack-lock-msg{margin:0; font-size:13px; font-weight:700; color:#ffe58a; line-height:1.6; max-width:600px; overflow-wrap:anywhere}
+.pack-lock-rel{margin:0; font-size:13px; color:#fff3c9}
+.pack-preview-toggle{display:inline-flex; gap:4px; padding:4px; border-radius:11px; background:var(--surface); border:1px solid var(--line2); margin-top:12px}
+.pack-preview-btn{min-height:38px; padding:0 14px; border-radius:8px; font-size:12.5px; font-weight:800; color:var(--quiet); white-space:nowrap}
+.pack-preview-btn:hover{color:var(--text)}
+.pack-preview-btn.on{background:var(--green); color:var(--ink)}
+.pack-preview-img-btn{display:block; position:relative; width:100%; padding:0; margin-top:12px; border-radius:12px; overflow:hidden; border:1px solid var(--line2); background:#fff; cursor:zoom-in; text-align:center}
+.pack-preview-img{display:block; width:100%; height:auto; max-height:640px; object-fit:contain; margin:0 auto; background:#fff}
+.pack-preview-img-btn .kp-zoom-hint{color:#fff}
+.pack-guide{margin-top:12px; padding:13px 14px; border-radius:12px; border:1px solid rgba(27,217,106,.4); background:rgba(27,217,106,.07)}
+.pack-guide h3{margin:0 0 6px; display:flex; align-items:center; gap:7px; font-size:13.5px; font-weight:800; color:#5cf09a}
+.pack-guide h3 svg{width:17px; height:17px; flex-shrink:0}
+.pack-guide ol{margin:0; padding-left:19px; font-size:12.3px; line-height:1.72; color:#d7e2ea; overflow-wrap:anywhere}
+.pack-guide li{margin-bottom:4px}
+.pack-guide code{font-family:'JetBrains Mono', ui-monospace, monospace; font-size:11.5px; background:rgba(255,255,255,.06); padding:1px 5px; border-radius:5px; overflow-wrap:anywhere}
+.pack-scope{margin-top:12px; padding:13px 14px; border-radius:12px; border:1px dashed rgba(250,204,21,.5); background:rgba(250,204,21,.07)}
+.pack-scope h3{margin:0 0 6px; display:flex; align-items:center; gap:7px; font-size:13.5px; font-weight:800; color:var(--gold)}
+.pack-scope h3 svg{width:17px; height:17px; flex-shrink:0}
+.pack-scope ul{margin:0; padding-left:19px; font-size:12.3px; line-height:1.72; color:#d7e2ea; overflow-wrap:anywhere}
+.pack-scope li{margin-bottom:4px}
+.pack-scope b{color:#fff3c9}
+.pack-dl-early{margin:12px 2px 0; font-size:12px; font-weight:700; color:#ffe58a}
+@media(max-width:520px){
+  .pack-preview-btn{padding:0 11px; font-size:11.8px}
+  .pack-lock-box{padding:28px 14px}
+}
 </style>
 </head>
 <body class="is-list">
@@ -1241,13 +1295,14 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <p class="landing-sub" data-ko-html="네버서브 모드는 플랫폼을 구분짓지 않고 모든 플랫폼을 위하여 만들어졌습니다. 모든 사람이 무료로 모드를 이용할 수 있도록 최선을 다하겠습니다. 모드를 게시하고 다운받고 플레이하는 즐거움을 만끽하세요. 개선할 점이 있으면 &lt;a class=&quot;landing-mail&quot; href=&quot;mailto:12345678fhkdlaekjslfd@gmail.com&quot;&gt;12345678fhkdlaekjslfd@gmail.com&lt;/a&gt;에 피드백을 부탁드립니다." data-en-html="NEVERSUB MOD is made for every platform, without dividing players. We'll do our best to keep mods free for everyone. Enjoy the fun of sharing, downloading, and playing mods. If you have any feedback or ideas to improve, please email &lt;a class=&quot;landing-mail&quot; href=&quot;mailto:12345678fhkdlaekjslfd@gmail.com&quot;&gt;12345678fhkdlaekjslfd@gmail.com&lt;/a&gt;.">네버서브 모드는 플랫폼을 구분짓지 않고 모든 플랫폼을 위하여 만들어졌습니다. 모든 사람이 무료로 모드를 이용할 수 있도록 최선을 다하겠습니다. 모드를 게시하고 다운받고 플레이하는 즐거움을 만끽하세요. 개선할 점이 있으면 <a class="landing-mail" href="mailto:12345678fhkdlaekjslfd@gmail.com">12345678fhkdlaekjslfd@gmail.com</a>에 피드백을 부탁드립니다.</p>
 
       <div class="early-banner" id="earlyBanner">
-        <span data-ko="로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods &amp; maps and upload your own.">로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.</span>
+        <span data-ko="로그인하면 새 모드·맵·리소스 팩을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods, maps &amp; resource packs and upload your own.">로그인하면 새 모드·맵·리소스 팩을 하루 먼저 보고 업로드할 수 있어요.</span>
         <button class="early-banner-btn" type="button" data-banner-login data-ko="로그인 / 가입" data-en="Login / Sign up">로그인 / 가입</button>
       </div>
 
-      <div class="hub-tabs" role="tablist" aria-label="모드 · 맵" data-ko-aria="모드 · 맵" data-en-aria="Mods · Maps">
+      <div class="hub-tabs" role="tablist" aria-label="모드 · 맵 · 리소스 팩" data-ko-aria="모드 · 맵 · 리소스 팩" data-en-aria="Mods · Maps · Resource Packs">
         <button class="hub-tab on" type="button" role="tab" data-list-tab="mods" aria-selected="true" data-ko="모드 (Mods)" data-en="Mods">모드 (Mods)</button>
         <button class="hub-tab" type="button" role="tab" data-list-tab="maps" aria-selected="false" data-ko="맵 (Maps)" data-en="Maps">맵 (Maps)</button>
+        <button class="hub-tab" type="button" role="tab" data-list-tab="packs" aria-selected="false" data-ko="리소스 팩 (Resource Packs)" data-en="Resource Packs">리소스 팩 (Resource Packs)</button>
       </div>
 
       <div id="modsPane">
@@ -1410,6 +1465,18 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           </div>
         </section>
       </div><!-- /#mapsPane -->
+
+      <!-- 리소스 팩 탭: 공식 리소스 팩 -->
+      <div id="packsPane" hidden>
+        <section class="official-maps" id="officialPacks" aria-label="공식 리소스 팩" data-ko-aria="공식 리소스 팩" data-en-aria="Official resource packs">
+          <div class="community-head">
+            <h2 class="community-title"><span data-ko="공식 리소스 팩" data-en="Official Resource Packs">공식 리소스 팩</span><span class="community-count">1</span></h2>
+          </div>
+          <p class="community-sub" data-ko="NEVERSUB MOD가 직접 만든 공식 리소스 팩이에요. 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다." data-en="Official resource packs made by NEVERSUB MOD. Tap a card to open its preview, features, how to apply it and downloads.">NEVERSUB MOD가 직접 만든 공식 리소스 팩이에요. 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다.</p>
+          <div class="official-grid" id="packsGrid"></div>
+        </section>
+        <p class="landing-foot" data-ko="공식 리소스 팩 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다. 상세 화면에서는 상단의 ‘리소스 팩 목록’ 버튼으로 언제든 돌아올 수 있습니다." data-en="Tap an official resource pack card to open its preview, features, how to apply it and downloads. In the detail screen, use the ‘All Resource Packs’ button at the top to come back anytime.">공식 리소스 팩 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다. 상세 화면에서는 상단의 ‘리소스 팩 목록’ 버튼으로 언제든 돌아올 수 있습니다.</p>
+      </div><!-- /#packsPane -->
 
       <p class="landing-foot" data-ko="카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다." data-en="Tap a card to open that mod’s description, videos, recipes, downloads and install guide. In a mod screen, use the ‘All Mods’ button at the top to come back anytime.">카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다.</p>
     </div>
@@ -1966,6 +2033,19 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     </section>
   </div>
 </div><!-- /#view-jp -->
+
+<!-- ============ 공식 리소스 팩 상세: txt 리소스팩 (#txt-resource-pack) ============ -->
+<div class="mode-view page-view" id="view-rp" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <button class="back-btn" type="button" data-goto-packs>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        <span data-ko="리소스 팩 목록" data-en="All Resource Packs">리소스 팩 목록</span>
+      </button>
+    </div>
+    <div id="rpRoot"></div>
+  </div>
+</div><!-- /#view-rp -->
 
 <div class="mode-view" id="mode-car">
 <!-- ============ CAR MOD 히어로 ============ -->
@@ -3409,7 +3489,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     </button>
     <h2 class="login-gate-title" id="loginGateTitle" data-ko="로그인이 필요해요" data-en="Sign in required">로그인이 필요해요</h2>
     <p class="login-gate-msg" id="loginGateMsg" role="alert"></p>
-    <p class="login-gate-benefit" id="loginGateBenefit" data-ko="로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods &amp; maps and upload your own.">로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.</p>
+    <p class="login-gate-benefit" id="loginGateBenefit" data-ko="로그인하면 새 모드·맵·리소스 팩을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods, maps &amp; resource packs and upload your own.">로그인하면 새 모드·맵·리소스 팩을 하루 먼저 보고 업로드할 수 있어요.</p>
     <div class="auth-slot" data-auth-slot></div>
   </div>
 </div>
@@ -3511,8 +3591,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     renderSubmitView();
     renderAdminView();
     renderModDetail();
+    RP_PREVIEW_USER = false; RP_PREVIEW = null;
+    renderPacksPane();
+    renderPackDetail();
     renderAuthBoxes();
     renderLoginGateMsg();
+    if (VIEW === 'rp') document.title = (lang === 'en' ? 'txt Resource Pack' : 'txt 리소스팩') + ' — NEVERSUB MOD';
     if (VIEW === 'kp') document.title = (lang === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD';
     if (VIEW === 'jp') document.title = (lang === 'en' ? 'Japan Map' : '일본 열도 맵') + ' — NEVERSUB MOD';
     if (VIEW === 'wed') document.title = (lang === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD';
@@ -4157,6 +4241,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (h === '#submit') return { view: 'submit' };
     if (h === '#admin') return { view: 'admin' };
     if (h === '#maps') return { view: 'list', tab: 'maps' };
+    if (h === '#packs' || h === '#resource-packs') return { view: 'list', tab: 'packs' };
+    if (h === '#txt-resource-pack' || h === '#txt-rp') return { view: 'rp' };
     if (h === '#korea-peninsula' || h === '#kp') return { view: 'kp' };
     if (h === '#japan-map' || h === '#jp') return { view: 'jp' };
     if (h.indexOf('#mod/') === 0) {
@@ -4182,11 +4268,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (typeof route === 'string') route = { view: route };
     route = route || { view: 'list' };
     var view = route.view;
-    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp' && view !== 'jp') view = 'list';
+    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp' && view !== 'jp' && view !== 'rp') view = 'list';
     VIEW = view;
     MOD_ID = view === 'mod' ? route.docId : null;
     var isList = view === 'list';
-    LIST_TAB = (isList && route.tab === 'maps') ? 'maps' : 'mods';
+    LIST_TAB = (isList && route.tab === 'maps') ? 'maps' : ((isList && route.tab === 'packs') ? 'packs' : 'mods');
     var plain = view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc';
     document.body.classList.toggle('is-list', plain);
     var listEl = document.getElementById('view-list');
@@ -4199,8 +4285,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     var modEl = document.getElementById('view-mod');
     var kpEl = document.getElementById('view-kp');
     var jpEl = document.getElementById('view-jp');
+    var rpEl = document.getElementById('view-rp');
     var modsPane = document.getElementById('modsPane');
     var mapsPane = document.getElementById('mapsPane');
+    var packsPane = document.getElementById('packsPane');
     if (listEl) listEl.hidden = !isList;
     if (carEl) carEl.hidden = view !== 'car';
     if (rhEl) rhEl.hidden = view !== 'rh';
@@ -4211,6 +4299,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (modEl) modEl.hidden = view !== 'mod';
     if (kpEl) kpEl.hidden = view !== 'kp';
     if (jpEl) jpEl.hidden = view !== 'jp';
+    if (rpEl) rpEl.hidden = view !== 'rp';
     if (view !== 'kp') {
       var kpVid = document.querySelector('#view-kp video');
       if (kpVid && !kpVid.paused) { try { kpVid.pause(); } catch (e) {} }
@@ -4230,6 +4319,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     }
     if (modsPane) modsPane.hidden = LIST_TAB !== 'mods';
     if (mapsPane) mapsPane.hidden = LIST_TAB !== 'maps';
+    if (packsPane) packsPane.hidden = LIST_TAB !== 'packs';
     $$('.hub-tab').forEach(function(b){
       var on = b.getAttribute('data-list-tab') === LIST_TAB;
       b.classList.toggle('on', on);
@@ -4251,6 +4341,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       if (view === 'rh') loadDishes();
     } else if (view === 'list') {
       ensureCommunityLoaded();
+      renderPacksPane();
+    } else if (view === 'rp') {
+      renderPackDetail();
     } else if (view === 'submit') {
       openSubmitView();
     } else if (view === 'admin') {
@@ -4261,13 +4354,16 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     document.title = view === 'list'
       ? (LIST_TAB === 'maps'
           ? ((LANG === 'en' ? 'Maps' : '맵') + ' — NEVERSUB MOD (네버서브모드)')
-          : 'NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD · WED MOD · SNPC MOD')
+          : LIST_TAB === 'packs'
+            ? ((LANG === 'en' ? 'Resource Packs' : '리소스 팩') + ' — NEVERSUB MOD (네버서브모드)')
+            : 'NEVERSUB MOD (네버서브모드) — CAR MOD · REAL HARVEST MOD · WED MOD · SNPC MOD')
       : view === 'car' ? 'CAR MOD (자동차 모드) — NEVERSUB MOD'
       : view === 'rh' ? 'REAL HARVEST MOD (리얼 하베스트 모드) — NEVERSUB MOD'
       : view === 'wed' ? ((LANG === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD')
       : view === 'snpc' ? ((LANG === 'en' ? 'SNPC MOD — /snpc Custom NPC Shop & Trade Editor' : 'SNPC MOD — /snpc 커스텀 NPC 상점·거래 편집') + ' — NEVERSUB MOD')
       : view === 'kp' ? ((LANG === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD')
       : view === 'jp' ? ((LANG === 'en' ? 'Japan Map' : '일본 열도 맵') + ' — NEVERSUB MOD')
+      : view === 'rp' ? ((LANG === 'en' ? 'txt Resource Pack' : 'txt 리소스팩') + ' — NEVERSUB MOD')
       : view === 'submit' ? ((LANG === 'en' ? 'Upload a Mod or Map' : '모드 · 맵 올리기') + ' — NEVERSUB MOD')
       : view === 'admin' ? ((LANG === 'en' ? 'My Submissions' : '내 제출 내역') + ' — NEVERSUB MOD')
       : ((MOD_STATE.title || (LANG === 'en' ? 'Community Mod' : '커뮤니티 모드')) + ' — NEVERSUB MOD');
@@ -4546,7 +4642,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   var LOGIN_GATE_OPEN = false;
   var LOGIN_GATE_TEXT = {
     upload: { ko: '모드·맵을 업로드하려면 로그인하셔야 합니다.', en: 'Please sign in to upload mods or maps.' },
-    early: { ko: '로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.', en: 'Sign in to get 1-day early access to new mods & maps and upload your own.' }
+    early: { ko: '로그인하면 새 모드·맵·리소스 팩을 하루 먼저 보고 업로드할 수 있어요.', en: 'Sign in to get 1-day early access to new mods, maps & resource packs and upload your own.' }
   };
   var EARLY_HOUR_MS = 60 * 60 * 1000;
   var EARLY_DAY_MS = 24 * EARLY_HOUR_MS;
@@ -5070,8 +5166,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       renderAdminView();
       if (FB.user) loadAdminData(true);
     }
-    if (VIEW === 'list') renderCommunity();
+    if (VIEW === 'list') { renderCommunity(); renderPacksPane(); }
     if (VIEW === 'mod') renderModDetail();
+    if (VIEW === 'rp') renderPackDetail();
   }
 
   /* ---------- 첫 화면: 커뮤니티 모드 목록 ---------- */
@@ -5880,6 +5977,322 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   }
 
   /* ==========================================================
+     공식 리소스 팩: txt 리소스팩 (MC 26.3 · #txt-resource-pack)
+     — publicAt 2026-12-25T00:00:00+09:00 까지 로그인 회원·관리자 선공개
+     ========================================================== */
+  var TXT_RP_PUBLIC_AT = '2026-12-25T00:00:00+09:00';
+  var TXT_RP_PUBLIC_AT_MS = new Date(TXT_RP_PUBLIC_AT).getTime();
+  var RP_PREVIEW = null;
+  var RP_PREVIEW_USER = false;
+  var RP_TIMER = null;
+  var RP_SVG_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>';
+  var RP_SVG_GRID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg>';
+  var RP_SVG_TEXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14"/><path d="M12 6v13"/><path d="M9 19h6"/></svg>';
+  var RP_SVG_PACK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>';
+  var RP_SVG_INFO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>';
+  var RP_SVG_WARN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 9v5"/><path d="M12 17h.01"/></svg>';
+
+  function isTxtRpEarly(){ return Date.now() < TXT_RP_PUBLIC_AT_MS; }
+  function canViewTxtRp(){ return !isTxtRpEarly() || isSignedIn(); }
+  function rpReleaseText(){ return earlyReleaseLabel(TXT_RP_PUBLIC_AT_MS); }
+  function rpPreviewSrc(p){ return p === 'en' ? 'media/txt_rp_preview_en.png' : 'media/txt_rp_preview_ko.png'; }
+
+  /* 동적으로 넣은 마크업(data-ko/data-en)에 현재 언어를 적용 */
+  function applyLangScope(root){
+    if (!root) return;
+    $$('[data-ko],[data-ko-html]', root).forEach(function(el){
+      var html = el.hasAttribute('data-ko-html') || el.hasAttribute('data-en-html');
+      var v = LANG === 'en'
+        ? (html ? el.getAttribute('data-en-html') : el.getAttribute('data-en'))
+        : (html ? el.getAttribute('data-ko-html') : el.getAttribute('data-ko'));
+      if (v == null) return;
+      if (html) el.innerHTML = v; else el.textContent = v;
+    });
+    ['ph', 'aria', 'alt'].forEach(function(kind){
+      $$('[data-ko-' + kind + ']', root).forEach(function(el){
+        var v = LANG === 'en' ? el.getAttribute('data-en-' + kind) : el.getAttribute('data-ko-' + kind);
+        if (v == null) return;
+        if (kind === 'aria') el.setAttribute('aria-label', v);
+        else if (kind === 'alt') el.setAttribute('alt', v);
+        else el.setAttribute('placeholder', v);
+      });
+    });
+  }
+
+  function scheduleRpRefresh(){
+    if (RP_TIMER) { clearTimeout(RP_TIMER); RP_TIMER = null; }
+    var now = Date.now();
+    if (TXT_RP_PUBLIC_AT_MS <= now) return;
+    var delay = Math.max(800, Math.min(TXT_RP_PUBLIC_AT_MS - now + 400, 2147000000));
+    RP_TIMER = setTimeout(function(){
+      RP_TIMER = null;
+      renderPacksPane();
+      if (VIEW === 'rp') renderPackDetail();
+      scheduleRpRefresh();
+    }, delay);
+  }
+
+  /* ---------- 리소스 팩 탭 카드 ---------- */
+  function renderPacksPane(){
+    var grid = document.getElementById('packsGrid');
+    if (!grid) return;
+    var early = isTxtRpEarly();
+    var unlocked = canViewTxtRp();
+    var rel = esc(rpReleaseText());
+    var card = document.createElement('button');
+    card.type = 'button';
+    card.setAttribute('data-public-at', TXT_RP_PUBLIC_AT);
+    var thumbImg = '<img src="media/txt_rp_preview_ko.png" alt="" data-ko-alt="txt 리소스팩 미리보기 — 흰 바탕에 검정 글씨로 적힌 블록·아이템 25종" data-en-alt="txt Resource Pack preview — 25 blocks and items written in black text on white"' + (unlocked ? '' : ' loading="lazy"') + '>';
+    if (unlocked) {
+      card.className = 'mode-card pack-card';
+      card.setAttribute('data-open-rp', '');
+      card.setAttribute('aria-label', LANG === 'en' ? 'View txt Resource Pack details' : 'txt 리소스팩 자세히 보기');
+      card.innerHTML =
+        '<span class="mc-thumb">' + thumbImg +
+          '<span class="mc-badge pack">txt</span>' +
+          (early ? '<span class="mc-badge early">EARLY ACCESS</span>' : '') +
+        '</span>' +
+        '<span class="mc-body">' +
+          '<span class="mc-head"><b class="mc-name" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</b><span class="mc-ver">MC 26.3</span></span>' +
+          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,131 TEXTURES · 128×128</span>' +
+          '<span class="mc-desc" data-ko="모든 블록 1,300종과 아이템 831종 — 2,131개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 한글판·영문판 2종." data-en="A resource pack that turns all 1,300 blocks and 831 items — 2,131 textures — into black name text on a 128×128 white background. Korean and English editions.">모든 블록 1,300종과 아이템 831종 — 2,131개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 한글판·영문판 2종.</span>' +
+          '<span class="mc-chips">' +
+            '<span class="mc-chip">Minecraft 26.3</span>' +
+            '<span class="mc-chip">128 × 128</span>' +
+            '<span class="mc-chip wrap" data-ko="블록 1,300 + 아이템 831 = 2,131종 (100%)" data-en="1,300 blocks + 831 items = 2,131 (100%)">블록 1,300 + 아이템 831 = 2,131종 (100%)</span>' +
+            '<span class="mc-chip" data-ko="한글 · 영문" data-en="Korean · English">한글 · 영문</span>' +
+            '<span class="mc-chip gold" data-ko="흰 바탕 · 검정 이름 텍스트" data-en="White background · black name text">흰 바탕 · 검정 이름 텍스트</span>' +
+          '</span>' +
+          (early ? '<span class="early-badge" data-ko="회원 선공개 · 하루 먼저" data-en="EARLY ACCESS · 1 day early">회원 선공개 · 하루 먼저</span><span class="early-release">' + rel + '</span>' : '') +
+          '<span class="mc-go"><span data-ko="리소스 팩 설명 보기" data-en="View resource pack details">리소스 팩 설명 보기</span><span aria-hidden="true">→</span></span>' +
+        '</span>';
+    } else {
+      card.className = 'mode-card pack-card locked';
+      card.setAttribute('data-early-login', '');
+      card.setAttribute('aria-label', LANG === 'en' ? 'txt Resource Pack — early access, sign in to see it 1 day early' : 'txt 리소스팩 — 회원 선공개, 로그인하고 하루 먼저 보기');
+      card.innerHTML =
+        '<span class="mc-thumb">' + thumbImg +
+          '<span class="mc-badge pack">txt</span>' +
+          '<span class="mc-badge early">EARLY ACCESS</span>' +
+          '<span class="pack-lock">' + ICON_LOCK + '</span>' +
+        '</span>' +
+        '<span class="mc-body">' +
+          '<span class="mc-head"><b class="mc-name" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</b><span class="mc-ver">MC 26.3</span></span>' +
+          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,131 TEXTURES · 128×128</span>' +
+          '<span class="mc-desc" data-ko="모든 블록·아이템 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다." data-en="A new resource pack that turns every block and item texture into its name on white — opening soon.">모든 블록·아이템 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다.</span>' +
+          '<span class="early-badge" data-ko="회원 선공개 · 하루 먼저" data-en="EARLY ACCESS · 1 day early">회원 선공개 · 하루 먼저</span>' +
+          '<span class="early-release">' + rel + '</span>' +
+          '<span class="pack-cta" data-ko="로그인하고 하루 먼저 보기" data-en="Sign in to see it 1 day early">로그인하고 하루 먼저 보기</span>' +
+        '</span>';
+    }
+    grid.textContent = '';
+    grid.appendChild(card);
+    applyLangScope(grid);
+    scheduleRpRefresh();
+  }
+
+  /* ---------- txt 리소스팩 상세 (#txt-resource-pack) ---------- */
+  function txtRpLockedHtml(){
+    var rel = rpReleaseText();
+    var msg = LANG === 'en'
+      ? ('A new resource pack is in member early access. Signed-in members can view it right now, and it opens to everyone: ' + rel + '.')
+      : ('회원 선공개 중인 새 리소스 팩이에요. 로그인 회원은 지금 바로 볼 수 있어요. 전체 공개: ' + rel + '.');
+    return '<section class="card pack-lock-box" data-public-at="' + TXT_RP_PUBLIC_AT + '">' +
+      '<div class="pack-lock-icon">' + ICON_LOCK + '</div>' +
+      '<div class="md-meta"><span class="chip">OFFICIAL RESOURCE PACK</span><span class="early-badge">EARLY ACCESS</span></div>' +
+      '<h1 class="pack-lock-title" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</h1>' +
+      '<p class="pack-lock-msg">' + esc(msg) + '</p>' +
+      '<span class="early-badge" data-ko="회원 선공개 · 하루 먼저" data-en="EARLY ACCESS · 1 day early">회원 선공개 · 하루 먼저</span>' +
+      '<button class="btn-primary" type="button" data-early-login data-ko="로그인하고 하루 먼저 보기" data-en="Sign in to see it 1 day early">로그인하고 하루 먼저 보기</button>' +
+      '<button class="btn-ghost" type="button" data-goto-packs data-ko="리소스 팩 목록으로" data-en="Back to resource packs">리소스 팩 목록으로</button>' +
+    '</section>';
+  }
+
+  function txtRpDetailHtml(early){
+    var rel = esc(rpReleaseText());
+    var earlyLine = early
+      ? (LANG === 'en'
+          ? '<p class="early-release pack-early-line">' + rel + ' — visible to signed-in members only for now.</p>'
+          : '<p class="early-release pack-early-line">' + rel + ' — 지금은 로그인 회원만 볼 수 있어요.</p>')
+      : '';
+    var earlyBadge = early
+      ? '<span class="early-badge" data-ko="EARLY ACCESS · 회원 선공개 · 하루 먼저" data-en="EARLY ACCESS · 1 day early for members">EARLY ACCESS · 회원 선공개 · 하루 먼저</span>'
+      : '';
+    var earlyDlNote = early
+      ? '<p class="pack-dl-early early-release">' + rel + (LANG === 'en' ? ' — signed-in members only for now.' : ' — 지금은 로그인 회원만 받을 수 있어요.') + '</p>'
+      : '';
+    return '' +
+    '<section class="kp-hero pack-hero" data-public-at="' + TXT_RP_PUBLIC_AT + '" aria-label="txt 리소스팩" data-ko-aria="txt 리소스팩" data-en-aria="txt Resource Pack">' +
+      '<div class="kp-hero-in">' +
+        '<div class="kp-badges">' +
+          '<span class="kp-badge" data-ko="공식 리소스 팩 1" data-en="OFFICIAL RESOURCE PACK 1">공식 리소스 팩 1</span>' +
+          '<span class="kp-badge world">MINECRAFT 26.3 · JAVA</span>' +
+          '<span class="kp-badge ghost">128 × 128</span>' +
+          '<span class="kp-badge ghost" data-ko="한글 · 영문 2종" data-en="Korean &amp; English">한글 · 영문 2종</span>' +
+          earlyBadge +
+        '</div>' +
+        '<h1 class="kp-title" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</h1>' +
+        '<p class="kp-hero-sub" data-ko="Minecraft 26.3의 모든 블록 1,300종과 아이템 831종 — 총 2,131개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다." data-en="A Minecraft 26.3 resource pack that replaces all 1,300 blocks and 831 items — 2,131 textures in total (100%) — with a 128×128 white background (#FFFFFF) and the block or item name in bold black text (#111111) at the centre. Every block and item in the game shows its name instead of its artwork. Available in Korean and English editions.">Minecraft 26.3의 모든 블록 1,300종과 아이템 831종 — 총 2,131개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다.</p>' +
+        '<div class="kp-hero-cta">' +
+          '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 다운로드 (2.7 MB)" data-en="Korean edition download (2.7 MB)">한글판 다운로드 (2.7 MB)</span></a>' +
+          '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 다운로드 (2.7 MB)" data-en="English edition download (2.7 MB)">영문판 다운로드 (2.7 MB)</span></a>' +
+        '</div>' +
+        earlyLine +
+      '</div>' +
+    '</section>' +
+
+    '<section class="card kp-card kp-section" id="rp-preview" aria-labelledby="rpPreviewTitle">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2" id="rpPreviewTitle" data-ko="미리보기" data-en="Preview">미리보기</h2>' +
+        '<p class="sub" data-ko="대표 블록·아이템 25종 — 한글판과 영문판을 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다." data-en="25 featured blocks and items — switch between the Korean and English editions below. Tap to enlarge.">대표 블록·아이템 25종 — 한글판과 영문판을 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다.</p>' +
+      '</div><span class="kp-dur">128 × 128</span></div>' +
+      '<div class="pack-preview-toggle" role="group" aria-label="미리보기 언어" data-ko-aria="미리보기 언어" data-en-aria="Preview language">' +
+        '<button class="pack-preview-btn on" type="button" data-rp-preview="ko" aria-pressed="true" data-ko="한글판 미리보기" data-en="Korean preview">한글판 미리보기</button>' +
+        '<button class="pack-preview-btn" type="button" data-rp-preview="en" aria-pressed="false" data-ko="영문판 미리보기" data-en="English preview">영문판 미리보기</button>' +
+      '</div>' +
+      '<button class="pack-preview-img-btn" type="button" data-rp-zoom aria-label="미리보기 크게 보기" data-ko-aria="미리보기 크게 보기" data-en-aria="Enlarge preview">' +
+        '<img class="pack-preview-img" id="rpPreviewImg" src="media/txt_rp_preview_ko.png" alt="" data-ko-alt="txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종" data-en-alt="txt Resource Pack Korean preview — 25 featured block and item textures">' +
+        '<span class="kp-zoom-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg><span data-ko="크게 보기" data-en="Enlarge">크게 보기</span></span>' +
+      '</button>' +
+    '</section>' +
+
+    '<section class="card kp-card kp-section" id="rp-features" aria-labelledby="rpFeatTitle">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2" id="rpFeatTitle" data-ko="특징 · 스펙" data-en="Features &amp; Specs">특징 · 스펙</h2>' +
+        '<p class="sub" data-ko="팩에 들어 있는 내용과 검증한 수치입니다." data-en="What is inside the pack and the verified figures.">팩에 들어 있는 내용과 검증한 수치입니다.</p>' +
+      '</div></div>' +
+      '<div class="kp-grid">' +
+        '<div class="kp-feat">' + RP_SVG_GRID + '<div>' +
+          '<h3 data-ko="2,131종 텍스처 100% 교체" data-en="All 2,131 textures replaced (100%)">2,131종 텍스처 100% 교체</h3>' +
+          '<p data-ko="블록 1,300종 + 아이템 831종 = 2,131종. 바닐라 블록·아이템 텍스처를 빠짐없이 이름 텍스트로 바꿉니다." data-en="1,300 blocks + 831 items = 2,131 textures. Every vanilla block and item texture becomes its name.">블록 1,300종 + 아이템 831종 = 2,131종. 바닐라 블록·아이템 텍스처를 빠짐없이 이름 텍스트로 바꿉니다.</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + RP_SVG_TEXT + '<div>' +
+          '<h3 data-ko="128 × 128 · 흰 바탕 + 검정 굵은 글씨" data-en="128 × 128 · white background + bold black text">128 × 128 · 흰 바탕 + 검정 굵은 글씨</h3>' +
+          '<p data-ko="텍스처 크기는 128×128. 바탕은 순백(#FFFFFF), 가운데에는 검정(#111111) 굵은 이름 텍스트만 들어갑니다." data-en="Textures are 128×128. Pure white background (#FFFFFF) with only the name in bold black text (#111111) at the centre.">텍스처 크기는 128×128. 바탕은 순백(#FFFFFF), 가운데에는 검정(#111111) 굵은 이름 텍스트만 들어갑니다.</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + RP_SVG_PACK + '<div>' +
+          '<h3 data-ko="Minecraft 26.3 전용" data-en="For Minecraft 26.3">Minecraft 26.3 전용</h3>' +
+          '<p data-ko="pack_format 97 · min_format [97, 1] · max_format [97, 1]. 실제 Minecraft 26.3 JAR의 PackFormat으로 형식을 검증했습니다." data-en="pack_format 97 · min_format [97, 1] · max_format [97, 1]. Verified against the PackFormat in the actual Minecraft 26.3 JAR.">pack_format 97 · min_format [97, 1] · max_format [97, 1]. 실제 Minecraft 26.3 JAR의 PackFormat으로 형식을 검증했습니다.</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + RP_SVG_PACK + '<div>' +
+          '<h3 data-ko="한글판 · 영문판 2종 (각 2.7 MB)" data-en="Korean &amp; English editions (2.7 MB each)">한글판 · 영문판 2종 (각 2.7 MB)</h3>' +
+          '<p data-ko="한글판에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판은 영어로 표시됩니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다." data-en="The Korean edition bundles the 26.3 ko_kr.json so names appear in Korean; the English edition uses English names. Drop the ZIP as-is into your resourcepacks folder.">한글판에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판은 영어로 표시됩니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다.</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + RP_SVG_INFO + '<div>' +
+          '<h3 data-ko="정적 텍스처 (.mcmeta 105개)" data-en="Static textures (105 .mcmeta overrides)">정적 텍스처 (.mcmeta 105개)</h3>' +
+          '<p data-ko="바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했습니다." data-en="105 vanilla .mcmeta files are overridden as static ({}) so no texture animation moves the text.">바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했습니다.</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + RP_SVG_INFO + '<div>' +
+          '<h3 data-ko="무료 · Java Edition" data-en="Free · Java Edition">무료 · Java Edition</h3>' +
+          '<p data-ko="Minecraft 26.3 Java Edition용 리소스 팩이며, 누구나 무료로 내려받아 쓸 수 있습니다." data-en="A resource pack for Minecraft 26.3 Java Edition, free for anyone to download and use.">Minecraft 26.3 Java Edition용 리소스 팩이며, 누구나 무료로 내려받아 쓸 수 있습니다.</p>' +
+        '</div></div>' +
+      '</div>' +
+    '</section>' +
+
+    '<section class="card kp-card kp-section" id="rp-guide" aria-labelledby="rpGuideTitle">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2" id="rpGuideTitle" data-ko="적용 방법" data-en="How to Apply">적용 방법</h2>' +
+        '<p class="sub" data-ko="ZIP을 압축 풀지 않고 resourcepacks 폴더에 넣은 뒤 게임에서 켜면 됩니다." data-en="Do not unzip: drop the ZIP into your resourcepacks folder and enable it in the game.">ZIP을 압축 풀지 않고 resourcepacks 폴더에 넣은 뒤 게임에서 켜면 됩니다.</p>' +
+      '</div></div>' +
+      '<div class="pack-guide">' +
+        '<h3>' + RP_SVG_PACK + '<span data-ko="설치 순서" data-en="Install steps">설치 순서</span></h3>' +
+        '<ol>' +
+          '<li data-ko-html="<b>다운로드한 ZIP 파일</b>을 압축 풀지 않고 <code>.minecraft/resourcepacks</code> 폴더에 넣습니다. (Windows: <code>%appdata%\.minecraft\resourcepacks</code> · Mac: <code>~/Library/Application Support/minecraft/resourcepacks</code>)" data-en-html="<b>Put the downloaded ZIP file</b>, without unzipping it, into the <code>.minecraft/resourcepacks</code> folder. (Windows: <code>%appdata%\.minecraft\resourcepacks</code> · Mac: <code>~/Library/Application Support/minecraft/resourcepacks</code>)"><b>다운로드한 ZIP 파일</b>을 압축 풀지 않고 <code>.minecraft/resourcepacks</code> 폴더에 넣습니다. (Windows: <code>%appdata%\.minecraft\resourcepacks</code> · Mac: <code>~/Library/Application Support/minecraft/resourcepacks</code>)</li>' +
+          '<li data-ko-html="<b>Minecraft 26.3 Java Edition</b>을 실행하고 <b>설정 → 리소스 팩</b>에서 <b>txt 리소스팩</b>을 찾아 선택(활성화)합니다." data-en-html="Launch <b>Minecraft 26.3 Java Edition</b> and go to <b>Options → Resource Packs</b>, then find <b>txt Resource Pack</b> and enable it."><b>Minecraft 26.3 Java Edition</b>을 실행하고 <b>설정 → 리소스 팩</b>에서 <b>txt 리소스팩</b>을 찾아 선택(활성화)합니다.</li>' +
+          '<li data-ko-html="다른 리소스 팩을 함께 쓰고 있다면 <b>txt 리소스팩</b>을 목록 위쪽으로 올려 주세요. 한글판은 게임 언어가 한국어일 때 블록·아이템 이름이 한국어로 표시됩니다." data-en-html="If you use other resource packs too, move <b>txt Resource Pack</b> higher in the list. The Korean edition shows Korean names when the game language is Korean.">다른 리소스 팩을 함께 쓰고 있다면 <b>txt 리소스팩</b>을 목록 위쪽으로 올려 주세요. 한글판은 게임 언어가 한국어일 때 블록·아이템 이름이 한국어로 표시됩니다.</li>' +
+        '</ol>' +
+      '</div>' +
+      '<p class="kp-caution" data-ko="※ ZIP 안에 pack.mcmeta와 pack.png가 들어 있어 압축을 풀지 않아도 Minecraft가 바로 인식합니다." data-en="※ The ZIP contains pack.mcmeta and pack.png, so Minecraft reads it directly without unzipping.">※ ZIP 안에 pack.mcmeta와 pack.png가 들어 있어 압축을 풀지 않아도 Minecraft가 바로 인식합니다.</p>' +
+    '</section>' +
+
+    '<section class="card kp-card kp-section" id="rp-scope" aria-labelledby="rpScopeTitle">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2" id="rpScopeTitle" data-ko="솔직한 적용 범위 안내" data-en="Honest Scope &amp; Limits">솔직한 적용 범위 안내</h2>' +
+        '<p class="sub" data-ko="어디까지 바뀌고 무엇이 그대로인지 먼저 알려 드립니다." data-en="What changes and what stays vanilla.">어디까지 바뀌고 무엇이 그대로인지 먼저 알려 드립니다.</p>' +
+      '</div></div>' +
+      '<div class="pack-scope">' +
+        '<h3>' + RP_SVG_WARN + '<span data-ko="적용 범위" data-en="Scope">적용 범위</span></h3>' +
+        '<ul>' +
+          '<li data-ko-html="<b>블록·아이템만 교체</b> — 블록 1,300종과 아이템 831종 텍스처만 바뀝니다. 엔티티(몹·동물·플레이어)·파티클·GUI·폰트는 바닐라 그대로 유지됩니다." data-en-html="<b>Blocks and items only</b> — only the 1,300 block and 831 item textures change. Entities (mobs, animals, players), particles, GUI and fonts stay vanilla."><b>블록·아이템만 교체</b> — 블록 1,300종과 아이템 831종 텍스처만 바뀝니다. 엔티티(몹·동물·플레이어)·파티클·GUI·폰트는 바닐라 그대로 유지됩니다.</li>' +
+          '<li data-ko-html="<b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다." data-en-html="<b>Not verified yet</b> — the pack was built in a headless environment, so the in-game result (how the blocks and items actually look when equipped) has not been checked inside the game yet."><b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다.</li>' +
+          '<li data-ko-html="<b>에디션</b> — Minecraft 26.3 Java Edition용 리소스 팩입니다(pack_format 97)." data-en-html="<b>Edition</b> — a resource pack for Minecraft 26.3 Java Edition (pack_format 97)."><b>에디션</b> — Minecraft 26.3 Java Edition용 리소스 팩입니다(pack_format 97).</li>' +
+        '</ul>' +
+      '</div>' +
+    '</section>' +
+
+    '<section class="card kp-card kp-section" id="rp-download" aria-labelledby="rpDlTitle">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2" id="rpDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>' +
+        '<p class="sub" data-ko="한글판과 영문판 중 원하는 버전을 받아 주세요. 둘 다 Minecraft 26.3용이며 무료입니다." data-en="Pick the Korean or English edition. Both are for Minecraft 26.3 and free.">한글판과 영문판 중 원하는 버전을 받아 주세요. 둘 다 Minecraft 26.3용이며 무료입니다.</p>' +
+      '</div><span class="kp-dur">2.7 MB × 2</span></div>' +
+      '<div class="kp-dl-row">' +
+        '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 (txt 리소스팩 · 2.7 MB)" data-en="Korean edition (txt Resource Pack · 2.7 MB)">한글판 (txt 리소스팩 · 2.7 MB)</span></a>' +
+        '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 (txt Resource Pack · 2.7 MB)" data-en="English edition (txt Resource Pack · 2.7 MB)">영문판 (txt Resource Pack · 2.7 MB)</span></a>' +
+        '<span class="kp-dl-note" data-ko="파일: txt-resource-pack-ko-26.3.zip (한글판, 2,860,642 B) · txt-resource-pack-26.3.zip (영문판, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])" data-en="Files: txt-resource-pack-ko-26.3.zip (Korean, 2,860,642 B) · txt-resource-pack-26.3.zip (English, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])">파일: txt-resource-pack-ko-26.3.zip (한글판, 2,860,642 B) · txt-resource-pack-26.3.zip (영문판, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])</span>' +
+      '</div>' +
+      earlyDlNote +
+      '<div class="kp-credit">' +
+        '<span data-ko="이 리소스 팩의 제작자" data-en="Creator of this resource pack">이 리소스 팩의 제작자</span>' +
+        '<b>NEVERSUB MOD</b>' +
+      '</div>' +
+    '</section>';
+  }
+
+  function renderPackDetail(){
+    var root = document.getElementById('rpRoot');
+    if (!root) return;
+    var early = isTxtRpEarly();
+    if (!canViewTxtRp()) {
+      root.innerHTML = txtRpLockedHtml();
+      applyLangScope(root);
+      scheduleRpRefresh();
+      return;
+    }
+    if (!RP_PREVIEW_USER || !RP_PREVIEW) RP_PREVIEW = LANG === 'en' ? 'en' : 'ko';
+    root.innerHTML = txtRpDetailHtml(early);
+    applyLangScope(root);
+    updateRpPreviewUI();
+    scheduleRpRefresh();
+  }
+
+  function updateRpPreviewUI(){
+    var img = document.getElementById('rpPreviewImg');
+    if (!img) return;
+    var p = RP_PREVIEW || (LANG === 'en' ? 'en' : 'ko');
+    img.src = rpPreviewSrc(p);
+    img.alt = p === 'en'
+      ? L({ ko:'txt 리소스팩 영문판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack English preview — 25 featured block and item textures' })
+      : L({ ko:'txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack Korean preview — 25 featured block and item textures' });
+    $$('[data-rp-preview]').forEach(function(b){
+      var on = b.getAttribute('data-rp-preview') === p;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function openRpPreview(){
+    var body = document.getElementById('modalBody');
+    var box = document.getElementById('modalBox');
+    var cap = document.getElementById('modalCap');
+    if (!body || !box || !cap) return;
+    lightboxIdx = -1;
+    box.classList.remove('vert');
+    var p = RP_PREVIEW || (LANG === 'en' ? 'en' : 'ko');
+    cap.textContent = p === 'en'
+      ? L({ ko:'txt 리소스팩 영문판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack — English edition preview (25 featured block & item textures)' })
+      : L({ ko:'txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack — Korean edition preview (25 featured block & item textures)' });
+    body.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = rpPreviewSrc(p);
+    img.alt = cap.textContent;
+    body.appendChild(img);
+    modal.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    lastFocus = document.activeElement;
+    document.getElementById('modalClose').focus();
+  }
+
+  /* ==========================================================
      탭 · 네비 · 모바일 메뉴 · 토스트
      ========================================================== */
   var toastTimer = null;
@@ -5979,7 +6392,25 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       return;
     }
     var hubTabBtn = t.closest('[data-list-tab]');
-    if (hubTabBtn) { closeMenu(); location.hash = hubTabBtn.getAttribute('data-list-tab') === 'maps' ? '#maps' : '#list'; return; }
+    if (hubTabBtn) {
+      closeMenu();
+      var tabName = hubTabBtn.getAttribute('data-list-tab');
+      location.hash = tabName === 'maps' ? '#maps' : (tabName === 'packs' ? '#packs' : '#list');
+      return;
+    }
+    var openRpBtn = t.closest('[data-open-rp]');
+    if (openRpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#txt-resource-pack'; return; }
+    var toPacksBtn = t.closest('[data-goto-packs]');
+    if (toPacksBtn) { closeMenu(); closeAuthMenu(); location.hash = '#packs'; return; }
+    var rpPreviewBtn = t.closest('[data-rp-preview]');
+    if (rpPreviewBtn) {
+      RP_PREVIEW = rpPreviewBtn.getAttribute('data-rp-preview') === 'en' ? 'en' : 'ko';
+      RP_PREVIEW_USER = true;
+      updateRpPreviewUI();
+      return;
+    }
+    var rpZoomBtn = t.closest('[data-rp-zoom]');
+    if (rpZoomBtn) { openRpPreview(); return; }
     var openKpBtn = t.closest('[data-open-kp]');
     if (openKpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#korea-peninsula'; return; }
     var openJpBtn = t.closest('[data-open-jp]');
