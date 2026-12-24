@@ -1161,7 +1161,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 .pack-lock-title{margin:0; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:clamp(26px,3.6vw,38px); font-weight:800; line-height:1.1; overflow-wrap:anywhere}
 .pack-lock-msg{margin:0; font-size:13px; font-weight:700; color:#ffe58a; line-height:1.6; max-width:600px; overflow-wrap:anywhere}
 .pack-lock-rel{margin:0; font-size:13px; color:#fff3c9}
-.pack-preview-toggle{display:inline-flex; gap:4px; padding:4px; border-radius:11px; background:var(--surface); border:1px solid var(--line2); margin-top:12px}
+.pack-preview-toggle{display:inline-flex; flex-wrap:wrap; gap:4px; padding:4px; border-radius:11px; background:var(--surface); border:1px solid var(--line2); margin-top:12px; max-width:100%}
 .pack-preview-btn{min-height:38px; padding:0 14px; border-radius:8px; font-size:12.5px; font-weight:800; color:var(--quiet); white-space:nowrap}
 .pack-preview-btn:hover{color:var(--text)}
 .pack-preview-btn.on{background:var(--green); color:var(--ink)}
@@ -5995,7 +5995,18 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   function isTxtRpEarly(){ return Date.now() < TXT_RP_PUBLIC_AT_MS; }
   function canViewTxtRp(){ return !isTxtRpEarly() || isSignedIn(); }
   function rpReleaseText(){ return earlyReleaseLabel(TXT_RP_PUBLIC_AT_MS); }
-  function rpPreviewSrc(p){ return p === 'en' ? 'media/txt_rp_preview_en.png' : 'media/txt_rp_preview_ko.png'; }
+  function rpPreviewSrc(p){
+    if (p === 'en') return 'media/txt_rp_preview_en.png';
+    if (p === 'entities') return 'media/txt_rp_preview_entities.png';
+    if (p === 'equipment') return 'media/txt_rp_preview_equipment.png';
+    return 'media/txt_rp_preview_ko.png';
+  }
+  function rpPreviewAlt(p){
+    if (p === 'en') return L({ ko:'txt 리소스팩 영문판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack English preview — 25 featured block and item textures' });
+    if (p === 'entities') return L({ ko:'txt 리소스팩 v2 미리보기 — 엔티티 20종 (몹·동물·주민·상자·침대·보트·방패·삼지창)', en:'txt Resource Pack v2 preview — 20 entities (mobs, animals, villagers, chests, beds, boats, shields, tridents)' });
+    if (p === 'equipment') return L({ ko:'txt 리소스팩 v2 미리보기 — 장비·무기·장식 20종 (가죽~네더라이트 갑옷·겉날개·방패·삼지창·말/늑대/노틸러스 갑옷·안장)', en:'txt Resource Pack v2 preview — 20 equipment, weapon and trim textures (leather to netherite armor, elytra, shield, trident, horse/wolf/nautilus armor, saddles)' });
+    return L({ ko:'txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack Korean preview — 25 featured block and item textures' });
+  }
 
   /* 동적으로 넣은 마크업(data-ko/data-en)에 현재 언어를 적용 */
   function applyLangScope(root){
@@ -6054,12 +6065,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         '</span>' +
         '<span class="mc-body">' +
           '<span class="mc-head"><b class="mc-name" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</b><span class="mc-ver">MC 26.3</span></span>' +
-          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,131 TEXTURES · 128×128</span>' +
-          '<span class="mc-desc" data-ko="모든 블록 1,300종과 아이템 831종 — 2,131개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 한글판·영문판 2종." data-en="A resource pack that turns all 1,300 blocks and 831 items — 2,131 textures — into black name text on a 128×128 white background. Korean and English editions.">모든 블록 1,300종과 아이템 831종 — 2,131개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 한글판·영문판 2종.</span>' +
+          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,966 TEXTURES · 128×128</span>' +
+          '<span class="mc-desc" data-ko="블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + 갑옷 장식(trims) 40 = 2,966개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창)과 갑옷·장비 85종(가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장) 포함. 한글판·영문판 2종." data-en="A resource pack that turns 1,300 blocks, 831 items, 743 entities, 52 paintings and 40 armor trims — 2,966 textures — into black name text on a 128×128 white background. Includes 743 entities (mobs, animals, villagers, chests, beds, boats, shields, tridents) and 85 armor &amp; equipment textures (leather to netherite armor, elytra, horse/wolf/nautilus armor, saddles). Korean and English editions.">블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + 갑옷 장식(trims) 40 = 2,966개 텍스처를 128×128 흰 바탕에 검정 굵은 이름 텍스트만 남기는 리소스 팩. 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창)과 갑옷·장비 85종(가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장) 포함. 한글판·영문판 2종.</span>' +
           '<span class="mc-chips">' +
             '<span class="mc-chip">Minecraft 26.3</span>' +
             '<span class="mc-chip">128 × 128</span>' +
-            '<span class="mc-chip wrap" data-ko="블록 1,300 + 아이템 831 = 2,131종 (100%)" data-en="1,300 blocks + 831 items = 2,131 (100%)">블록 1,300 + 아이템 831 = 2,131종 (100%)</span>' +
+            '<span class="mc-chip wrap" data-ko="블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + trims 40 = 2,966종 (100%)" data-en="1,300 blocks + 831 items + 743 entities + 52 paintings + 40 trims = 2,966 (100%)">블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + trims 40 = 2,966종 (100%)</span>' +
             '<span class="mc-chip" data-ko="한글 · 영문" data-en="Korean · English">한글 · 영문</span>' +
             '<span class="mc-chip gold" data-ko="흰 바탕 · 검정 이름 텍스트" data-en="White background · black name text">흰 바탕 · 검정 이름 텍스트</span>' +
           '</span>' +
@@ -6078,8 +6089,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         '</span>' +
         '<span class="mc-body">' +
           '<span class="mc-head"><b class="mc-name" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</b><span class="mc-ver">MC 26.3</span></span>' +
-          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,131 TEXTURES · 128×128</span>' +
-          '<span class="mc-desc" data-ko="모든 블록·아이템 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다." data-en="A new resource pack that turns every block and item texture into its name on white — opening soon.">모든 블록·아이템 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다.</span>' +
+          '<span class="mc-kicker">TEXT ONLY RESOURCE PACK · 2,966 TEXTURES · 128×128</span>' +
+          '<span class="mc-desc" data-ko="블록·아이템·엔티티·그림·장식 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다." data-en="A new resource pack that turns block, item, entity, painting and trim textures into their names on white — opening soon.">블록·아이템·엔티티·그림·장식 텍스처를 흰 바탕에 이름 텍스트로 바꾸는 새 리소스 팩이 곧 공개됩니다.</span>' +
           '<span class="early-badge" data-ko="회원 선공개 · 하루 먼저" data-en="EARLY ACCESS · 1 day early">회원 선공개 · 하루 먼저</span>' +
           '<span class="early-release">' + rel + '</span>' +
           '<span class="pack-cta" data-ko="로그인하고 하루 먼저 보기" data-en="Sign in to see it 1 day early">로그인하고 하루 먼저 보기</span>' +
@@ -6132,10 +6143,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           earlyBadge +
         '</div>' +
         '<h1 class="kp-title" data-ko="txt 리소스팩" data-en="txt Resource Pack">txt 리소스팩</h1>' +
-        '<p class="kp-hero-sub" data-ko="Minecraft 26.3의 모든 블록 1,300종과 아이템 831종 — 총 2,131개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다." data-en="A Minecraft 26.3 resource pack that replaces all 1,300 blocks and 831 items — 2,131 textures in total (100%) — with a 128×128 white background (#FFFFFF) and the block or item name in bold black text (#111111) at the centre. Every block and item in the game shows its name instead of its artwork. Available in Korean and English editions.">Minecraft 26.3의 모든 블록 1,300종과 아이템 831종 — 총 2,131개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다.</p>' +
+        '<p class="kp-hero-sub" data-ko="Minecraft 26.3의 블록 1,300종 · 아이템 831종 · 엔티티 743종 · 그림 52종 · 갑옷 장식(trims) 40종 — 총 2,966개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 몹·동물·주민·상자·침대·보트·방패·삼지창 같은 엔티티와 가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장 같은 갑옷·장비 85종, 그림 52종과 갑옷 장식(trims) 40종도 이름 텍스트로 바뀝니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다." data-en="A Minecraft 26.3 resource pack that replaces 1,300 blocks, 831 items, 743 entities, 52 paintings and 40 armor trims — 2,966 textures in total (100%) — with a 128×128 white background (#FFFFFF) and the name in bold black text (#111111) at the centre. Entities such as mobs, animals, villagers, chests, beds, boats, shields and tridents, plus 85 armor &amp; equipment textures (leather to netherite armor, elytra, horse/wolf/nautilus armor, saddles), 52 paintings and 40 armor trims all show their names too. Every block and item in the game shows its name instead of its artwork. Available in Korean and English editions.">Minecraft 26.3의 블록 1,300종 · 아이템 831종 · 엔티티 743종 · 그림 52종 · 갑옷 장식(trims) 40종 — 총 2,966개 텍스처(100%)를 128×128 흰 바탕(#FFFFFF) 위에 검정 굵은 이름 텍스트(#111111)만 남기는 리소스 팩입니다. 몹·동물·주민·상자·침대·보트·방패·삼지창 같은 엔티티와 가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장 같은 갑옷·장비 85종, 그림 52종과 갑옷 장식(trims) 40종도 이름 텍스트로 바뀝니다. 게임 안의 블록과 아이템이 그림 대신 ‘잔디 블록’, ‘다이아몬드 검’처럼 이름으로 보입니다. 한글판과 영문판 두 가지로 제공됩니다.</p>' +
         '<div class="kp-hero-cta">' +
-          '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 다운로드 (2.7 MB)" data-en="Korean edition download (2.7 MB)">한글판 다운로드 (2.7 MB)</span></a>' +
-          '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 다운로드 (2.7 MB)" data-en="English edition download (2.7 MB)">영문판 다운로드 (2.7 MB)</span></a>' +
+          '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 다운로드 (7.2 MB)" data-en="Korean edition download (7.2 MB)">한글판 다운로드 (7.2 MB)</span></a>' +
+          '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 다운로드 (6.8 MB)" data-en="English edition download (6.8 MB)">영문판 다운로드 (6.8 MB)</span></a>' +
         '</div>' +
         earlyLine +
       '</div>' +
@@ -6144,11 +6155,13 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     '<section class="card kp-card kp-section" id="rp-preview" aria-labelledby="rpPreviewTitle">' +
       '<div class="kp-card-head"><div>' +
         '<h2 class="h2" id="rpPreviewTitle" data-ko="미리보기" data-en="Preview">미리보기</h2>' +
-        '<p class="sub" data-ko="대표 블록·아이템 25종 — 한글판과 영문판을 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다." data-en="25 featured blocks and items — switch between the Korean and English editions below. Tap to enlarge.">대표 블록·아이템 25종 — 한글판과 영문판을 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다.</p>' +
+        '<p class="sub" data-ko="한글판·영문판은 대표 블록·아이템 25종, 엔티티 20종, 장비·무기 20종 — 아래 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다." data-en="Korean and English editions show 25 featured blocks and items; switch to 20 entities or 20 equipment &amp; weapons below. Tap to enlarge.">한글판·영문판은 대표 블록·아이템 25종, 엔티티 20종, 장비·무기 20종 — 아래 버튼으로 바꿔 볼 수 있어요. 누르면 크게 봅니다.</p>' +
       '</div><span class="kp-dur">128 × 128</span></div>' +
-      '<div class="pack-preview-toggle" role="group" aria-label="미리보기 언어" data-ko-aria="미리보기 언어" data-en-aria="Preview language">' +
-        '<button class="pack-preview-btn on" type="button" data-rp-preview="ko" aria-pressed="true" data-ko="한글판 미리보기" data-en="Korean preview">한글판 미리보기</button>' +
-        '<button class="pack-preview-btn" type="button" data-rp-preview="en" aria-pressed="false" data-ko="영문판 미리보기" data-en="English preview">영문판 미리보기</button>' +
+      '<div class="pack-preview-toggle" role="group" aria-label="미리보기 종류" data-ko-aria="미리보기 종류" data-en-aria="Preview type">' +
+        '<button class="pack-preview-btn on" type="button" data-rp-preview="ko" aria-pressed="true" data-ko="한글판 (블록·아이템)" data-en="Korean (blocks &amp; items)">한글판 (블록·아이템)</button>' +
+        '<button class="pack-preview-btn" type="button" data-rp-preview="en" aria-pressed="false" data-ko="영문판 (블록·아이템)" data-en="English (blocks &amp; items)">영문판 (블록·아이템)</button>' +
+        '<button class="pack-preview-btn" type="button" data-rp-preview="entities" aria-pressed="false" data-ko="엔티티 20종" data-en="20 entities">엔티티 20종</button>' +
+        '<button class="pack-preview-btn" type="button" data-rp-preview="equipment" aria-pressed="false" data-ko="장비·무기 20종" data-en="20 equipment &amp; weapons">장비·무기 20종</button>' +
       '</div>' +
       '<button class="pack-preview-img-btn" type="button" data-rp-zoom aria-label="미리보기 크게 보기" data-ko-aria="미리보기 크게 보기" data-en-aria="Enlarge preview">' +
         '<img class="pack-preview-img" id="rpPreviewImg" src="media/txt_rp_preview_ko.png" alt="" data-ko-alt="txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종" data-en-alt="txt Resource Pack Korean preview — 25 featured block and item textures">' +
@@ -6163,8 +6176,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       '</div></div>' +
       '<div class="kp-grid">' +
         '<div class="kp-feat">' + RP_SVG_GRID + '<div>' +
-          '<h3 data-ko="2,131종 텍스처 100% 교체" data-en="All 2,131 textures replaced (100%)">2,131종 텍스처 100% 교체</h3>' +
-          '<p data-ko="블록 1,300종 + 아이템 831종 = 2,131종. 바닐라 블록·아이템 텍스처를 빠짐없이 이름 텍스트로 바꿉니다." data-en="1,300 blocks + 831 items = 2,131 textures. Every vanilla block and item texture becomes its name.">블록 1,300종 + 아이템 831종 = 2,131종. 바닐라 블록·아이템 텍스처를 빠짐없이 이름 텍스트로 바꿉니다.</p>' +
+          '<h3 data-ko="2,966종 텍스처 100% 교체" data-en="All 2,966 textures replaced (100%)">2,966종 텍스처 100% 교체</h3>' +
+          '<p data-ko="블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + 갑옷 장식(trims) 40 = 2,966종. 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창)과 그 안의 갑옷·장비 85종(가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장), 그림 52종, trims 40종까지 바닐라 텍스처를 빠짐없이 이름 텍스트로 바꿉니다." data-en="1,300 blocks + 831 items + 743 entities + 52 paintings + 40 armor trims = 2,966 textures. Entities (mobs, animals, villagers, chests, beds, boats, shields, tridents), 85 armor &amp; equipment textures (leather to netherite armor, elytra, horse/wolf/nautilus armor, saddles), 52 paintings and 40 trims all become their names.">블록 1,300 + 아이템 831 + 엔티티 743 + 그림 52 + 갑옷 장식(trims) 40 = 2,966종. 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창)과 그 안의 갑옷·장비 85종(가죽~네더라이트 갑옷·겉날개·말/늑대/노틸러스 갑옷·안장), 그림 52종, trims 40종까지 바닐라 텍스처를 빠짐없이 이름 텍스트로 바꿉니다.</p>' +
         '</div></div>' +
         '<div class="kp-feat">' + RP_SVG_TEXT + '<div>' +
           '<h3 data-ko="128 × 128 · 흰 바탕 + 검정 굵은 글씨" data-en="128 × 128 · white background + bold black text">128 × 128 · 흰 바탕 + 검정 굵은 글씨</h3>' +
@@ -6175,12 +6188,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           '<p data-ko="pack_format 97 · min_format [97, 1] · max_format [97, 1]. 실제 Minecraft 26.3 JAR의 PackFormat으로 형식을 검증했습니다." data-en="pack_format 97 · min_format [97, 1] · max_format [97, 1]. Verified against the PackFormat in the actual Minecraft 26.3 JAR.">pack_format 97 · min_format [97, 1] · max_format [97, 1]. 실제 Minecraft 26.3 JAR의 PackFormat으로 형식을 검증했습니다.</p>' +
         '</div></div>' +
         '<div class="kp-feat">' + RP_SVG_PACK + '<div>' +
-          '<h3 data-ko="한글판 · 영문판 2종 (각 2.7 MB)" data-en="Korean &amp; English editions (2.7 MB each)">한글판 · 영문판 2종 (각 2.7 MB)</h3>' +
-          '<p data-ko="한글판에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판은 영어로 표시됩니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다." data-en="The Korean edition bundles the 26.3 ko_kr.json so names appear in Korean; the English edition uses English names. Drop the ZIP as-is into your resourcepacks folder.">한글판에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판은 영어로 표시됩니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다.</p>' +
+          '<h3 data-ko="한글판 · 영문판 2종 (7.2 MB · 6.8 MB)" data-en="Korean &amp; English editions (7.2 MB · 6.8 MB)">한글판 · 영문판 2종 (7.2 MB · 6.8 MB)</h3>' +
+          '<p data-ko="한글판(7.2 MB)에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판(6.8 MB)은 영어로 표시됩니다. v2에서 엔티티·갑옷·그림·trims까지 확장했습니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다." data-en="The Korean edition (7.2 MB) bundles the 26.3 ko_kr.json so names appear in Korean; the English edition (6.8 MB) uses English names. v2 adds entities, armor, paintings and trims. Drop the ZIP as-is into your resourcepacks folder.">한글판(7.2 MB)에는 26.3 ko_kr.json을 함께 넣어 이름이 한국어로, 영문판(6.8 MB)은 영어로 표시됩니다. v2에서 엔티티·갑옷·그림·trims까지 확장했습니다. ZIP 파일 그대로 resourcepacks 폴더에 넣으면 됩니다.</p>' +
         '</div></div>' +
         '<div class="kp-feat">' + RP_SVG_INFO + '<div>' +
-          '<h3 data-ko="정적 텍스처 (.mcmeta 105개)" data-en="Static textures (105 .mcmeta overrides)">정적 텍스처 (.mcmeta 105개)</h3>' +
-          '<p data-ko="바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했습니다." data-en="105 vanilla .mcmeta files are overridden as static ({}) so no texture animation moves the text.">바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했습니다.</p>' +
+          '<h3 data-ko="정적 텍스처 (.mcmeta 157개)" data-en="Static textures (157 .mcmeta files)">정적 텍스처 (.mcmeta 157개)</h3>' +
+          '<p data-ko="바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했고, v2에서 엔티티·갑옷 장식용 .mcmeta 52개(주민 모자 14 · 트림 팔레트 36 · 컨듀잇 2)를 추가했습니다." data-en="105 vanilla .mcmeta files are overridden as static ({}) so no texture animation moves the text, and v2 adds 52 entity &amp; armor-trim .mcmeta files (14 villager hat, 36 trim palettes, 2 conduit).">바닐라 .mcmeta 105개를 정적({})으로 오버라이드해 텍스처 애니메이션이 없도록 고정했고, v2에서 엔티티·갑옷 장식용 .mcmeta 52개(주민 모자 14 · 트림 팔레트 36 · 컨듀잇 2)를 추가했습니다.</p>' +
         '</div></div>' +
         '<div class="kp-feat">' + RP_SVG_INFO + '<div>' +
           '<h3 data-ko="무료 · Java Edition" data-en="Free · Java Edition">무료 · Java Edition</h3>' +
@@ -6213,8 +6226,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       '<div class="pack-scope">' +
         '<h3>' + RP_SVG_WARN + '<span data-ko="적용 범위" data-en="Scope">적용 범위</span></h3>' +
         '<ul>' +
-          '<li data-ko-html="<b>블록·아이템만 교체</b> — 블록 1,300종과 아이템 831종 텍스처만 바뀝니다. 엔티티(몹·동물·플레이어)·파티클·GUI·폰트는 바닐라 그대로 유지됩니다." data-en-html="<b>Blocks and items only</b> — only the 1,300 block and 831 item textures change. Entities (mobs, animals, players), particles, GUI and fonts stay vanilla."><b>블록·아이템만 교체</b> — 블록 1,300종과 아이템 831종 텍스처만 바뀝니다. 엔티티(몹·동물·플레이어)·파티클·GUI·폰트는 바닐라 그대로 유지됩니다.</li>' +
-          '<li data-ko-html="<b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다." data-en-html="<b>Not verified yet</b> — the pack was built in a headless environment, so the in-game result (how the blocks and items actually look when equipped) has not been checked inside the game yet."><b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다.</li>' +
+          '<li data-ko-html="<b>블록·아이템·엔티티·그림·장식 교체</b> — 블록 1,300종, 아이템 831종, 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창, 갑옷·장비 85종 포함), 그림 52종, 갑옷 장식(trims) 40종 텍스처가 바뀝니다. misc/(화면 오버레이)·particle/(파티클)·gui/·font/(폰트)는 바닐라 그대로 유지됩니다." data-en-html="<b>Blocks, items, entities, paintings and trims</b> — the 1,300 block, 831 item, 743 entity (mobs, animals, villagers, chests, beds, boats, shields, tridents — including 85 armor &amp; equipment textures), 52 painting and 40 armor trim textures change. misc/ (screen overlays), particle/, gui/ and font/ stay vanilla."><b>블록·아이템·엔티티·그림·장식 교체</b> — 블록 1,300종, 아이템 831종, 엔티티 743종(몹·동물·주민·상자·침대·보트·방패·삼지창, 갑옷·장비 85종 포함), 그림 52종, 갑옷 장식(trims) 40종 텍스처가 바뀝니다. misc/(화면 오버레이)·particle/(파티클)·gui/·font/(폰트)는 바닐라 그대로 유지됩니다.</li>' +
+          '<li data-ko-html="<b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템·엔티티·갑옷이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다." data-en-html="<b>Not verified yet</b> — the pack was built in a headless environment, so the in-game result (how the blocks, items, entities and armor actually look when equipped) has not been checked inside the game yet."><b>아직 확인하지 못한 점</b> — 헤드리스 제작 환경에서 만든 팩이라, 실제 게임에 넣었을 때의 인게임 착용 화면(블록·아이템·엔티티·갑옷이 게임 안에서 어떻게 보이는지)은 아직 직접 확인하지 못했습니다.</li>' +
           '<li data-ko-html="<b>에디션</b> — Minecraft 26.3 Java Edition용 리소스 팩입니다(pack_format 97)." data-en-html="<b>Edition</b> — a resource pack for Minecraft 26.3 Java Edition (pack_format 97)."><b>에디션</b> — Minecraft 26.3 Java Edition용 리소스 팩입니다(pack_format 97).</li>' +
         '</ul>' +
       '</div>' +
@@ -6224,11 +6237,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       '<div class="kp-card-head"><div>' +
         '<h2 class="h2" id="rpDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>' +
         '<p class="sub" data-ko="한글판과 영문판 중 원하는 버전을 받아 주세요. 둘 다 Minecraft 26.3용이며 무료입니다." data-en="Pick the Korean or English edition. Both are for Minecraft 26.3 and free.">한글판과 영문판 중 원하는 버전을 받아 주세요. 둘 다 Minecraft 26.3용이며 무료입니다.</p>' +
-      '</div><span class="kp-dur">2.7 MB × 2</span></div>' +
+      '</div><span class="kp-dur">7.2 MB · 6.8 MB</span></div>' +
       '<div class="kp-dl-row">' +
-        '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 (txt 리소스팩 · 2.7 MB)" data-en="Korean edition (txt Resource Pack · 2.7 MB)">한글판 (txt 리소스팩 · 2.7 MB)</span></a>' +
-        '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 (txt Resource Pack · 2.7 MB)" data-en="English edition (txt Resource Pack · 2.7 MB)">영문판 (txt Resource Pack · 2.7 MB)</span></a>' +
-        '<span class="kp-dl-note" data-ko="파일: txt-resource-pack-ko-26.3.zip (한글판, 2,860,642 B) · txt-resource-pack-26.3.zip (영문판, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])" data-en="Files: txt-resource-pack-ko-26.3.zip (Korean, 2,860,642 B) · txt-resource-pack-26.3.zip (English, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])">파일: txt-resource-pack-ko-26.3.zip (한글판, 2,860,642 B) · txt-resource-pack-26.3.zip (영문판, 2,839,240 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])</span>' +
+        '<a class="kp-dl-btn" href="downloads/txt-resource-pack-ko-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="한글판 (txt 리소스팩 · 7.2 MB)" data-en="Korean edition (txt Resource Pack · 7.2 MB)">한글판 (txt 리소스팩 · 7.2 MB)</span></a>' +
+        '<a class="kp-dl-btn sec" href="downloads/txt-resource-pack-26.3.zip" download>' + RP_SVG_DL + '<span data-ko="영문판 (txt Resource Pack · 6.8 MB)" data-en="English edition (txt Resource Pack · 6.8 MB)">영문판 (txt Resource Pack · 6.8 MB)</span></a>' +
+        '<span class="kp-dl-note" data-ko="파일: txt-resource-pack-ko-26.3.zip (한글판, 7,540,949 B) · txt-resource-pack-26.3.zip (영문판, 7,138,146 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])" data-en="Files: txt-resource-pack-ko-26.3.zip (Korean, 7,540,949 B) · txt-resource-pack-26.3.zip (English, 7,138,146 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])">파일: txt-resource-pack-ko-26.3.zip (한글판, 7,540,949 B) · txt-resource-pack-26.3.zip (영문판, 7,138,146 B) · Minecraft 26.3 Java · pack_format 97 ([97, 1])</span>' +
       '</div>' +
       earlyDlNote +
       '<div class="kp-credit">' +
@@ -6260,9 +6273,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (!img) return;
     var p = RP_PREVIEW || (LANG === 'en' ? 'en' : 'ko');
     img.src = rpPreviewSrc(p);
-    img.alt = p === 'en'
-      ? L({ ko:'txt 리소스팩 영문판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack English preview — 25 featured block and item textures' })
-      : L({ ko:'txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack Korean preview — 25 featured block and item textures' });
+    img.alt = rpPreviewAlt(p);
     $$('[data-rp-preview]').forEach(function(b){
       var on = b.getAttribute('data-rp-preview') === p;
       b.classList.toggle('on', on);
@@ -6278,9 +6289,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     lightboxIdx = -1;
     box.classList.remove('vert');
     var p = RP_PREVIEW || (LANG === 'en' ? 'en' : 'ko');
-    cap.textContent = p === 'en'
-      ? L({ ko:'txt 리소스팩 영문판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack — English edition preview (25 featured block & item textures)' })
-      : L({ ko:'txt 리소스팩 한글판 미리보기 — 대표 블록·아이템 25종', en:'txt Resource Pack — Korean edition preview (25 featured block & item textures)' });
+    cap.textContent = rpPreviewAlt(p);
     body.innerHTML = '';
     var img = document.createElement('img');
     img.src = rpPreviewSrc(p);
@@ -6404,7 +6413,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (toPacksBtn) { closeMenu(); closeAuthMenu(); location.hash = '#packs'; return; }
     var rpPreviewBtn = t.closest('[data-rp-preview]');
     if (rpPreviewBtn) {
-      RP_PREVIEW = rpPreviewBtn.getAttribute('data-rp-preview') === 'en' ? 'en' : 'ko';
+      var rpv = rpPreviewBtn.getAttribute('data-rp-preview');
+      RP_PREVIEW = (rpv === 'en' || rpv === 'entities' || rpv === 'equipment') ? rpv : 'ko';
       RP_PREVIEW_USER = true;
       updateRpPreviewUI();
       return;
