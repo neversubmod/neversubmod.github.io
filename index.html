@@ -817,6 +817,30 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 .auth-field input:focus{border-color:var(--green); box-shadow:0 0 0 3px rgba(27,217,106,.14)}
 .auth-submit{width:100%}
 .auth-msg{margin-top:0; text-align:left; width:100%}
+/* ---------- 로그인 게이트 모달 (다운로드 · 업로드 전 로그인 필수) ---------- */
+.login-gate{position:fixed; inset:0; z-index:450; display:flex; align-items:center; justify-content:center; padding:14px 12px calc(14px + env(safe-area-inset-bottom))}
+.login-gate-backdrop{position:absolute; inset:0; background:rgba(4,7,10,.86); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px)}
+.login-gate-box{position:relative; z-index:1; width:min(440px,100%); max-height:calc(100vh - 28px); max-height:calc(100dvh - 28px - env(safe-area-inset-bottom)); overflow-y:auto; background:var(--panel); border:1px solid var(--line2); border-radius:14px; padding:26px 16px 18px; display:flex; flex-direction:column; align-items:center; gap:12px; text-align:center; box-shadow:0 18px 48px rgba(0,0,0,.5)}
+.login-gate-close{position:absolute; top:6px; right:6px; width:40px; height:40px; border-radius:50%; background:rgba(8,12,16,.84); border:1px solid var(--line2); color:#fff; display:flex; align-items:center; justify-content:center}
+.login-gate-close svg{width:18px; height:18px}
+.login-gate-title{margin:0; font-size:17px; font-weight:800; letter-spacing:-.2px}
+.login-gate-msg{margin:0; font-size:13.5px; line-height:1.55; font-weight:700; color:var(--gold); overflow-wrap:anywhere}
+.login-gate-benefit{margin:0; font-size:12.4px; line-height:1.55; color:var(--quiet); font-weight:600}
+.login-gate-box .auth-slot{max-width:100%}
+/* ---------- 회원 선공개 (Early Access) ---------- */
+.early-badge{display:inline-flex; align-items:center; gap:5px; align-self:flex-start; min-height:26px; padding:2px 9px; border-radius:999px; font-size:10.5px; font-weight:800; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308); border:1px solid rgba(250,204,21,.8); white-space:normal; line-height:1.35; text-align:left}
+.early-release{font-size:11.5px; font-weight:700; color:#ffe58a; line-height:1.45; overflow-wrap:anywhere}
+.cc-badge.early{left:auto; right:10px; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308)}
+.community-card.locked{border-style:dashed; border-color:rgba(250,204,21,.55)}
+.community-card.locked .cc-thumb::after{content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,8,11,.12), rgba(5,8,11,.7)); z-index:0}
+.cc-lock-icon{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:2; width:44px; height:44px; border-radius:50%; background:rgba(8,12,16,.8); border:1px solid rgba(250,204,21,.6); display:flex; align-items:center; justify-content:center; color:#fde047}
+.cc-lock-icon svg{width:20px; height:20px}
+.cc-lock-cta{display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:38px; padding:0 12px; border-radius:9px; background:linear-gradient(180deg,#fde047,#eab308); color:#2a1a00; font-weight:800; font-size:12.2px; margin-top:2px}
+.early-banner{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:14px 0 0; padding:11px 14px; border:1px solid rgba(250,204,21,.45); border-radius:12px; background:linear-gradient(135deg, rgba(250,204,21,.13), rgba(27,217,106,.09)); font-size:12.6px; font-weight:700; line-height:1.5; color:#fff3c9}
+.early-banner-btn{min-height:38px; padding:0 14px; border-radius:9px; border:1px solid rgba(250,204,21,.65); background:rgba(250,204,21,.16); color:#fde68a; font-weight:800; font-size:12.2px; white-space:nowrap}
+.early-banner-btn:hover{background:rgba(250,204,21,.26)}
+.md-early-note{display:flex; flex-direction:column; gap:8px; padding:12px 14px; border:1px dashed rgba(250,204,21,.55); border-radius:12px; background:rgba(250,204,21,.08); margin:12px 0; align-items:flex-start}
+.early-lock-msg{margin:0; font-size:13px; font-weight:700; color:#ffe58a; line-height:1.55}
 .admin-section{margin-bottom:14px}
 .sub-list{display:flex; flex-direction:column; gap:10px; margin-top:12px}
 .sub-item{display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 13px; border:1px solid var(--line); border-radius:12px; background:var(--surface)}
@@ -1216,6 +1240,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <h1 class="landing-title">NEVERSUB MOD</h1>
       <p class="landing-sub" data-ko-html="네버서브 모드는 플랫폼을 구분짓지 않고 모든 플랫폼을 위하여 만들어졌습니다. 모든 사람이 무료로 모드를 이용할 수 있도록 최선을 다하겠습니다. 모드를 게시하고 다운받고 플레이하는 즐거움을 만끽하세요. 개선할 점이 있으면 &lt;a class=&quot;landing-mail&quot; href=&quot;mailto:12345678fhkdlaekjslfd@gmail.com&quot;&gt;12345678fhkdlaekjslfd@gmail.com&lt;/a&gt;에 피드백을 부탁드립니다." data-en-html="NEVERSUB MOD is made for every platform, without dividing players. We'll do our best to keep mods free for everyone. Enjoy the fun of sharing, downloading, and playing mods. If you have any feedback or ideas to improve, please email &lt;a class=&quot;landing-mail&quot; href=&quot;mailto:12345678fhkdlaekjslfd@gmail.com&quot;&gt;12345678fhkdlaekjslfd@gmail.com&lt;/a&gt;.">네버서브 모드는 플랫폼을 구분짓지 않고 모든 플랫폼을 위하여 만들어졌습니다. 모든 사람이 무료로 모드를 이용할 수 있도록 최선을 다하겠습니다. 모드를 게시하고 다운받고 플레이하는 즐거움을 만끽하세요. 개선할 점이 있으면 <a class="landing-mail" href="mailto:12345678fhkdlaekjslfd@gmail.com">12345678fhkdlaekjslfd@gmail.com</a>에 피드백을 부탁드립니다.</p>
 
+      <div class="early-banner" id="earlyBanner">
+        <span data-ko="로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods &amp; maps and upload your own.">로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.</span>
+        <button class="early-banner-btn" type="button" data-banner-login data-ko="로그인 / 가입" data-en="Login / Sign up">로그인 / 가입</button>
+      </div>
+
       <div class="hub-tabs" role="tablist" aria-label="모드 · 맵" data-ko-aria="모드 · 맵" data-en-aria="Mods · Maps">
         <button class="hub-tab on" type="button" role="tab" data-list-tab="mods" aria-selected="true" data-ko="모드 (Mods)" data-en="Mods">모드 (Mods)</button>
         <button class="hub-tab" type="button" role="tab" data-list-tab="maps" aria-selected="false" data-ko="맵 (Maps)" data-en="Maps">맵 (Maps)</button>
@@ -1402,7 +1431,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     </div>
 
     <div class="card gate-card" id="submitGate" hidden>
-      <p class="gate-text" data-ko="먼저 로그인하거나 회원가입해 주세요" data-en="Please log in or sign up first">먼저 로그인하거나 회원가입해 주세요</p>
+      <p class="gate-text" data-ko="모드·맵을 업로드하려면 로그인하셔야 합니다." data-en="Please sign in to upload mods or maps.">모드·맵을 업로드하려면 로그인하셔야 합니다.</p>
       <div class="auth-slot" data-auth-slot></div>
     </div>
 
@@ -3371,6 +3400,20 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   </div>
 </div>
 
+<!-- ============ 로그인 게이트 모달 (다운로드 · 업로드 로그인 필수) ============ -->
+<div class="login-gate" id="loginGate" hidden role="dialog" aria-modal="true" aria-labelledby="loginGateTitle" aria-describedby="loginGateMsg">
+  <div class="login-gate-backdrop" data-login-gate-close></div>
+  <div class="login-gate-box">
+    <button type="button" class="login-gate-close" data-login-gate-close aria-label="닫기" data-ko-aria="닫기" data-en-aria="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <h2 class="login-gate-title" id="loginGateTitle" data-ko="로그인이 필요해요" data-en="Sign in required">로그인이 필요해요</h2>
+    <p class="login-gate-msg" id="loginGateMsg" role="alert"></p>
+    <p class="login-gate-benefit" id="loginGateBenefit" data-ko="로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요." data-en="Sign in to get 1-day early access to new mods &amp; maps and upload your own.">로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.</p>
+    <div class="auth-slot" data-auth-slot></div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -3469,6 +3512,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     renderAdminView();
     renderModDetail();
     renderAuthBoxes();
+    renderLoginGateMsg();
     if (VIEW === 'kp') document.title = (lang === 'en' ? 'Korean Peninsula Map' : '한반도 맵') + ' — NEVERSUB MOD';
     if (VIEW === 'jp') document.title = (lang === 'en' ? 'Japan Map' : '일본 열도 맵') + ' — NEVERSUB MOD';
     if (VIEW === 'wed') document.title = (lang === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD';
@@ -4497,6 +4541,105 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   }
   function isAdmin(){ return !!(FB.user && isAdminEmail(FB.user.email)); }
 
+  /* ---------- 로그인 게이트 (업로드 · 회원 선공개 열람 전 로그인) ---------- */
+  var LOGIN_GATE_KIND = 'upload';
+  var LOGIN_GATE_OPEN = false;
+  var LOGIN_GATE_TEXT = {
+    upload: { ko: '모드·맵을 업로드하려면 로그인하셔야 합니다.', en: 'Please sign in to upload mods or maps.' },
+    early: { ko: '로그인하면 새 모드·맵을 하루 먼저 보고 업로드할 수 있어요.', en: 'Sign in to get 1-day early access to new mods & maps and upload your own.' }
+  };
+  var EARLY_HOUR_MS = 60 * 60 * 1000;
+  var EARLY_DAY_MS = 24 * EARLY_HOUR_MS;
+  function isSignedIn(){ return !!(FB.user || (FB.auth && FB.auth.currentUser)); }
+  function renderLoginGateMsg(){
+    var el = document.getElementById('loginGateMsg');
+    if (!el) return;
+    var t = LOGIN_GATE_TEXT[LOGIN_GATE_KIND] || LOGIN_GATE_TEXT.upload;
+    el.textContent = LANG === 'en' ? t.en : t.ko;
+  }
+  function openLoginGate(kind){
+    LOGIN_GATE_KIND = kind === 'early' ? 'early' : 'upload';
+    var m = document.getElementById('loginGate');
+    if (!m) return;
+    renderLoginGateMsg();
+    m.hidden = false;
+    LOGIN_GATE_OPEN = true;
+    document.documentElement.classList.add('no-scroll');
+    renderAuthBoxes();
+    var f = m.querySelector('.login-gate-close');
+    if (f && f.focus) { try { f.focus(); } catch (e) {} }
+  }
+  function closeLoginGate(){
+    var m = document.getElementById('loginGate');
+    if (!m || m.hidden) return;
+    m.hidden = true;
+    LOGIN_GATE_OPEN = false;
+    document.documentElement.classList.remove('no-scroll');
+  }
+  /* 업로드 · 회원 선공개 열람 트리거면 { kind }, 아니면 null. 다운로드 버튼은 막지 않는다. */
+  function gateClassify(el){
+    if (!el || !el.closest) return null;
+    if (el.closest('[data-go-submit-map], [data-go-submit]')) return { kind: 'upload' };
+    if (el.closest('[data-early-login], [data-banner-login]')) return { kind: 'early' };
+    return null;
+  }
+
+  /* ---------- 회원 하루 먼저 공개 (Early Access) ---------- */
+  /* KST 기준 다음 날 00:00 의 epoch ms */
+  function nextKstMidnight(ms){
+    var t = (typeof ms === 'number' && isFinite(ms)) ? ms : Date.now();
+    var d = new Date(t + 9 * EARLY_HOUR_MS);
+    d.setUTCHours(0, 0, 0, 0);
+    d.setUTCDate(d.getUTCDate() + 1);
+    return d.getTime() - 9 * EARLY_HOUR_MS;
+  }
+  /* publicAt 이 아직 없는 문서(예전 승인분 · publicAt을 저장하지 못한 규칙)는 생성일 기준 다음 날 00:00 KST 로 폴백 */
+  function effectivePublicAtMs(m){
+    if (m && m.publicAtMs) return m.publicAtMs;
+    if (m && m.createdAtMs) return nextKstMidnight(m.createdAtMs);
+    return 0;
+  }
+  function isEarlyAccess(m){
+    if (!m || m.status !== 'approved') return false;
+    return effectivePublicAtMs(m) > Date.now();
+  }
+  function earlyReleaseLabel(ms){
+    if (!ms) return '';
+    var d = new Date(ms + 9 * EARLY_HOUR_MS);
+    var isMidnight = d.getUTCHours() === 0 && d.getUTCMinutes() === 0;
+    var diff = ms - Date.now();
+    if (isMidnight && diff > 0 && diff <= EARLY_DAY_MS + 60000) {
+      return LANG === 'ko' ? '내일 00:00 전체 공개' : 'Public tomorrow at 00:00 KST';
+    }
+    var mm = ('0' + (d.getUTCMonth() + 1)).slice(-2), dd = ('0' + d.getUTCDate()).slice(-2);
+    var hh = ('0' + d.getUTCHours()).slice(-2), mi = ('0' + d.getUTCMinutes()).slice(-2);
+    return LANG === 'ko' ? (mm + '.' + dd + ' ' + hh + ':' + mi + ' 전체 공개') : ('Public on ' + mm + '.' + dd + ' ' + hh + ':' + mi + ' KST');
+  }
+  var ICON_LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  var EARLY_TIMER = null;
+  function scheduleEarlyRefresh(){
+    if (EARLY_TIMER) { clearTimeout(EARLY_TIMER); EARLY_TIMER = null; }
+    var now = Date.now();
+    var next = 0;
+    (COMMUNITY.items || []).forEach(function(m){
+      if (m.status !== 'approved') return;
+      var p = effectivePublicAtMs(m);
+      if (p > now && (!next || p < next)) next = p;
+    });
+    if (MOD_STATE && MOD_STATE.doc && MOD_STATE.doc.status === 'approved') {
+      var mp = effectivePublicAtMs(MOD_STATE.doc);
+      if (mp > now && (!next || mp < next)) next = mp;
+    }
+    if (!next) return;
+    var delay = Math.max(800, Math.min(next - now + 400, 2147000000));
+    EARLY_TIMER = setTimeout(function(){
+      EARLY_TIMER = null;
+      renderCommunity();
+      if (VIEW === 'mod') renderModDetail();
+      scheduleEarlyRefresh();
+    }, delay);
+  }
+
   /* ---------- Firebase SDK 지연 로드 (CDN ES 모듈) ---------- */
   function loadFirebase(){
     if (FB.api) return Promise.resolve(FB);
@@ -4594,6 +4737,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     FB.api.onAuthStateChanged(FB.auth, function(user){
       FB.user = user || null;
       FB.authKnown = true;
+      if (user && LOGIN_GATE_OPEN) closeLoginGate();
       updateAuthUI();
       refreshAuthViews();
     }, function(){
@@ -4876,6 +5020,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         : (LANG === 'ko' ? 'Google 로그인' : 'Sign in with Google');
     }
     if (!user) closeAuthMenu();
+    var eb = document.getElementById('earlyBanner');
+    if (eb) eb.hidden = !!user;
     renderAuthMenu();
     renderAuthBoxes();
   }
@@ -4924,6 +5070,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       renderAdminView();
       if (FB.user) loadAdminData(true);
     }
+    if (VIEW === 'list') renderCommunity();
+    if (VIEW === 'mod') renderModDetail();
   }
 
   /* ---------- 첫 화면: 커뮤니티 모드 목록 ---------- */
@@ -5009,6 +5157,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       licenseAgreed: data.licenseAgreed === true,
       status: strVal(data.status),
       createdAtMs: timestampMs(data.createdAt),
+      publicAtMs: timestampMs(data.publicAt),
+      reviewedAtMs: timestampMs(data.reviewedAt),
       updatedAtMs: timestampMs(data.reviewedAt) || timestampMs(data.approvedAt) || timestampMs(data.createdAt)
     };
   }
@@ -5025,6 +5175,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   function renderCommunity(){
     renderHubList('mod');
     renderHubList('map');
+    scheduleEarlyRefresh();
   }
   function renderHubList(type){
     var isMap = type === 'map';
@@ -5076,7 +5227,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       grid.appendChild(empty);
       return;
     }
-    items.forEach(function(m){ grid.appendChild(buildCommunityCard(m)); });
+    items.forEach(function(m){
+      if (isEarlyAccess(m) && !isSignedIn()) grid.appendChild(buildEarlyTeaserCard(m));
+      else grid.appendChild(buildCommunityCard(m));
+    });
   }
   function buildCommunityCard(m){
     var card = document.createElement('button');
@@ -5109,7 +5263,46 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       if (m.version) chips.appendChild(chipSpan('v' + m.version));
     }
     body.appendChild(chips);
+    if (isEarlyAccess(m)) {
+      body.appendChild(earlyBadgeEl(m));
+      body.appendChild(makeEl('span', 'early-release', earlyReleaseLabel(effectivePublicAtMs(m))));
+    }
     body.appendChild(makeEl('span', 'license-badge', LANG === 'ko' ? '제작자 허락·라이선스 확인' : 'Creator permission · license'));
+    card.appendChild(thumb);
+    card.appendChild(body);
+    return card;
+  }
+  function earlyBadgeEl(m){
+    return makeEl('span', 'early-badge', LANG === 'ko' ? '회원 선공개 · 하루 먼저' : 'EARLY ACCESS · 1 day early');
+  }
+  /* 비로그인 방문자에게는 publicAt 이 미래인 승인 항목을 잠금 티저 카드로 보여 준다. */
+  function buildEarlyTeaserCard(m){
+    var card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'community-card locked';
+    card.setAttribute('data-early-login', '');
+    card.setAttribute('aria-label', m.title + (LANG === 'ko' ? ' — 회원 선공개, 로그인하고 하루 먼저 보기' : ' — early access, sign in to see it 1 day early'));
+    var thumb = makeEl('span', 'cc-thumb');
+    thumb.appendChild(makeEl('span', 'cc-thumb-fallback', userInitial(m.title)));
+    if (m.thumbnailUrl) {
+      var img = document.createElement('img');
+      img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+      img.addEventListener('error', function(){ img.remove(); });
+      img.src = m.thumbnailUrl;
+      thumb.appendChild(img);
+    }
+    thumb.appendChild(makeEl('span', 'cc-badge' + (m.type === 'map' ? ' map' : ''), m.type === 'map' ? 'MAP' : 'COMMUNITY'));
+    thumb.appendChild(makeEl('span', 'cc-badge early', 'EARLY ACCESS'));
+    var lock = makeEl('span', 'cc-lock-icon');
+    lock.innerHTML = ICON_LOCK;
+    thumb.appendChild(lock);
+    var body = makeEl('span', 'cc-body');
+    body.appendChild(makeEl('span', 'cc-name', m.title));
+    body.appendChild(makeEl('span', 'cc-author', (LANG === 'ko' ? '제작자 ' : 'by ') + (m.authorName || '?')));
+    if (m.summary) body.appendChild(makeEl('span', 'cc-desc', m.summary));
+    body.appendChild(earlyBadgeEl(m));
+    body.appendChild(makeEl('span', 'early-release', earlyReleaseLabel(effectivePublicAtMs(m))));
+    body.appendChild(makeEl('span', 'cc-lock-cta', LANG === 'ko' ? '로그인하고 하루 먼저 보기' : 'Sign in to see it 1 day early'));
     card.appendChild(thumb);
     card.appendChild(body);
     return card;
@@ -5127,7 +5320,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (fm) fm.hidden = !isMap;
   }
   var SUBMIT_MSG_TEXT = {
-    done: { ko: '제출 완료! 관리자 승인 후 목록에 공개됩니다.', en: 'Submitted! It will be listed after admin approval.' },
+    done: { ko: '제출 완료! 관리자 승인 후 공개됩니다. 로그인 회원은 승인 즉시 하루 먼저 볼 수 있어요.', en: 'Submitted! It will be listed after admin approval. Signed-in members get 1-day early access as soon as it is approved.' },
     title: { ko: '이름을 2~60자로 입력해 주세요.', en: 'Enter a name (2–60 characters).' },
     summary: { ko: '한 줄 소개를 2~120자로 입력해 주세요.', en: 'Enter a one-line summary (2–120 characters).' },
     desc: { ko: '상세 설명을 2~2000자로 입력해 주세요.', en: 'Enter a description (2–2000 characters).' },
@@ -5419,6 +5612,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (m.mcVersion) metaParts.push(m.mcVersion);
     if (m.platforms.length) metaParts.push(m.platforms.join(' / '));
     if (m.createdAtMs) metaParts.push(fmtDate(m.createdAtMs));
+    if (m.status === 'approved') {
+      if (isEarlyAccess(m)) metaParts.push((LANG === 'ko' ? '회원 선공개 · ' : 'Early access · ') + earlyReleaseLabel(effectivePublicAtMs(m)));
+      else metaParts.push(LANG === 'ko' ? '전체 공개' : 'Public');
+    }
     if (metaParts.length) main.appendChild(makeEl('div', 'sub-item-meta', metaParts.join(' · ')));
     if (m.summary) main.appendChild(makeEl('div', 'sub-item-meta', m.summary));
     item.appendChild(main);
@@ -5432,9 +5629,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (adminMode) {
       var busy = !!(ADMIN_STATE.actionBusy && ADMIN_STATE.actionBusy.indexOf(m.id + ':') === 0);
       if (m.status !== 'approved') {
-        var ap = makeEl('button', 'btn-mini approve', LANG === 'ko' ? '승인' : 'Approve');
-        ap.type = 'button'; ap.disabled = busy; ap.setAttribute('data-mod-action', 'approve'); ap.setAttribute('data-mod-id', m.id);
-        actions.appendChild(ap);
+        var apEarly = makeEl('button', 'btn-mini approve', LANG === 'ko' ? '승인 · 내일 공개 (회원 선공개)' : 'Approve · public tomorrow (early access)');
+        apEarly.type = 'button'; apEarly.disabled = busy; apEarly.setAttribute('data-mod-action', 'approve-early'); apEarly.setAttribute('data-mod-id', m.id);
+        actions.appendChild(apEarly);
+        var apNow = makeEl('button', 'btn-mini approve', LANG === 'ko' ? '승인 · 즉시 전체 공개' : 'Approve · public now');
+        apNow.type = 'button'; apNow.disabled = busy; apNow.setAttribute('data-mod-action', 'approve-now'); apNow.setAttribute('data-mod-id', m.id);
+        actions.appendChild(apNow);
       }
       if (m.status !== 'rejected') {
         var rj = makeEl('button', 'btn-mini reject', LANG === 'ko' ? '거절' : 'Reject');
@@ -5454,27 +5654,62 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (key === 'network') return trMsg(AUTH_ERR_TEXT, 'load');
     return LANG === 'ko' ? '처리하지 못했어요. 잠시 후 다시 시도해 주세요.' : 'Action failed. Please try again.';
   }
+  var ADMIN_FALLBACK_USED = false;
   function adminAction(id, action){
     if (!isAdmin() || !id || !FB.api) return;
     if (ADMIN_STATE.actionBusy) return;
     ADMIN_STATE.actionBusy = id + ':' + action;
+    ADMIN_FALLBACK_USED = false;
     renderAdminView();
     var ref = FB.api.doc(FB.db, 'community_mods', id);
     var p;
     if (action === 'delete') {
       p = FB.api.deleteDoc(ref);
-    } else if (action === 'approve' || action === 'reject') {
-      p = FB.api.updateDoc(ref, {
-        status: action === 'approve' ? 'approved' : 'rejected',
-        reviewedAt: FB.api.serverTimestamp(),
-        reviewedBy: FB.user.email || ''
-      });
+    } else if (action === 'approve-early' || action === 'approve-now' || action === 'approve' || action === 'reject') {
+      if (action === 'reject') {
+        p = FB.api.updateDoc(ref, {
+          status: 'rejected',
+          reviewedAt: FB.api.serverTimestamp(),
+          reviewedBy: FB.user.email || ''
+        });
+      } else {
+        var isEarly = action !== 'approve-now';
+        var base = { status: 'approved', reviewedAt: FB.api.serverTimestamp(), reviewedBy: FB.user.email || '' };
+        var withPub = Object.assign({}, base, {
+          publicAt: new Date(isEarly ? nextKstMidnight(Date.now()) : (Date.now() - 60000))
+        });
+        p = FB.api.updateDoc(ref, withPub).catch(function(err){
+          var code = (err && err.code) || '';
+          if (code === 'permission-denied' && action !== 'approve-now') {
+            /* 아직 publicAt을 허용하지 않는 규칙이 게시돼 있으면 publicAt 없이 승인 (프론트 폴백: 생성일 기준 다음 날 00:00 KST) */
+            ADMIN_FALLBACK_USED = true;
+            return FB.api.updateDoc(ref, base);
+          }
+          if (code === 'permission-denied') {
+            ADMIN_FALLBACK_USED = true;
+            return FB.api.updateDoc(ref, base);
+          }
+          throw err;
+        });
+      }
     } else { ADMIN_STATE.actionBusy = null; return; }
     p.then(function(){
       ADMIN_STATE.actionBusy = null;
-      toast(action === 'approve' ? (LANG === 'ko' ? '승인됐어요. 목록에 공개됩니다.' : 'Approved. It is now listed.')
-          : action === 'reject' ? (LANG === 'ko' ? '거절 처리했어요.' : 'Rejected.')
-          : (LANG === 'ko' ? '삭제했어요.' : 'Deleted.'));
+      var msg;
+      if (action === 'reject') {
+        msg = LANG === 'ko' ? '거절 처리했어요.' : 'Rejected.';
+      } else if (action === 'delete') {
+        msg = LANG === 'ko' ? '삭제했어요.' : 'Deleted.';
+      } else if (action === 'approve-now') {
+        msg = ADMIN_FALLBACK_USED
+          ? (LANG === 'ko' ? '승인됐어요. (현재 규칙에서는 publicAt 저장 불가 — 생성일 기준 다음 날 00:00 KST 자동 공개)' : 'Approved. (publicAt was not saved under the current rules — it will open automatically at the next 00:00 KST after creation.)')
+          : (LANG === 'ko' ? '승인됐어요. 지금 바로 전체 공개!' : 'Approved. Public right now!');
+      } else {
+        msg = ADMIN_FALLBACK_USED
+          ? (LANG === 'ko' ? '승인됐어요. (현재 규칙에서는 publicAt 저장 불가 — 생성일 기준 다음 날 00:00 KST 공개로 표시)' : 'Approved. (publicAt not allowed by current rules — shown as early access until the next 00:00 KST after creation.)')
+          : (LANG === 'ko' ? '승인됐어요. 회원 선공개 — 내일 00:00 KST 전체 공개로 설정했어요.' : 'Approved. Early access — public tomorrow at 00:00 KST.');
+      }
+      toast(msg);
       resetCommunityCache();
       loadAdminData(true);
     }).catch(function(err){
@@ -5574,6 +5809,34 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     }
     box.appendChild(hero);
 
+    var earlyNow = isEarlyAccess(m);
+    if (earlyNow && !isSignedIn()) {
+      /* 비로그인 방문자: publicAt 이 미래인 모드·맵은 잠금 티저만 보여 주고 다운로드 링크는 렌더링하지 않는다. */
+      var lbody = makeEl('div', 'md-body');
+      var ltag = makeEl('div', 'md-meta');
+      ltag.appendChild(chipSpan(m.type === 'map' ? 'COMMUNITY MAP' : 'COMMUNITY MOD'));
+      ltag.appendChild(makeEl('span', 'early-badge', 'EARLY ACCESS'));
+      lbody.appendChild(ltag);
+      lbody.appendChild(makeEl('h1', 'md-title', m.title));
+      if (m.summary) lbody.appendChild(makeEl('p', 'md-desc', m.summary));
+      var lnote = makeEl('div', 'md-early-note');
+      lnote.appendChild(earlyBadgeEl(m));
+      lnote.appendChild(makeEl('p', 'early-lock-msg', LANG === 'ko'
+        ? ('로그인 회원은 지금 바로 볼 수 있어요. 전체 공개: ' + earlyReleaseLabel(effectivePublicAtMs(m)))
+        : ('Signed-in members can view it right now. ' + earlyReleaseLabel(effectivePublicAtMs(m)))));
+      var loginBtn = makeEl('button', 'btn-primary', LANG === 'ko' ? '로그인하고 하루 먼저 보기' : 'Sign in to see it 1 day early');
+      loginBtn.type = 'button';
+      loginBtn.setAttribute('data-early-login', '');
+      lnote.appendChild(loginBtn);
+      lbody.appendChild(lnote);
+      var lback = makeEl('button', 'btn-ghost', LANG === 'ko' ? '모드 목록으로' : 'Back to mods');
+      lback.type = 'button';
+      lback.setAttribute('data-goto-list', '');
+      lbody.appendChild(lback);
+      box.appendChild(lbody);
+      return;
+    }
+
     var body = makeEl('div', 'md-body');
     var tagRow = makeEl('div', 'md-meta');
     tagRow.appendChild(chipSpan(m.type === 'map' ? 'COMMUNITY MAP' : 'COMMUNITY MOD'));
@@ -5588,8 +5851,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (m.platforms.length) meta.appendChild(chipSpan(m.platforms.join(' / ')));
     if (m.genre) meta.appendChild(chipSpan(genreLabel(m.genre), true));
     if (m.version) meta.appendChild(chipSpan('v' + m.version));
+    if (earlyNow) meta.appendChild(earlyBadgeEl(m));
     meta.appendChild(makeEl('span', 'license-badge', LANG === 'ko' ? '제작자 허락·라이선스 확인됨' : 'Creator permission · license confirmed'));
     body.appendChild(meta);
+    if (earlyNow) body.appendChild(makeEl('p', 'early-release', earlyReleaseLabel(effectivePublicAtMs(m))));
 
     if (m.summary) body.appendChild(makeEl('p', 'md-desc', m.summary));
     if (m.description) body.appendChild(makeEl('p', 'md-desc', m.description));
@@ -5671,12 +5936,30 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     }
   }
 
+  /* ---------- 업로드 · 회원 선공개 로그인 게이트 (캡처 단계에서 먼저 맘음) ---------- */
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var g = gateClassify(t);
+    if (!g) return;
+    if (isSignedIn()) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+    openLoginGate(g.kind);
+  }, true);
+
   /* ---------- 이벤트 위임 ---------- */
   document.addEventListener('click', function(e){
     var t = e.target;
     if (!t || !t.closest) return;
 
     if (!t.closest('.auth-wrap') && !$('#authMenu').hidden) closeAuthMenu();
+
+    var loginGateClose = t.closest('[data-login-gate-close]');
+    if (loginGateClose) { closeLoginGate(); return; }
+    var earlyLoginBtn = t.closest('[data-early-login], [data-banner-login]');
+    if (earlyLoginBtn) { if (!isSignedIn()) openLoginGate('early'); return; }
 
     var authTabBtn = t.closest('[data-auth-tab]');
     if (authTabBtn) {
@@ -5897,7 +6180,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') {
-      if (!modal.hidden) closeLightbox();
+      if (LOGIN_GATE_OPEN) closeLoginGate();
+      else if (!modal.hidden) closeLightbox();
       else if (!$('#authMenu').hidden) closeAuthMenu();
       else closeMenu();
     }
@@ -5916,6 +6200,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   });
   showBook(0);
   syncBookAlt();
+  loadFirebase().catch(function(){});
   setView(routeFromHash(), { scroll: false });
   loadDishes();
   if (VIEW === 'car') setTimeout(preloadDownloads, 800);

@@ -41,19 +41,25 @@ service cloud.firestore {
           && d.status == 'pending'
           && d.authorEmail == (('email' in request.auth.token) ? request.auth.token.email : '')
           && d.createdAt == request.time
+          && !('publicAt' in d)
           && validModFields();
       }
 
       // 누구나(비로그인 포함) 'approved' 모드 조회 가능 · 본인 글 조회 가능 · 관리자는 전체 조회
+      // 참고: 회원 선공개(publicAt) 잠금은 프론트엔드에서 처리합니다.
+      // 이 read 규칙에 publicAt <= request.time 조건을 넣으면 비로그인 클라이언트의
+      // where('status','==','approved') 목록 쿼리가 Firestore 쿼리 제약 검사를 통과하지 못해
+      // 목록 전체가 permission-denied 되므로, read 는 승인 여부만으로 허용합니다.
       allow read: if resource.data.status == 'approved' || isOwner() || isAdmin();
 
       // 로그인 사용자는 status: 'pending' 으로만 새 글 작성 가능 (본인 uid · 이메일 강제)
       allow create: if validCreate();
 
-      // 관리자만 승인/거절(status) 및 검토 필드만 수정 가능 (작성자가 임의로 승인 불가)
+      // 관리자만 승인/거절(status) 및 검토 필드 · 회원 선공개 시각(publicAt)만 수정 가능 (작성자가 임의로 승인 불가)
       allow update: if isAdmin()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy'])
-        && request.resource.data.status in ['pending', 'approved', 'rejected'];
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy', 'publicAt'])
+        && request.resource.data.status in ['pending', 'approved', 'rejected']
+        && (!('publicAt' in request.resource.data) || request.resource.data.publicAt is timestamp);
 
       // 관리자만 삭제 가능
       allow delete: if isAdmin();
