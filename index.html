@@ -1316,6 +1316,46 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   .dl-ver{padding:12px}
   .dl-ver .kp-dl-btn{width:100%; justify-content:center; white-space:normal; text-align:center}
 }
+
+/* ==========================================================================
+   NEVERSUB MOD — 리미티드 에디션 (#limited · 쿠폰 코드 SHA-256 잠금)
+   ========================================================================== */
+.mc-badge.limited{color:#2a1500; background:linear-gradient(180deg,#fde68a,#eab308 70%,#ca8a04)}
+.mc-badge.legacy{color:#e6eef4; background:linear-gradient(180deg,#64748b,#334155); border:1px solid var(--line2)}
+.limited-card .mc-kicker{font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:11.5px; font-weight:800; letter-spacing:1.1px; color:#fde68a; line-height:1.3}
+.limited-card .mc-go{color:var(--gold)}
+@media(hover:hover){
+  .mode-card.limited-card:not(.locked):hover{border-color:rgba(250,204,21,.7)}
+}
+.limited-lock-tag{position:absolute; z-index:3; left:12px; top:12px; padding:4px 10px; border-radius:999px; font-family:'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; font-size:12px; font-weight:800; letter-spacing:.9px; color:#2a1a00; background:linear-gradient(180deg,#fde047,#eab308); box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.limited-status{display:inline-flex; align-items:center; gap:6px; min-height:28px; padding:0 11px; border-radius:999px; font-size:11.5px; font-weight:800; color:#04210f; background:linear-gradient(180deg,#2ee07a,#16a34a); white-space:nowrap}
+.limited-status[hidden]{display:none}
+.limited-coupon{margin:0 0 18px; padding:15px 16px 13px; border-radius:14px; border:1px solid rgba(250,204,21,.45); background:linear-gradient(135deg, rgba(250,204,21,.09), rgba(12,17,22,.62) 55%, rgba(27,217,106,.07)); min-width:0}
+.limited-coupon.is-unlocked{border-color:rgba(27,217,106,.6); background:linear-gradient(135deg, rgba(27,217,106,.12), rgba(12,17,22,.62) 60%, rgba(250,204,21,.07))}
+.limited-coupon-head{display:flex; gap:11px; align-items:flex-start; margin-bottom:11px}
+.limited-coupon-head > svg{width:22px; height:22px; color:var(--gold); flex:0 0 auto; margin-top:2px}
+.limited-coupon-title{margin:0 0 3px; font-size:15px; font-weight:800; color:#fff3c9; line-height:1.3}
+.limited-coupon-desc{margin:0; font-size:12.4px; line-height:1.6; color:#c8d6e0; overflow-wrap:anywhere}
+.limited-coupon-form{display:flex; gap:8px; flex-wrap:wrap}
+.limited-coupon-input{flex:1 1 240px; min-width:0; min-height:46px; padding:0 13px; border-radius:10px; border:1px solid var(--line2); background:#0b1015; color:var(--text); font-family:'JetBrains Mono', ui-monospace, monospace; font-size:13.5px; letter-spacing:.2px}
+.limited-coupon-input:focus{outline:2px solid rgba(250,204,21,.6); outline-offset:1px; border-color:var(--gold)}
+.limited-coupon-input::placeholder{color:#7e8f9c; font-family:'Noto Sans KR', sans-serif; letter-spacing:0}
+.limited-coupon-btn{min-height:46px; padding:0 22px; white-space:nowrap}
+.limited-coupon-msg{margin:9px 0 0; min-height:18px; font-size:12.6px; font-weight:700; line-height:1.55; overflow-wrap:anywhere}
+.limited-coupon-msg.ok{color:#5cf09a}
+.limited-coupon-msg.err{color:#fca5a5}
+.limited-grid{margin-top:2px}
+.limited-hero{min-height:320px}
+.limited-hero .kp-hero-img{object-position:center 30%}
+.limited-cape-img{display:block; width:100%; height:auto; margin-top:12px; border-radius:12px; border:1px solid var(--line2); background:#0b1015}
+.limited-legacy-note{margin:10px 0 0; padding:12px 14px; border-radius:12px; border:1px dashed rgba(250,204,21,.5); background:rgba(250,204,21,.07); font-size:12.3px; line-height:1.72; color:#d7e2ea; overflow-wrap:anywhere}
+.limited-legacy-note b{color:#fff3c9}
+.limited-legacy-note ul{margin:0; padding-left:19px}
+.limited-legacy-note li{margin-bottom:4px}
+.limited-dl-group{margin-top:14px}
+.limited-dl-group h3{margin:0 0 8px; font-size:13.5px; font-weight:800; color:var(--text)}
+.limited-dl-group .kp-dl-row{margin-top:0}
+.limited-dl-file{display:block; margin-top:5px; font-family:'JetBrains Mono', ui-monospace, monospace; font-size:10.5px; color:var(--quiet); line-height:1.5; overflow-wrap:anywhere}
 </style>
 </head>
 <body class="is-list">
@@ -1392,7 +1432,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l1.6-4.2A2 2 0 0 1 7.5 5.5h9a2 2 0 0 1 1.9 1.3L20 11v5h-2.2"/><path d="M6.2 16H4v-5h16"/><circle cx="7.5" cy="16" r="1.8"/><circle cx="16.5" cy="16" r="1.8"/><path d="M9.3 16h5.4"/></svg>
         <span class="mode-name">CAR MOD</span>
         <span class="mode-sub" data-ko="자동차·고속도로" data-en="Cars &amp; Highways">자동차·고속도로</span>
-        <span class="mode-rev">v1.0.5</span>
+        <span class="mode-rev">v1.1.1</span>
       </button>
       <button class="mode-btn" type="button" data-mode="rh" aria-pressed="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.5-2.5-5-5.5-5C6.5 7 8.5 9 12 9z"/><path d="M12 12c0-3.5 2.5-5 5.5-5C17.5 10 15.5 12 12 12z"/><path d="M12 16c0-3 2.2-4.4 4.8-4.4C16.8 14.6 15 16 12 16z"/></svg>
@@ -1430,10 +1470,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <button class="early-banner-btn" type="button" data-banner-login data-ko="로그인 / 가입" data-en="Login / Sign up">로그인 / 가입</button>
       </div>
 
-      <div class="hub-tabs" role="tablist" aria-label="모드 · 맵 · 리소스 팩" data-ko-aria="모드 · 맵 · 리소스 팩" data-en-aria="Mods · Maps · Resource Packs">
+      <div class="hub-tabs" role="tablist" aria-label="모드 · 맵 · 리소스 팩 · 리미티드 에디션" data-ko-aria="모드 · 맵 · 리소스 팩 · 리미티드 에디션" data-en-aria="Mods · Maps · Resource Packs · Limited Edition">
         <button class="hub-tab on" type="button" role="tab" data-list-tab="mods" aria-selected="true" data-ko="모드 (Mods)" data-en="Mods">모드 (Mods)</button>
         <button class="hub-tab" type="button" role="tab" data-list-tab="maps" aria-selected="false" data-ko="맵 (Maps)" data-en="Maps">맵 (Maps)</button>
         <button class="hub-tab" type="button" role="tab" data-list-tab="packs" aria-selected="false" data-ko="리소스 팩 (Resource Packs)" data-en="Resource Packs">리소스 팩 (Resource Packs)</button>
+        <button class="hub-tab" type="button" role="tab" data-list-tab="limited" aria-selected="false" data-ko="리미티드 에디션" data-en="Limited Edition">리미티드 에디션</button>
       </div>
 
       <div id="modsPane">
@@ -1446,8 +1487,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             <span class="mc-badge">CAR MOD</span>
           </span>
           <span class="mc-body">
-            <span class="mc-head"><b class="mc-name">CAR MOD</b><span class="mc-ver">v1.0.5</span></span>
-            <span class="mc-desc" data-ko="자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. 데저트 이글과 29종 레시피." data-en="Drive three 4-seater cars and auto-build highways, tunnels, bridges and roundabouts. Desert Eagle and 29 recipes.">자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. 데저트 이글과 29종 레시피.</span>
+            <span class="mc-head"><b class="mc-name">CAR MOD</b><span class="mc-ver">v1.1.1</span></span>
+            <span class="mc-desc" data-ko="자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. v1.1.1 — 차 1.45배 · 96칸 다리 · R=11 원호 회전 · 6×5 횡단보도 · 3칸 인도 · 새 「고속도로 &amp; 도로 블록」 탭. 데저트 이글과 29종 레시피." data-en="Drive three 4-seater cars and auto-build highways, tunnels, bridges and roundabouts. v1.1.1 — 1.45× cars · 96-block bridges · R=11 arc turns · 6×5 crosswalks · 3-wide sidewalks · new Highway &amp; Road Blocks tab. Desert Eagle and 29 recipes.">자동차 3종(4인승)을 직접 운전하고 고속도로·터널·교량·회전교차로를 자동 시공하는 자동차·고속도로 모드. v1.1.1 — 차 1.45배 · 96칸 다리 · R=11 원호 회전 · 6×5 횡단보도 · 3칸 인도 · 새 「고속도로 &amp; 도로 블록」 탭. 데저트 이글과 29종 레시피.</span>
             <span class="mc-chips">
               <span class="mc-chip">Minecraft 26.3 / 26.4</span>
               <span class="mc-chip">Fabric / Forge / Bedrock</span>
@@ -1613,6 +1654,35 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         </section>
         <p class="landing-foot" data-ko="공식 리소스 팩 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다. 상세 화면에서는 상단의 ‘리소스 팩 목록’ 버튼으로 언제든 돌아올 수 있습니다." data-en="Tap an official resource pack card to open its preview, features, how to apply it and downloads. In the detail screen, use the ‘All Resource Packs’ button at the top to come back anytime.">공식 리소스 팩 카드를 누르면 미리보기·특징·적용 방법·다운로드가 열립니다. 상세 화면에서는 상단의 ‘리소스 팩 목록’ 버튼으로 언제든 돌아올 수 있습니다.</p>
       </div><!-- /#packsPane -->
+
+      <!-- 리미티드 에디션 탭: 쿠폰 코드 교환 + 리미티드 망토 + 구버전·버그버전 아카이브 -->
+      <div id="limitedPane" hidden>
+        <section class="official-maps limited-section" id="limitedHome" aria-label="리미티드 에디션" data-ko-aria="리미티드 에디션" data-en-aria="Limited Edition">
+          <div class="community-head">
+            <h2 class="community-title"><span data-ko="리미티드 에디션" data-en="Limited Edition">리미티드 에디션</span><span class="community-count">4</span></h2>
+            <span class="limited-status" id="limitedStatus" hidden data-ko="리미티드 에디션 해제됨" data-en="Limited Edition unlocked">리미티드 에디션 해제됨</span>
+          </div>
+          <p class="community-sub" data-ko="쿠폰 코드를 교환하면 NEVERSUB Limited Cape 시안과 구버전·버그버전 아카이브(CAR MOD Legacy · REAL HARVEST Bedrock Legacy · WED MOD Bedrock Legacy)가 열립니다. 쿠폰 코드가 없으면 카드는 잠금 상태로만 보입니다." data-en="Redeem a coupon code to unlock the NEVERSUB Limited Cape preview and the legacy/buggy-version archive (CAR MOD Legacy · REAL HARVEST Bedrock Legacy · WED MOD Bedrock Legacy). Without a coupon code the cards stay locked.">쿠폰 코드를 교환하면 NEVERSUB Limited Cape 시안과 구버전·버그버전 아카이브(CAR MOD Legacy · REAL HARVEST Bedrock Legacy · WED MOD Bedrock Legacy)가 열립니다. 쿠폰 코드가 없으면 카드는 잠금 상태로만 보입니다.</p>
+
+          <div class="limited-coupon" id="limitedCouponBox">
+            <div class="limited-coupon-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h11A2.5 2.5 0 0 1 20 8.5v2a2 2 0 0 0 0 3.9v2.1a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-2.1a2 2 0 0 0 0-3.9z"/><path d="M9 9v6M15 9v6"/></svg>
+              <div>
+                <h3 class="limited-coupon-title" data-ko="쿠폰 코드 교환" data-en="Redeem coupon code">쿠폰 코드 교환</h3>
+                <p class="limited-coupon-desc" data-ko="쿠폰 코드를 입력하고 교환을 누르면 이 브라우저에서 리미티드 에디션이 해제됩니다. 앞뒤 공백은 무시하고 대소문자는 구분합니다." data-en="Enter your coupon code and press Redeem to unlock Limited Edition in this browser. Leading and trailing spaces are ignored; letters are case-sensitive.">쿠폰 코드를 입력하고 교환을 누르면 이 브라우저에서 리미티드 에디션이 해제됩니다. 앞뒤 공백은 무시하고 대소문자는 구분합니다.</p>
+              </div>
+            </div>
+            <form class="limited-coupon-form" id="limitedCouponForm" autocomplete="off" novalidate>
+              <input class="limited-coupon-input" type="text" id="limitedCouponInput" name="coupon" maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="쿠폰 코드 입력" data-ko-ph="쿠폰 코드 입력" data-en-ph="Enter coupon code" aria-label="쿠폰 코드" data-ko-aria="쿠폰 코드" data-en-aria="Coupon code">
+              <button class="btn-primary limited-coupon-btn" type="submit" id="limitedCouponBtn" data-ko="교환" data-en="Redeem">교환</button>
+            </form>
+            <p class="limited-coupon-msg" id="limitedCouponMsg" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="mode-cards limited-grid" id="limitedGrid"></div>
+        </section>
+        <p class="landing-foot" data-ko="리미티드 에디션 카드는 해제 후 누르면 설명과 다운로드가 열립니다. 구버전 파일은 여기와 downloads 폴더에 그대로 보존됩니다." data-en="Once unlocked, tap a Limited Edition card to open its description and downloads. Legacy files stay preserved here and in the downloads folder.">리미티드 에디션 카드는 해제 후 누르면 설명과 다운로드가 열립니다. 구버전 파일은 여기와 downloads 폴더에 그대로 보존됩니다.</p>
+      </div><!-- /#limitedPane -->
 
       <p class="landing-foot" data-ko="카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다." data-en="Tap a card to open that mod’s description, videos, recipes, downloads and install guide. In a mod screen, use the ‘All Mods’ button at the top to come back anytime.">카드를 누르면 해당 모드의 설명·영상·레시피·다운로드·설치 가이드가 열립니다. 상세 화면에서는 상단의 ‘모드 목록’ 버튼으로 언제든 돌아올 수 있습니다.</p>
     </div>
@@ -2209,6 +2279,19 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   </div>
 </div><!-- /#view-cp -->
 
+<!-- ============ 리미티드 에디션 상세 (#limited-cape / #limited-car-legacy / #limited-rh-legacy / #limited-wed-legacy) ============ -->
+<div class="mode-view page-view" id="view-limited-detail" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <button class="back-btn" type="button" data-goto-limited>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        <span data-ko="리미티드 에디션 목록" data-en="Limited Edition">리미티드 에디션 목록</span>
+      </button>
+    </div>
+    <div id="limitedDetailRoot"></div>
+  </div>
+</div><!-- /#view-limited-detail -->
+
 <div class="mode-view" id="mode-car">
 <!-- ============ CAR MOD 히어로 ============ -->
 <section class="hero" id="top">
@@ -2220,7 +2303,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   <div class="hero-in">
     <div class="hero-badge">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.2 6.8L22 12l-6.8 3.2L12 22l-3.2-6.8L2 12l6.8-3.2z"/></svg>
-      <span>NEVERSUB MOD · NEW RELEASE · v1.0.5</span>
+      <span>NEVERSUB MOD · NEW RELEASE · v1.1.1</span>
     </div>
     <h1>CAR MOD</h1>
     <p class="hero-sub"
@@ -2348,8 +2431,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <div class="card">
           <h2 class="h2" data-ko="소개" data-en="About">소개</h2>
           <p class="about-p"
-             data-ko-html="<b>NEVERSUB MOD</b>는 Minecraft 26.3 / 26.4에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.0.5) 세 가지로 제공됩니다."
-             data-en-html="<b>NEVERSUB MOD</b> is a cars &amp; highway mod for Minecraft 26.3 / 26.4: drive cars yourself and lay down highways as you go. Holding a builder shows a green placement preview; placing it clears nearby blocks and carves a lit tunnel when a mountain is in front. The three cars (Car, Upgraded, Super) seat four, the bicycle seats one, and the mod includes the Desert Eagle, hammer, wheels, stair sitting and tables with 29 crafting recipes in total. It comes in three versions: Fabric, Forge (Java 26.3 / 26.4) and a Bedrock Addon (v1.0.5)."><b>NEVERSUB MOD</b>는 Minecraft 26.3 / 26.4에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.0.5) 세 가지로 제공됩니다.</p>
+             data-ko-html="<b>NEVERSUB MOD</b>는 Minecraft 26.3 / 26.4에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.1.1) 세 가지로 제공됩니다."
+             data-en-html="<b>NEVERSUB MOD</b> is a cars &amp; highway mod for Minecraft 26.3 / 26.4: drive cars yourself and lay down highways as you go. Holding a builder shows a green placement preview; placing it clears nearby blocks and carves a lit tunnel when a mountain is in front. The three cars (Car, Upgraded, Super) seat four, the bicycle seats one, and the mod includes the Desert Eagle, hammer, wheels, stair sitting and tables with 29 crafting recipes in total. It comes in three versions: Fabric, Forge (Java 26.3 / 26.4) and a Bedrock Addon (v1.0.5)."><b>NEVERSUB MOD</b>는 Minecraft 26.3 / 26.4에서 자동차를 직접 운전하고 고속도로를 깔아 달리는 자동차·고속도로 모드입니다. 시공기를 들면 초록색으로 설치 범위를 미리 보여 주고, 설치하면 주변 블록을 정리하며 산이 앞에 있으면 터널과 조명까지 뚫습니다. 자동차 3종(일반·업그레이드·슈퍼)은 4인승, 자전거는 1인승이고, 데저트 이글·망치·바퀴·계단 앉기·테이블까지 총 29종 레시피가 들어 있습니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.1.1) 세 가지로 제공됩니다.</p>
           <div class="stat-row">
             <span class="stat"><b>26.3 / 26.4</b><span data-ko="Minecraft 버전" data-en="Minecraft version">Minecraft 버전</span></span>
             <span class="stat"><b>3</b><span data-ko="플랫폼" data-en="Platforms">플랫폼</span></span>
@@ -2406,7 +2489,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <section class="panel" id="panel-download" role="tabpanel" aria-labelledby="tab-download">
         <div class="card">
           <h2 class="h2" data-ko="버전 · 다운로드" data-en="Versions &amp; Downloads">버전 · 다운로드</h2>
-          <p class="sub" data-ko="Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드를 모두 제공합니다(모두 29종 레시피 포함). 26.4는 바로 아래 버튼에서, 26.3 Fabric · Forge · Bedrock은 그 아래 카드에서 내려받습니다." data-en="Both the latest Minecraft 26.4 (Deep Freeze) build and the 26.3 builds are available, all including the 29 recipes. Get 26.4 from the buttons below, and 26.3 Fabric, Forge and Bedrock from the cards underneath.">Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드를 모두 제공합니다(모두 29종 레시피 포함). 26.4는 바로 아래 버튼에서, 26.3 Fabric · Forge · Bedrock은 그 아래 카드에서 내려받습니다.</p>
+          <p class="sub" data-ko="Minecraft 26.4(Deep Freeze) v1.1.1 최신 빌드와 26.3 빌드를 모두 제공합니다(모두 29종 레시피 포함). v1.1.1 — 차 1.45배 · 다리 96칸/교각 48깊이/낮은 섬 착륙 · 회전 반지름 11칸 원호 · 횡단보도 6×5칸 · 인도 3칸 + 새 「고속도로 &amp; 도로 블록」 탭 · Bedrock hw:wide_road 파싱 오류 수정. 26.4는 바로 아래 버튼에서, 26.3 Fabric · Forge · Bedrock은 그 아래 카드에서 내려받습니다." data-en="Both the latest Minecraft 26.4 (Deep Freeze) v1.1.1 build and the 26.3 builds are available, all including the 29 recipes. v1.1.1 — 1.45× cars · 96-block bridges with 48-deep pillars and low-island landing · 11-block-radius arc turns · 6×5 crosswalks · 3-wide sidewalks + the new Highway &amp; Road Blocks tab · Bedrock hw:wide_road parsing fix. Get 26.4 from the buttons below, and 26.3 Fabric, Forge and Bedrock from the cards underneath.">Minecraft 26.4(Deep Freeze) v1.1.1 최신 빌드와 26.3 빌드를 모두 제공합니다(모두 29종 레시피 포함). v1.1.1 — 차 1.45배 · 다리 96칸/교각 48깊이/낮은 섬 착륙 · 회전 반지름 11칸 원호 · 횡단보도 6×5칸 · 인도 3칸 + 새 「고속도로 &amp; 도로 블록」 탭 · Bedrock hw:wide_road 파싱 오류 수정. 26.4는 바로 아래 버튼에서, 26.3 Fabric · Forge · Bedrock은 그 아래 카드에서 내려받습니다.</p>
         </div>
         <div class="dl-ver latest" id="carDl264">
           <div class="dl-ver-head">
@@ -2414,13 +2497,13 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             <h3 class="dl-ver-title">Minecraft 26.4 · Fabric / Forge</h3>
           </div>
           <div class="dl-ver-row">
-            <a class="kp-dl-btn" href="downloads/highway-car-fabric-26.4-1.0.0.jar" download>
+            <a class="kp-dl-btn" href="downloads/highway-car-fabric-26.4-1.1.1.jar" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span>Fabric 26.4 .jar (344.7 KB)</span>
+              <span>Fabric 26.4 .jar v1.1.1 (345.8 KB)</span>
             </a>
-            <a class="kp-dl-btn" href="downloads/highway-car-forge-26.4-1.0.0.jar" download>
+            <a class="kp-dl-btn" href="downloads/highway-car-forge-26.4-1.1.1.jar" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span>Forge 26.4 .jar (391.8 KB)</span>
+              <span>Forge 26.4 .jar v1.1.1 (393.0 KB)</span>
             </a>
           </div>
           <p class="dl-ver-note" data-ko="Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4 · Java 25 / Forge 26.4-67.0.8 · Java 25 — 26.4(Deep Freeze) 전용 빌드이며 기능과 레시피 29종은 26.3과 같습니다." data-en="Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4 · Java 25 / Forge 26.4-67.0.8 · Java 25 — a Minecraft 26.4 (Deep Freeze) build with the same features and 29 recipes as 26.3.">Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4 · Java 25 / Forge 26.4-67.0.8 · Java 25 — 26.4(Deep Freeze) 전용 빌드이며 기능과 레시피 29종은 26.3과 같습니다.</p>
@@ -2439,11 +2522,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <div class="card">
           <div class="g-head">
             <h2 class="h2" data-ko="Android · Bedrock (.mcaddon)" data-en="Android · Bedrock (.mcaddon)">Android · Bedrock (.mcaddon)</h2>
-            <span class="g-badge">v1.0.5</span>
+            <span class="g-badge">v1.1.1</span>
           </div>
           <p class="sub" data-ko="ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다." data-en="Open the file with a file manager like ZArchiver, import it into Minecraft, then activate the behavior and resource packs.">ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다.</p>
           <ol class="steps">
-            <li data-html data-ko-html="<code>highway-car-bedrock.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>highway-car-bedrock.mcaddon</code> file."></li>
+            <li data-html data-ko-html="<code>highway-car-bedrock-1.1.1.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>highway-car-bedrock-1.1.1.mcaddon</code> file."></li>
             <li data-html data-ko-html="<b>ZArchiver</b>(또는 Files by Google)로 파일을 열고 앱 목록에서 <b>Minecraft</b>를 선택합니다." data-en-html="Open it with <b>ZArchiver</b> (or Files by Google) and choose <b>Minecraft</b> from the app list."></li>
             <li data-html data-ko-html="마인크래프트를 실행해 <b>새 월드 만들기</b>(또는 기존 월드 편집)로 들어갑니다." data-en-html="Launch Minecraft and go to <b>Create New World</b> (or Edit an existing world)."></li>
             <li data-html data-ko-html="<b>리소스 팩</b>과 <b>행동 팩</b>에서 <code>고속도로 &amp; 자동차</code>를 모두 활성화합니다." data-en-html="Activate both the <b>Resource Pack</b> and <b>Behavior Pack</b> named <code>Highway &amp; Car</code>."></li>
@@ -2464,48 +2547,48 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             </button>
           </div>
           <div class="g-dl">
-            <button class="btn-outline" type="button" data-dl="bedrock">
+            <a class="btn-outline" href="downloads/highway-car-bedrock-1.1.1.mcaddon" download data-dl-track="bedrock">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span data-ko=".mcaddon 다운로드" data-en="Download .mcaddon">.mcaddon 다운로드</span>
-            </button>
+              <span data-ko=".mcaddon 다운로드 (v1.1.1)" data-en="Download .mcaddon (v1.1.1)">.mcaddon 다운로드 (v1.1.1)</span>
+            </a>
           </div>
         </div>
 
         <div class="card">
           <div class="g-head">
             <h2 class="h2" data-ko="Java 26.3 · Fabric (.jar)" data-en="Java 26.3 · Fabric (.jar)">Java 26.3 · Fabric (.jar)</h2>
-            <span class="g-badge gold">1.0.0</span>
+            <span class="g-badge gold">1.1.1</span>
           </div>
           <ol class="steps">
             <li data-html data-ko-html="<b>Fabric 공식 설치 관리자</b>로 Minecraft 26.3 프로필을 만듭니다(Fabric Loader 0.20.1+)." data-en-html="Create a Minecraft 26.3 profile with the <b>official Fabric installer</b> (Fabric Loader 0.20.1+)."></li>
             <li data-html data-ko-html="<b>Fabric API 0.170.0+26.3</b>을 내려받아 <code>.minecraft/mods</code> 폴더에 넣습니다." data-en-html="Download <b>Fabric API 0.170.0+26.3</b> and put it in the <code>.minecraft/mods</code> folder."></li>
-            <li data-html data-ko-html="<code>highway-car-1.0.0.jar</code>(26.3) 또는 26.4용 <code>highway-car-fabric-26.4-1.0.0.jar</code>를 같은 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-1.0.0.jar</code> (26.3) or <code>highway-car-fabric-26.4-1.0.0.jar</code> (26.4) into the same <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<code>highway-car-1.1.1.jar</code>(26.3) 또는 26.4용 <code>highway-car-fabric-26.4-1.1.1.jar</code>를 같은 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-1.1.1.jar</code> (26.3) or <code>highway-car-fabric-26.4-1.1.1.jar</code> (26.4) into the same <code>.minecraft/mods</code> folder."></li>
             <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Fabric 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Fabric profile with <b>Java 25</b>."></li>
           </ol>
           <div class="g-dl">
-            <button class="btn-outline" type="button" data-dl="fabric">
+            <a class="btn-outline" href="downloads/highway-car-1.1.1.jar" download data-dl-track="fabric">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span data-ko="Fabric .jar 다운로드" data-en="Download Fabric .jar">Fabric .jar 다운로드</span>
-            </button>
+              <span data-ko="Fabric .jar 다운로드 (v1.1.1)" data-en="Download Fabric .jar (v1.1.1)">Fabric .jar 다운로드 (v1.1.1)</span>
+            </a>
           </div>
         </div>
 
         <div class="card">
           <div class="g-head">
             <h2 class="h2" data-ko="Java 26.3 · Forge (.jar)" data-en="Java 26.3 · Forge (.jar)">Java 26.3 · Forge (.jar)</h2>
-            <span class="g-badge gold">1.0.0</span>
+            <span class="g-badge gold">1.1.1</span>
           </div>
           <ol class="steps">
             <li data-html data-ko-html="<b>Forge 26.3-66.1.13</b> 설치 관리자로 Minecraft 26.3 프로필을 만듭니다." data-en-html="Create a Minecraft 26.3 profile with the <b>Forge 26.3-66.1.13</b> installer."></li>
-            <li data-html data-ko-html="<code>highway-car-forge-1.0.0.jar</code>(26.3) 또는 26.4용 <code>highway-car-forge-26.4-1.0.0.jar</code>를 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-forge-1.0.0.jar</code> (26.3) or <code>highway-car-forge-26.4-1.0.0.jar</code> (26.4) into the <code>.minecraft/mods</code> folder."></li>
+            <li data-html data-ko-html="<code>highway-car-forge-1.1.1.jar</code>(26.3) 또는 26.4용 <code>highway-car-forge-26.4-1.1.1.jar</code>를 <code>.minecraft/mods</code> 폴더에 복사합니다." data-en-html="Copy <code>highway-car-forge-1.1.1.jar</code> (26.3) or <code>highway-car-forge-26.4-1.1.1.jar</code> (26.4) into the <code>.minecraft/mods</code> folder."></li>
             <li data-html data-ko-html="<b>Java 25</b>로 Minecraft 26.3 Forge 프로필을 실행합니다." data-en-html="Launch the Minecraft 26.3 Forge profile with <b>Java 25</b>."></li>
             <li data-ko="Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다." data-en="Do not put the Fabric and Forge jars in the same mods folder — install only one.">Fabric 버전과 Forge 버전은 같은 폴더에 같이 넣지 말고 하나만 설치합니다.</li>
           </ol>
           <div class="g-dl">
-            <button class="btn-outline" type="button" data-dl="forge">
+            <a class="btn-outline" href="downloads/highway-car-forge-1.1.1.jar" download data-dl-track="forge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span data-ko="Forge .jar 다운로드" data-en="Download Forge .jar">Forge .jar 다운로드</span>
-            </button>
+              <span data-ko="Forge .jar 다운로드 (v1.1.1)" data-en="Download Forge .jar (v1.1.1)">Forge .jar 다운로드 (v1.1.1)</span>
+            </a>
           </div>
         </div>
 
@@ -2559,7 +2642,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         </div>
         <div class="kv">
           <span class="k" data-ko="최신 버전" data-en="Latest Version">최신 버전</span>
-          <span class="v">Fabric 1.0.0 · Forge 1.0.0 (26.3 / 26.4) · Bedrock 1.0.5</span>
+          <span class="v">Fabric 1.1.1 · Forge 1.1.1 (26.3 / 26.4) · Bedrock 1.1.1</span>
         </div>
         <div class="kv stack">
           <span class="k" data-ko="포함 콘텐츠" data-en="Included Content">포함 콘텐츠</span>
@@ -2572,21 +2655,21 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 
         <div class="quick-title" data-ko="빠른 다운로드" data-en="QUICK DOWNLOAD">빠른 다운로드</div>
         <div class="quick">
-          <a class="quick-btn" href="downloads/highway-car-fabric-26.4-1.0.0.jar" download>
-            <span>Fabric 26.4 .jar</span><span class="q-file">344.7 KB</span>
+          <a class="quick-btn" href="downloads/highway-car-fabric-26.4-1.1.1.jar" download>
+            <span>Fabric 26.4 .jar</span><span class="q-file">345.8 KB</span>
           </a>
-          <a class="quick-btn" href="downloads/highway-car-forge-26.4-1.0.0.jar" download>
-            <span>Forge 26.4 .jar</span><span class="q-file">391.8 KB</span>
+          <a class="quick-btn" href="downloads/highway-car-forge-26.4-1.1.1.jar" download>
+            <span>Forge 26.4 .jar</span><span class="q-file">393.0 KB</span>
           </a>
-          <button class="quick-btn" type="button" data-dl="fabric">
-            <span>Fabric .jar</span><span class="q-file">343 KB</span>
-          </button>
-          <button class="quick-btn" type="button" data-dl="forge">
-            <span>Forge .jar</span><span class="q-file">389 KB</span>
-          </button>
-          <button class="quick-btn" type="button" data-dl="bedrock">
-            <span>Bedrock .mcaddon</span><span class="q-file">446 KB</span>
-          </button>
+          <a class="quick-btn" href="downloads/highway-car-1.1.1.jar" download data-dl-track="fabric">
+            <span>Fabric 26.3 .jar</span><span class="q-file">344.1 KB</span>
+          </a>
+          <a class="quick-btn" href="downloads/highway-car-forge-1.1.1.jar" download data-dl-track="forge">
+            <span>Forge 26.3 .jar</span><span class="q-file">390.2 KB</span>
+          </a>
+          <a class="quick-btn" href="downloads/highway-car-bedrock-1.1.1.mcaddon" download data-dl-track="bedrock">
+            <span>Bedrock .mcaddon v1.1.1</span><span class="q-file">449.0 KB</span>
+          </a>
         </div>
         <div class="other-mode">
           <div class="quick-title" data-ko="다른 모드" data-en="MORE MODES">다른 모드</div>
@@ -2752,8 +2835,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <div class="card">
           <h2 class="h2" data-ko="소개" data-en="About">소개</h2>
           <p class="about-p"
-             data-ko-html="<b>REAL HARVEST MOD</b>는 Minecraft 26.3 / 26.4에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.0.0) 세 가지로 제공됩니다."
-             data-en-html="<b>REAL HARVEST MOD</b> is a farming and cooking mod for Minecraft 26.3 / 26.4: grow real-world crops, wash and chop them, cook, and set tables and chairs. It includes 116 crops, 12 fruit trees, 7 processed ingredients, 8 kitchen stations, 500 world dishes, 3 tableware items and 200 tables and chairs. All 500 dishes use a <code>Cooking Table (cooking_table)</code>–only recipe type, so they never craft at the vanilla table; gather sink- and board-processed ingredients and right-click the Cooking Table to auto-craft any dish your inventory can make. It comes in three versions: Fabric, Forge (Java 26.3 / 26.4) and a Bedrock Addon (v1.0.0)."><b>REAL HARVEST MOD</b>는 Minecraft 26.3 / 26.4에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.0.0) 세 가지로 제공됩니다.</p>
+             data-ko-html="<b>REAL HARVEST MOD</b>는 Minecraft 26.3 / 26.4에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.1.0) 세 가지로 제공됩니다."
+             data-en-html="<b>REAL HARVEST MOD</b> is a farming and cooking mod for Minecraft 26.3 / 26.4: grow real-world crops, wash and chop them, cook, and set tables and chairs. It includes 116 crops, 12 fruit trees, 7 processed ingredients, 8 kitchen stations, 500 world dishes, 3 tableware items and 200 tables and chairs. All 500 dishes use a <code>Cooking Table (cooking_table)</code>–only recipe type, so they never craft at the vanilla table; gather sink- and board-processed ingredients and right-click the Cooking Table to auto-craft any dish your inventory can make. It comes in three versions: Fabric, Forge (Java 26.3 / 26.4) and a Bedrock Addon (v1.0.0)."><b>REAL HARVEST MOD</b>는 Minecraft 26.3 / 26.4에서 현실의 작물을 키우고, 씻고, 다지고, 요리하고, 식탁과 의자까지 꾸미는 농사·요리 모드입니다. 작물 116종과 과일나무 12종, 손질 재료 7종, 조리기구 8종, 세계 요리 500종, 식기 3종, 테이블·의자 200종이 들어 있습니다. 500종 요리는 모두 <code>요리용 작업대(cooking_table)</code> 전용이라 일반 작업대에서는 제작되지 않고, 싱크대·도마로 손질한 재료를 모아 요리용 작업대를 우클릭하면 인벤토리에서 만들 수 있는 요리를 자동으로 완성해 줍니다. Fabric·Forge(Java 26.3 / 26.4)와 Bedrock Addon(v1.1.0) 세 가지로 제공됩니다.</p>
           <div class="stat-row">
             <span class="stat"><b>116</b><span data-ko="종 작물" data-en="Crops">종 작물</span></span>
             <span class="stat"><b>500</b><span data-ko="종 세계 요리" data-en="World Dishes">종 세계 요리</span></span>
@@ -2920,17 +3003,18 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             <div class="dl-top">
               <svg class="dl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
               <div class="dl-head">
-                <h3 class="dl-title">Bedrock Addon <span class="plat-pill gold">v1.0.0</span></h3>
-                <p class="dl-meta">real-harvest-bedrock.mcaddon · 1.71 MB (1,788,146 bytes) · <span data-ko="버전 1.0.0" data-en="Version 1.0.0">버전 1.0.0</span></p>
+                <h3 class="dl-title">Bedrock Addon <span class="plat-pill gold">v1.1.0</span></h3>
+                <p class="dl-meta">real-harvest-bedrock-1.1.0.mcaddon · 1.70 MB (1,780,184 bytes) · <span data-ko="버전 1.1.0" data-en="Version 1.1.0">버전 1.1.0</span></p>
               </div>
             </div>
             <p class="dl-req">Minecraft Bedrock · @minecraft/server 2.0.0 · min_engine_version 1.21.90</p>
             <div class="dl-changes">
               <h4 data-ko="포함 콘텐츠 · 검증" data-en="What’s included · Verified">포함 콘텐츠 · 검증</h4>
               <ul>
+                <li data-ko="v1.1.0 — 작물 116개 파싱 오류 수정(체커보드로 깨지던 텍스처 문제 해결)" data-en="v1.1.0 — fixed parsing errors for all 116 crops (the checkerboard texture problem)">v1.1.0 — 작물 116개 파싱 오류 수정(체커보드로 깨지던 텍스처 문제 해결)</li>
                 <li data-ko="작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종" data-en="116 crops · 12 fruit trees · 7 processed ingredients · 8 kitchen stations · 3 tableware · 200 furniture">작물 116종 · 과일나무 12종 · 손질 재료 7종 · 조리기구 8종 · 식기 3종 · 가구 200종</li>
                 <li data-ko="세계 요리 500종 — rh:cooking_table 전용(rh_cooking_table 태그)" data-en="500 world dishes — rh:cooking_table only (rh_cooking_table tag)">세계 요리 500종 — rh:cooking_table 전용(rh_cooking_table 태그)</li>
-                <li data-ko="총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,211/1,211 통과" data-en="348 blocks · 754 items · 839 recipes · 1,211/1,211 static, ZIP and script checks passed">총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,211/1,211 통과</li>
+                <li data-ko="총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,212/1,212 통과" data-en="348 blocks · 754 items · 839 recipes · 1,212/1,212 static, ZIP and script checks passed">총 348블록 · 754아이템 · 839레시피 · 정적·ZIP·스크립트 검사 1,212/1,212 통과</li>
                 <li data-ko="행동 팩 + 리소스 팩 포함(.mcaddon) · 싱크대 씻기 · 도마 다지기 · 조리기구 8종 반응" data-en="Behavior + resource packs in one .mcaddon · sink washing · board chopping · all 8 station responses">행동 팩 + 리소스 팩 포함(.mcaddon) · 싱크대 씻기 · 도마 다지기 · 조리기구 8종 반응</li>
               </ul>
             </div>
@@ -2939,9 +3023,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
               <p data-ko="정적·ZIP·스크립트 검사 1,211/1,211을 통과했습니다. 실제 Bedrock 클라이언트 화면·지오메트리·조합 UI 표시는 기기에서 확인이 필요합니다." data-en="Passed 1,211/1,211 static, ZIP and script checks. Rendering, geometry and crafting UI on a real Bedrock client still need a check on your device.">정적·ZIP·스크립트 검사 1,211/1,211을 통과했습니다. 실제 Bedrock 클라이언트 화면·지오메트리·조합 UI 표시는 기기에서 확인이 필요합니다.</p>
             </div>
             <div class="dl-actions">
-              <a class="btn-green" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
+              <a class="btn-green" href="downloads/real-harvest-bedrock-1.1.0.mcaddon" download data-rhd="bedrock">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-                <span data-ko="다운로드" data-en="Download">다운로드</span> · 1.71 MB
+                <span data-ko="다운로드" data-en="Download">다운로드</span> · 1.70 MB
               </a>
               <span class="dl-count" data-rhcount="bedrock">내 브라우저 다운로드 0회</span>
             </div>
@@ -2955,11 +3039,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         <div class="card">
           <div class="g-head">
             <h2 class="h2" data-ko="Android · Bedrock (.mcaddon)" data-en="Android · Bedrock (.mcaddon)">Android · Bedrock (.mcaddon)</h2>
-            <span class="g-badge">v1.0.0</span>
+            <span class="g-badge">v1.1.0</span>
           </div>
           <p class="sub" data-ko="ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다." data-en="Open the file with a file manager like ZArchiver, import it into Minecraft, then activate the behavior and resource packs.">ZArchiver 같은 파일 관리 앱으로 열어 마인크래프트에 임포트한 뒤 행동 팩·리소스 팩을 활성화합니다.</p>
           <ol class="steps">
-            <li data-html data-ko-html="<code>real-harvest-bedrock.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>real-harvest-bedrock.mcaddon</code> file."></li>
+            <li data-html data-ko-html="<code>real-harvest-bedrock-1.1.0.mcaddon</code> 파일을 다운로드합니다." data-en-html="Download the <code>real-harvest-bedrock-1.1.0.mcaddon</code> file."></li>
             <li data-html data-ko-html="<b>ZArchiver</b>(또는 Files by Google)로 파일을 열고 앱 목록에서 <b>Minecraft</b>를 선택합니다." data-en-html="Open it with <b>ZArchiver</b> (or Files by Google) and choose <b>Minecraft</b> from the app list."></li>
             <li data-html data-ko-html="마인크래프트를 실행해 <b>새 월드 만들기</b>(또는 기존 월드 편집)로 들어갑니다." data-en-html="Launch Minecraft and go to <b>Create New World</b> (or Edit an existing world)."></li>
             <li data-html data-ko-html="<b>리소스 팩</b>과 <b>행동 팩</b>에서 <code>리얼 하베스트 모드</code>를 모두 활성화합니다." data-en-html="Activate both the <b>Resource Pack</b> and <b>Behavior Pack</b> named <code>Real Harvest Mod</code>."></li>
@@ -2969,9 +3053,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             <span data-ko="@minecraft/server 2.0.0 · min_engine_version 1.21.90 이상에서 동작합니다. 베드락은 싱크대·도마·조리기구 8종이 소모 없이 반응/연출 위주로 동작하며, 요리 500종은 요리용 작업대(rh:cooking_table)에서 제작합니다." data-en="Works on @minecraft/server 2.0.0 and min_engine_version 1.21.90+. On Bedrock the 8 stations respond with effects without consuming ingredients, and the 500 dishes are crafted at the Cooking Table (rh:cooking_table).">@minecraft/server 2.0.0 · min_engine_version 1.21.90 이상에서 동작합니다. 베드락은 싱크대·도마·조리기구 8종이 소모 없이 반응/연출 위주로 동작하며, 요리 500종은 요리용 작업대(rh:cooking_table)에서 제작합니다.</span>
           </p>
           <div class="g-dl">
-            <a class="btn-outline" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
+            <a class="btn-outline" href="downloads/real-harvest-bedrock-1.1.0.mcaddon" download data-rhd="bedrock">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-              <span data-ko=".mcaddon 다운로드" data-en="Download .mcaddon">.mcaddon 다운로드</span>
+              <span data-ko=".mcaddon 다운로드 (v1.1.0)" data-en="Download .mcaddon (v1.1.0)">.mcaddon 다운로드 (v1.1.0)</span>
             </a>
           </div>
         </div>
@@ -3055,7 +3139,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         </div>
         <div class="kv">
           <span class="k" data-ko="최신 버전" data-en="Latest Version">최신 버전</span>
-          <span class="v">Fabric 1.0.0 · Forge 1.0.0 (26.3 / 26.4) · Bedrock 1.0.0</span>
+          <span class="v">Fabric 1.0.0 · Forge 1.0.0 (26.3 / 26.4) · Bedrock 1.1.0</span>
         </div>
         <div class="kv stack">
           <span class="k" data-ko="포함 콘텐츠" data-en="Included Content">포함 콘텐츠</span>
@@ -3080,8 +3164,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           <a class="quick-btn" href="downloads/real-harvest-forge-1.0.0.jar" download data-rhd="forge">
             <span>Forge .jar</span><span class="q-file">1.84 MB</span>
           </a>
-          <a class="quick-btn" href="downloads/real-harvest-bedrock.mcaddon" download data-rhd="bedrock">
-            <span>Bedrock .mcaddon</span><span class="q-file">1.71 MB</span>
+          <a class="quick-btn" href="downloads/real-harvest-bedrock-1.1.0.mcaddon" download data-rhd="bedrock">
+            <span>Bedrock .mcaddon v1.1.0</span><span class="q-file">1.70 MB</span>
           </a>
         </div>
         <div class="other-mode">
@@ -3123,7 +3207,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="wed-hero-in">
         <div class="wed-badges">
           <span class="kp-badge">WED MOD</span>
-          <span class="kp-badge">v1.0.0</span>
+          <span class="kp-badge">v1.0.0 · Bedrock v1.1.0</span>
           <span class="kp-badge ghost">MINECRAFT 26.3 / 26.4 · JAVA</span>
           <span class="kp-badge ghost">FABRIC · FORGE · BEDROCK</span>
         </div>
@@ -3290,9 +3374,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       <div class="kp-card-head">
         <div>
           <h2 class="h2" id="wedDlTitle" data-ko="다운로드" data-en="Download">다운로드</h2>
-          <p class="sub" data-ko="Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드 — 26.4(Fabric 26.4 · Forge 26.4)와 26.3(Fabric 26.3 · Forge 26.3) 및 Bedrock 애드온을 제공합니다." data-en="Minecraft 26.4 (Deep Freeze) and 26.3 builds — Fabric 26.4 · Forge 26.4, Fabric 26.3 · Forge 26.3 and a Bedrock add-on.">Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드 — 26.4(Fabric 26.4 · Forge 26.4)와 26.3(Fabric 26.3 · Forge 26.3) 및 Bedrock 애드온을 제공합니다.</p>
+          <p class="sub" data-ko="Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드 — 26.4(Fabric 26.4 · Forge 26.4)와 26.3(Fabric 26.3 · Forge 26.3) 및 Bedrock 애드온 v1.1.0을 제공합니다. Bedrock v1.1.0은 슬래시 명령 등록 오류(ParameterLimit · NamespaceMismatch)를 수정하고 한국어 안내를 추가했습니다." data-en="Minecraft 26.4 (Deep Freeze) and 26.3 builds — Fabric 26.4 · Forge 26.4, Fabric 26.3 · Forge 26.3 and the Bedrock add-on v1.1.0. Bedrock v1.1.0 fixes the slash command registration errors (ParameterLimit · NamespaceMismatch) and adds Korean guidance.">Minecraft 26.4(Deep Freeze) 최신 빌드와 26.3 빌드 — 26.4(Fabric 26.4 · Forge 26.4)와 26.3(Fabric 26.3 · Forge 26.3) 및 Bedrock 애드온 v1.1.0을 제공합니다. Bedrock v1.1.0은 슬래시 명령 등록 오류(ParameterLimit · NamespaceMismatch)를 수정하고 한국어 안내를 추가했습니다.</p>
         </div>
-        <span class="kp-dur">v1.0.0</span>
+        <span class="kp-dur">Bedrock v1.1.0</span>
       </div>
       <div class="dl-ver latest" id="wedDl264">
         <div class="dl-ver-head">
@@ -3324,11 +3408,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
           <span>Forge 26.3 .jar (75.7 KB)</span>
         </a>
-        <a class="kp-dl-btn wed" href="downloads/wed-mod-bedrock.mcaddon" download>
+        <a class="kp-dl-btn wed" href="downloads/wed-mod-bedrock-1.1.0.mcaddon" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-          <span>Bedrock .mcaddon (73.7 KB)</span>
+          <span>Bedrock 1.1.0 .mcaddon (77.3 KB)</span>
         </a>
       </div>
+      <p class="kp-caution" data-ko="※ Bedrock v1.1.0 — /wed · /web이 Unknown command로 나오던 명령 등록 오류(ParameterLimit · NamespaceMismatch)를 수정하고 한국어 도움말을 추가했습니다. 설치 후 /wed 도움말을 입력해 보세요. (구버전 wed-mod-bedrock.mcaddon은 리미티드 에디션 탭에 보존되어 있습니다.)" data-en="※ Bedrock v1.1.0 — fixes the command registration errors (ParameterLimit · NamespaceMismatch) that made /wed · /web show Unknown command, and adds Korean help. After installing, try /wed 도움말. (The older wed-mod-bedrock.mcaddon is preserved in the Limited Edition tab.)">※ Bedrock v1.1.0 — /wed · /web이 Unknown command로 나오던 명령 등록 오류(ParameterLimit · NamespaceMismatch)를 수정하고 한국어 도움말을 추가했습니다. 설치 후 /wed 도움말을 입력해 보세요. (구버전 wed-mod-bedrock.mcaddon은 리미티드 에디션 탭에 보존되어 있습니다.)</p>
       <p class="kp-caution" data-ko="파일 구성 — Fabric: Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25 / Forge: Forge 26.3-66.1.13 · Java 25 / Bedrock: 행동 팩 2개(기본 · !채팅 Beta)를 담은 .mcaddon. 세 버전 모두 명령은 OP 레벨 2 이상 또는 싱글플레이 치트에서 동작합니다." data-en="Files — Fabric: Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25 / Forge: Forge 26.3-66.1.13 · Java 25 / Bedrock: .mcaddon with 2 behavior packs (basic · !chat Beta). Commands work at OP level 2+ or with single-player cheats in all three.">파일 구성 — Fabric: Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25 / Forge: Forge 26.3-66.1.13 · Java 25 / Bedrock: 행동 팩 2개(기본 · !채팅 Beta)를 담은 .mcaddon. 세 버전 모두 명령은 OP 레벨 2 이상 또는 싱글플레이 치트에서 동작합니다.</p>
 
       <div class="wed-guide-grid">
@@ -3351,7 +3436,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
             <span data-ko="Bedrock .mcaddon 설치" data-en="Bedrock .mcaddon Install">Bedrock .mcaddon 설치</span>
           </h3>
           <ol>
-            <li data-ko="wed-mod-bedrock.mcaddon을 ZArchiver · Files by Google로 열어 Minecraft로 가져옵니다. (Minecraft Bedrock 1.21.100+)" data-en="Open wed-mod-bedrock.mcaddon with ZArchiver · Files by Google and import it into Minecraft. (Minecraft Bedrock 1.21.100+)">wed-mod-bedrock.mcaddon을 ZArchiver · Files by Google로 열어 Minecraft로 가져옵니다. (Minecraft Bedrock 1.21.100+)</li>
+            <li data-ko="wed-mod-bedrock-1.1.0.mcaddon을 ZArchiver · Files by Google로 열어 Minecraft로 가져옵니다. (Minecraft Bedrock 1.21.100+)" data-en="Open wed-mod-bedrock-1.1.0.mcaddon with ZArchiver · Files by Google and import it into Minecraft. (Minecraft Bedrock 1.21.100+)">wed-mod-bedrock-1.1.0.mcaddon을 ZArchiver · Files by Google로 열어 Minecraft로 가져옵니다. (Minecraft Bedrock 1.21.100+)</li>
             <li data-ko="월드 설정 → 행동 팩에서 ‘WED MOD — 블럭 채우기와 엔티티 소환’을 활성화하면 실험 기능 없이 /wed · /web이 바로 동작합니다." data-en="Enable ‘WED MOD — 블럭 채우기와 엔티티 소환’ in World Settings → Behavior Packs and /wed · /web work right away without experiments.">월드 설정 → 행동 팩에서 ‘WED MOD — 블럭 채우기와 엔티티 소환’을 활성화하면 실험 기능 없이 /wed · /web이 바로 동작합니다.</li>
             <li data-ko="(선택) !wed · !web 채팅까지 쓰려면 실험 → Beta API를 켜고 ‘WED MOD !채팅 (Beta API 필요)’ 팩도 함께 활성화하세요. (Minecraft Bedrock 1.21.120+)" data-en="(Optional) For !wed · !web chat commands, turn on Experiments → Beta APIs and also enable the ‘WED MOD !채팅 (Beta API 필요)’ pack. (Minecraft Bedrock 1.21.120+)">(선택) !wed · !web 채팅까지 쓰려면 실험 → Beta API를 켜고 ‘WED MOD !채팅 (Beta API 필요)’ 팩도 함께 활성화하세요. (Minecraft Bedrock 1.21.120+)</li>
           </ol>
@@ -3858,6 +3943,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     renderSkyDetail();
     renderCarPlusCard();
     renderCpDetail();
+    renderLimitedPane();
+    renderLimitedDetail();
     renderAuthBoxes();
     renderLoginGateMsg();
     if (VIEW === 'rp') document.title = (lang === 'en' ? 'txt Resource Pack' : 'txt 리소스팩') + ' — NEVERSUB MOD';
@@ -3867,6 +3954,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (VIEW === 'cp') document.title = (lang === 'en' ? 'CAR+ MOD — CAR MOD Expansion' : 'CAR+ MOD (카+ 모드) — CAR MOD 확장팩') + ' — NEVERSUB MOD';
     if (VIEW === 'wed') document.title = (lang === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD';
     if (VIEW === 'snpc') document.title = (lang === 'en' ? 'SNPC MOD — /snpc Custom NPC Shop & Trade Editor' : 'SNPC MOD — /snpc 커스텀 NPC 상점·거래 편집') + ' — NEVERSUB MOD';
+    if (VIEW === 'lim') document.title = (LIMITED_TITLES[LIMITED_ID] || 'Limited Edition') + ' — NEVERSUB MOD';
+    if (VIEW === 'list' && LIST_TAB === 'limited') document.title = (lang === 'en' ? 'Limited Edition' : '리미티드 에디션') + ' — NEVERSUB MOD (네버서브모드)';
   }
 
   /* ==========================================================
@@ -4060,60 +4149,60 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
      ========================================================== */
   var DOWNLOADS = [
     {
-      key:'fabric', title:'Fabric', pill:{ ko:'Java 26.3', en:'Java 26.3' }, pillGold:false,
-      file:'highway-car-1.0.0.jar', bytes:351240, sizeLabel:'343 KB', version:'1.0.0',
+      key:'fabric', title:'Fabric', pill:{ ko:'Java 26.3 · v1.1.1', en:'Java 26.3 · v1.1.1' }, pillGold:false,
+      file:'highway-car-1.1.1.jar', bytes:352388, sizeLabel:'344.1 KB', version:'1.1.1',
       req:'Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25',
       changes:{
-        ko:['29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
-            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호)',
-            '모든 계단 앉기(투명 좌석 엔티티) · 작은/큰 테이블(상판 13px)',
-            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 고퀄 바퀴·자전거·데저트 이글'],
-        en:['29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
-            'Green placement preview · auto-clears obstacles (keeps existing roads)',
-            'Sit on any stairs (invisible seat entity) · small/large tables (13px top)',
-            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · premium wheel, bicycle, Desert Eagle']
+        ko:['v1.1.1 — 크리에이티브 새 탭 「고속도로 & 도로 블록」 (블록 25종을 한 탭에 모음)',
+            'v1.1.0 — 차 3종 1.45배 확대 · 다리 96칸/교각 48깊이/낮은 섬 착륙 · 회전 반지름 11칸 원호 · 횡단보도 6×5칸 · 인도 3칸 폭',
+            '29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
+            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호) · 모든 계단 앉기 · 작은/큰 테이블'],
+        en:['v1.1.1 — new creative tab “Highway & Road Blocks” (all 25 blocks in one tab)',
+            'v1.1.0 — 1.45× cars · 96-block bridges with 48-deep pillars and low-island landing · 11-block-radius arc turns · 6×5 crosswalks · 3-wide sidewalks',
+            '29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
+            'Green placement preview · auto-clears obstacles (keeps existing roads) · sit on any stairs · small/large tables']
       },
       warn:{
-        ko:'헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
-        en:'Passed block, item and recipe registration and server tests on headless 26.3 servers. In-game rendering, aiming and driving feel still need a check on your device.'
+        ko:'헤드리스 26.4 Fabric 서버에서 블록·아이템·레시피 등록, 새 블록 탭 25종, 도로·다리·횡단보도·인도 설치와 서버 테스트를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
+        en:'Passed block, item and recipe registration, the new 25-block tab, and road, bridge, crosswalk and sidewalk placement tests on a headless 26.4 Fabric server. In-game rendering, aiming and driving feel still need a check on your device.'
       }
     },
     {
-      key:'forge', title:'Forge', pill:{ ko:'Java 26.3', en:'Java 26.3' }, pillGold:false,
-      file:'highway-car-forge-1.0.0.jar', bytes:398320, sizeLabel:'389 KB', version:'1.0.0',
+      key:'forge', title:'Forge', pill:{ ko:'Java 26.3 · v1.1.1', en:'Java 26.3 · v1.1.1' }, pillGold:false,
+      file:'highway-car-forge-1.1.1.jar', bytes:399543, sizeLabel:'390.2 KB', version:'1.1.1',
       req:'Forge 26.3-66.1.13 · Java 25',
       changes:{
-        ko:['29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
-            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호)',
-            '모든 계단 앉기(투명 좌석 엔티티) · 작은/큰 테이블(상판 13px)',
-            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 고퀄 바퀴·자전거·데저트 이글'],
-        en:['29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
-            'Green placement preview · auto-clears obstacles (keeps existing roads)',
-            'Sit on any stairs (invisible seat entity) · small/large tables (13px top)',
-            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · premium wheel, bicycle, Desert Eagle']
+        ko:['v1.1.1 — 크리에이티브 새 탭 「고속도로 & 도로 블록」 (블록 25종을 한 탭에 모음)',
+            'v1.1.0 — 차 3종 1.45배 확대 · 다리 96칸/교각 48깊이/낮은 섬 착륙 · 회전 반지름 11칸 원호 · 횡단보도 6×5칸 · 인도 3칸 폭',
+            '29종 레시피: 자동차 3종·도로·2차선/4차선·교차로·회전교차로·인도·자전거도로·브릿지·데저트 이글·테이블',
+            '초록 미리보기 · 설치형 장애물 자동 제거(기존 도로 보호) · 모든 계단 앉기 · 작은/큰 테이블'],
+        en:['v1.1.1 — new creative tab “Highway & Road Blocks” (all 25 blocks in one tab)',
+            'v1.1.0 — 1.45× cars · 96-block bridges with 48-deep pillars and low-island landing · 11-block-radius arc turns · 6×5 crosswalks · 3-wide sidewalks',
+            '29 recipes: 3 cars, roads, 2-lane/4-lane, intersections, roundabout, sidewalks, bike paths, bridge, Desert Eagle, tables',
+            'Green placement preview · auto-clears obstacles (keeps existing roads) · sit on any stairs · small/large tables']
       },
       warn:{
-        ko:'헤드리스 26.3 서버에서 블록·아이템·레시피 등록과 서버 테스트(하네스 200/200, RCON 24/24)를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
-        en:'Passed block, item and recipe registration and server tests on headless 26.3 servers (harness 200/200, RCON 24/24). In-game rendering, aiming and driving feel still need a check on your device.'
+        ko:'헤드리스 26.4 Forge 서버에서 모드 초기화·Done과 블록 설치, 새 블록 탭 25종을 확인하고 서버 테스트를 통과했습니다. 실제 인게임 렌더링·조준·주행 감각은 기기에서 확인이 필요합니다.',
+        en:'Confirmed mod init, Done, block placement and the new 25-block tab on a headless 26.4 Forge server, with server tests passing. In-game rendering, aiming and driving feel still need a check on your device.'
       }
     },
     {
-      key:'bedrock', title:'Bedrock Addon', pill:{ ko:'v1.0.5', en:'v1.0.5' }, pillGold:true,
-      file:'highway-car-bedrock.mcaddon', bytes:456442, sizeLabel:'446 KB', version:'1.0.5',
+      key:'bedrock', title:'Bedrock Addon', pill:{ ko:'v1.1.1', en:'v1.1.1' }, pillGold:true,
+      file:'highway-car-bedrock-1.1.1.mcaddon', bytes:459724, sizeLabel:'449.0 KB', version:'1.1.1',
       req:'Minecraft 26.3 (Bedrock) · @minecraft/server 2.0.0',
       changes:{
-        ko:['34개 블록 · 8개 아이템 · 8개 엔티티 · 29종 레시피(도형 27 + 무형 2)',
-            '초록 미리보기 · 설치형 장애물 자동 제거 · 넘기 불가 중앙선',
-            '모든 계단 앉기(투명 좌석 엔티티 hw:seat) · 작은/큰 테이블(상판 13px)',
-            '2차선 교차로·회전교차로·경사/좌우회전 인도 6종 · 데저트 이글·고퀄 바퀴·자전거'],
-        en:['34 blocks · 8 items · 8 entities · 29 recipes (27 shaped + 2 shapeless)',
-            'Green placement preview · auto-clears obstacles · uncrossable center line',
-            'Sit on any stairs (invisible seat entity hw:seat) · small/large tables (13px top)',
-            '2-lane intersection, roundabout, 6 sloped/turn sidewalk variants · Desert Eagle, premium wheel, bicycle']
+        ko:['v1.1.1 — hw:wide_road(큰 도로) 파싱 오류 수정(블록 상태 16개 제한) · 새 「고속도로 & 도로 블록」 그룹에 34개 블록 모음',
+            'v1.1.0 — 차 3종 1.45배 · 다리 96칸/교각 48깊이/낮은 섬 착륙 · 회전 반지름 11칸 원호 · 횡단보도 6×5칸 · 인도 3칸',
+            '34개 블록 · 8개 아이템 · 8개 엔티티 · 29종 레시피(도형 27 + 무형 2)',
+            '초록 미리보기 · 설치형 장애물 자동 제거 · 넘기 불가 중앙선 · 계단 앉기(hw:seat) · 작은/큰 테이블'],
+        en:['v1.1.1 — fixed hw:wide_road parsing (16-value block state limit) · new “Highway & Road Blocks” group with all 34 blocks',
+            'v1.1.0 — 1.45× cars · 96-block bridges with 48-deep pillars and low-island landing · 11-block-radius arc turns · 6×5 crosswalks · 3-wide sidewalks',
+            '34 blocks · 8 items · 8 entities · 29 recipes (27 shaped + 2 shapeless)',
+            'Green placement preview · auto-clears obstacles · uncrossable center line · stair sitting (hw:seat) · small/large tables']
       },
       warn:{
-        ko:'베드락은 R키 감지를 지원하지 않아 사용 = 발사, 웅크리기 + 사용 = 장전입니다. 탄약은 핫바 위 액션바에 표시됩니다. 정적·ZIP·스크립트 구문 검증을 통과했고 실제 인게임 실행은 기기에서 확인이 필요합니다.',
-        en:'Bedrock cannot detect an R key, so Use = fire and Sneak + Use = reload. Ammo shows on the action bar above the hotbar. Static, ZIP and script syntax checks pass; in-game play still needs a check on your device.'
+        ko:'베드락은 R키 감지를 지원하지 않아 사용 = 발사, 웅크리기 + 사용 = 장전입니다. 탄약은 핫바 위 액션바에 표시됩니다. BDS 1.26.71.1에서 34개 블록 전부 배치 확인, 블록 정의 오류 0건을 통과했고 실제 인게임 실행은 기기에서 확인이 필요합니다.',
+        en:'Bedrock cannot detect an R key, so Use = fire and Sneak + Use = reload. Ammo shows on the action bar above the hotbar. All 34 blocks placed on BDS 1.26.71.1 with zero block-definition errors; in-game play still needs a check on your device.'
       }
     }
   ];
@@ -4160,9 +4249,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         '</div>' +
         '<div class="dl-warn">' + ICON_WARN + '<p>' + esc(d.warn[LANG]) + '</p></div>' +
         '<div class="dl-actions">' +
-          '<button class="btn-green" type="button" data-dl="' + d.key + '">' + ICON_DL +
+          '<a class="btn-green" href="downloads/' + esc(d.file) + '" download data-dl-track="' + d.key + '">' + ICON_DL +
             '<span>' + esc(L({ko:'다운로드', en:'Download'})) + ' · ' + esc(d.sizeLabel) + '</span>' +
-          '</button>' +
+          '</a>' +
           '<span class="dl-count" data-count="' + d.key + '">' + esc(countText) + '</span>' +
         '</div>' +
       '</article>';
@@ -4240,7 +4329,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     document.head.appendChild(s);
   }
   function preloadDownloads(){
-    ['fabric', 'forge', 'bedrock'].forEach(function(k){ ensureDl(k, function(){}); });
+    /* 1.1.1부터 CAR MOD 다운로드 카드는 downloads/ 직접 링크를 사용합니다 (구 media/dl_*.js 번들 미사용). */
   }
   function startDownload(key){
     var d = DL_BY_KEY[key];
@@ -4490,6 +4579,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   var VIEW = 'list';
   var LIST_TAB = 'mods';
   var MOD_ID = null;
+  var LIMITED_ID = null;
   var TAB_STATE = { car: 'desc', rh: 'desc' };
   var NAV_LABELS = {
     car: { trailer: { ko:'트레일러', en:'Trailer' }, recipes: { ko:'레시피', en:'Recipes' } },
@@ -4509,6 +4599,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (h === '#admin') return { view: 'admin' };
     if (h === '#maps') return { view: 'list', tab: 'maps' };
     if (h === '#packs' || h === '#resource-packs') return { view: 'list', tab: 'packs' };
+    if (h === '#limited' || h === '#limited-edition') return { view: 'list', tab: 'limited' };
+    if (h === '#limited-cape' || h === '#limited-cape-preview') return { view: 'lim', lid: 'cape' };
+    if (h === '#limited-car-legacy' || h === '#limited-car') return { view: 'lim', lid: 'car' };
+    if (h === '#limited-rh-legacy' || h === '#limited-rh') return { view: 'lim', lid: 'rh' };
+    if (h === '#limited-wed-legacy' || h === '#limited-wed') return { view: 'lim', lid: 'wed' };
     if (h === '#txt-resource-pack' || h === '#txt-rp') return { view: 'rp' };
     if (h === '#korea-peninsula' || h === '#kp') return { view: 'kp' };
     if (h === '#japan-map' || h === '#jp') return { view: 'jp' };
@@ -4536,11 +4631,12 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (typeof route === 'string') route = { view: route };
     route = route || { view: 'list' };
     var view = route.view;
-    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc' && view !== 'cp' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp' && view !== 'jp' && view !== 'rp' && view !== 'sky') view = 'list';
+    if (view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc' && view !== 'cp' && view !== 'submit' && view !== 'admin' && view !== 'mod' && view !== 'kp' && view !== 'jp' && view !== 'rp' && view !== 'sky' && view !== 'lim') view = 'list';
     VIEW = view;
     MOD_ID = view === 'mod' ? route.docId : null;
+    LIMITED_ID = view === 'lim' ? (route.lid || 'cape') : null;
     var isList = view === 'list';
-    LIST_TAB = (isList && route.tab === 'maps') ? 'maps' : ((isList && route.tab === 'packs') ? 'packs' : 'mods');
+    LIST_TAB = (isList && route.tab === 'maps') ? 'maps' : ((isList && route.tab === 'packs') ? 'packs' : ((isList && route.tab === 'limited') ? 'limited' : 'mods'));
     var plain = view !== 'car' && view !== 'rh' && view !== 'wed' && view !== 'snpc';
     document.body.classList.toggle('is-list', plain);
     var listEl = document.getElementById('view-list');
@@ -4556,9 +4652,11 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     var rpEl = document.getElementById('view-rp');
     var skyEl = document.getElementById('view-sky');
     var cpEl = document.getElementById('view-cp');
+    var limEl = document.getElementById('view-limited-detail');
     var modsPane = document.getElementById('modsPane');
     var mapsPane = document.getElementById('mapsPane');
     var packsPane = document.getElementById('packsPane');
+    var limitedPane = document.getElementById('limitedPane');
     if (listEl) listEl.hidden = !isList;
     if (carEl) carEl.hidden = view !== 'car';
     if (rhEl) rhEl.hidden = view !== 'rh';
@@ -4572,6 +4670,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (rpEl) rpEl.hidden = view !== 'rp';
     if (skyEl) skyEl.hidden = view !== 'sky';
     if (cpEl) cpEl.hidden = view !== 'cp';
+    if (limEl) limEl.hidden = view !== 'lim';
     if (view !== 'kp') {
       var kpVid = document.querySelector('#view-kp video');
       if (kpVid && !kpVid.paused) { try { kpVid.pause(); } catch (e) {} }
@@ -4596,6 +4695,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (modsPane) modsPane.hidden = LIST_TAB !== 'mods';
     if (mapsPane) mapsPane.hidden = LIST_TAB !== 'maps';
     if (packsPane) packsPane.hidden = LIST_TAB !== 'packs';
+    if (limitedPane) limitedPane.hidden = LIST_TAB !== 'limited';
     $$('.hub-tab').forEach(function(b){
       var on = b.getAttribute('data-list-tab') === LIST_TAB;
       b.classList.toggle('on', on);
@@ -4620,12 +4720,15 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       renderPacksPane();
       renderSkyblockCard();
       renderCarPlusCard();
+      renderLimitedPane();
     } else if (view === 'rp') {
       renderPackDetail();
     } else if (view === 'sky') {
       renderSkyDetail();
     } else if (view === 'cp') {
       renderCpDetail();
+    } else if (view === 'lim') {
+      renderLimitedDetail();
     } else if (view === 'submit') {
       openSubmitView();
     } else if (view === 'admin') {
@@ -4638,7 +4741,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
           ? ((LANG === 'en' ? 'Maps' : '맵') + ' — NEVERSUB MOD (네버서브모드)')
           : LIST_TAB === 'packs'
             ? ((LANG === 'en' ? 'Resource Packs' : '리소스 팩') + ' — NEVERSUB MOD (네버서브모드)')
-            : 'NEVERSUB MOD (네버서브모드) — CAR MOD · CAR+ MOD · REAL HARVEST MOD · WED MOD · SNPC MOD')
+            : LIST_TAB === 'limited'
+              ? ((LANG === 'en' ? 'Limited Edition' : '리미티드 에디션') + ' — NEVERSUB MOD (네버서브모드)')
+              : 'NEVERSUB MOD (네버서브모드) — CAR MOD · CAR+ MOD · REAL HARVEST MOD · WED MOD · SNPC MOD')
+      : view === 'lim' ? ((LIMITED_TITLES[LIMITED_ID] || 'Limited Edition') + ' — NEVERSUB MOD')
       : view === 'car' ? 'CAR MOD (자동차 모드) — NEVERSUB MOD'
       : view === 'rh' ? 'REAL HARVEST MOD (리얼 하베스트 모드) — NEVERSUB MOD'
       : view === 'wed' ? ((LANG === 'en' ? 'WED MOD — /wed · /web Building & Summon Mod' : 'WED MOD — /wed · /web 건축·소환 모드') + ' — NEVERSUB MOD')
@@ -5450,7 +5556,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       renderAdminView();
       if (FB.user) loadAdminData(true);
     }
-    if (VIEW === 'list') { renderCommunity(); renderPacksPane(); }
+    if (VIEW === 'list') { renderCommunity(); renderPacksPane(); renderLimitedPane(); }
+    if (VIEW === 'lim') renderLimitedDetail();
     if (VIEW === 'mod') renderModDetail();
     if (VIEW === 'rp') renderPackDetail();
     renderSkyblockCard();
@@ -7314,16 +7421,16 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         '<div class="wed-guide-card">' +
           '<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v10H4z"/><path d="M8 7v10M16 7v10"/></svg><span>' + (ko ? 'Java 26.3 · Fabric / Forge 설치' : 'Java 26.3 · Fabric / Forge Install') + '</span></h3>' +
           '<ol>' +
-            '<li>' + (ko ? '먼저 <a class="kp-inline-link" href="#car-mod">CAR MOD</a>를 받아 .minecraft/mods 폴더에 넣습니다 — Fabric이면 highway-car-1.0.0.jar, Forge면 highway-car-forge-1.0.0.jar.' : 'First download <a class="kp-inline-link" href="#car-mod">CAR MOD</a> and put it in the .minecraft/mods folder — highway-car-1.0.0.jar for Fabric, highway-car-forge-1.0.0.jar for Forge.') + '</li>' +
+            '<li>' + (ko ? '먼저 <a class="kp-inline-link" href="#car-mod">CAR MOD</a>를 받아 .minecraft/mods 폴더에 넣습니다 — Fabric이면 highway-car-1.1.1.jar, Forge면 highway-car-forge-1.1.1.jar.' : 'First download <a class="kp-inline-link" href="#car-mod">CAR MOD</a> and put it in the .minecraft/mods folder — highway-car-1.1.1.jar for Fabric, highway-car-forge-1.1.1.jar for Forge.') + '</li>' +
             '<li>' + (ko ? '같은 mods 폴더에 이 확장팩을 함께 넣습니다 — Fabric이면 car-mod-expansion-fabric-1.0.0.jar, Forge면 car-mod-expansion-forge-1.0.0.jar. 두 파일이 모두 있어야 실행됩니다.' : 'Put this expansion in the same mods folder — car-mod-expansion-fabric-1.0.0.jar for Fabric, car-mod-expansion-forge-1.0.0.jar for Forge. Both files must be present to run.') + '</li>' +
             '<li>' + (ko ? 'Fabric은 Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25, Forge는 Forge 26.3-66.1.13 · Java 25 프로필을 사용합니다.' : 'Use Fabric Loader 0.20.1+ · Fabric API 0.170.0+26.3 · Java 25 for Fabric, or Forge 26.3-66.1.13 · Java 25 for Forge.') + '</li>' +
-            '<li>' + (ko ? '26.4(Deep Freeze)는 26.4용 jar 두 개 — CAR MOD <code>highway-car-fabric-26.4-1.0.0.jar</code>(또는 <code>highway-car-forge-26.4-1.0.0.jar</code>)와 이 확장팩 <code>car-mod-expansion-fabric-26.4-1.0.0.jar</code>(또는 <code>car-mod-expansion-forge-26.4-1.0.0.jar</code>) — 를 같은 mods 폴더에 넣고 Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4(또는 Forge 26.4-67.0.8) · Java 25로 실행합니다.' : 'For Minecraft 26.4 (Deep Freeze), put the two 26.4 jars in the same mods folder — CAR MOD <code>highway-car-fabric-26.4-1.0.0.jar</code> (or <code>highway-car-forge-26.4-1.0.0.jar</code>) and this expansion <code>car-mod-expansion-fabric-26.4-1.0.0.jar</code> (or <code>car-mod-expansion-forge-26.4-1.0.0.jar</code>) — and run with Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4 (or Forge 26.4-67.0.8) · Java 25.') + '</li>' +
+            '<li>' + (ko ? '26.4(Deep Freeze)는 26.4용 jar 두 개 — CAR MOD <code>highway-car-fabric-26.4-1.1.1.jar</code>(또는 <code>highway-car-forge-26.4-1.1.1.jar</code>)와 이 확장팩 <code>car-mod-expansion-fabric-26.4-1.0.0.jar</code>(또는 <code>car-mod-expansion-forge-26.4-1.0.0.jar</code>) — 를 같은 mods 폴더에 넣고 Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4(또는 Forge 26.4-67.0.8) · Java 25로 실행합니다.' : 'For Minecraft 26.4 (Deep Freeze), put the two 26.4 jars in the same mods folder — CAR MOD <code>highway-car-fabric-26.4-1.1.1.jar</code> (or <code>highway-car-forge-26.4-1.1.1.jar</code>) and this expansion <code>car-mod-expansion-fabric-26.4-1.0.0.jar</code> (or <code>car-mod-expansion-forge-26.4-1.0.0.jar</code>) — and run with Fabric Loader 0.20.1+ · Fabric API 0.169.4+26.4 (or Forge 26.4-67.0.8) · Java 25.') + '</li>' +
           '</ol>' +
         '</div>' +
         '<div class="wed-guide-card">' +
           '<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg><span>' + (ko ? 'Bedrock 설치' : 'Bedrock Install') + '</span></h3>' +
           '<ol>' +
-            '<li>' + (ko ? '기존 CAR MOD Bedrock 애드온(highway-car-bedrock.mcaddon)을 <a class="kp-inline-link" href="#car-mod">CAR MOD</a> 페이지에서 받아 가져옵니다.' : 'Get the existing CAR MOD Bedrock add-on (highway-car-bedrock.mcaddon) from the <a class="kp-inline-link" href="#car-mod">CAR MOD</a> page and import it.') + '</li>' +
+            '<li>' + (ko ? 'CAR MOD Bedrock 애드온(highway-car-bedrock-1.1.1.mcaddon)을 <a class="kp-inline-link" href="#car-mod">CAR MOD</a> 페이지에서 받아 가져옵니다.' : 'Get the CAR MOD Bedrock add-on (highway-car-bedrock-1.1.1.mcaddon) from the <a class="kp-inline-link" href="#car-mod">CAR MOD</a> page and import it.') + '</li>' +
             '<li>' + (ko ? '이 확장팩(car-mod-expansion-bedrock.mcaddon)도 가져온 뒤, 월드 설정에서 두 팩을 함께 활성화합니다.' : 'Import this expansion (car-mod-expansion-bedrock.mcaddon), then enable both packs together in the world settings.') + '</li>' +
             '<li>' + (ko ? '확장팩은 별도 UUID로 하드 의존하지 않아 CAR MOD 업데이트와 충돌하지 않습니다. CAR MOD가 없으면 hw:* 재료가 없어 조합이 되지 않습니다.' : 'The expansion uses its own UUIDs with no hard dependency, so CAR MOD updates will not clash. Without CAR MOD the hw:* ingredients do not exist and crafting cannot proceed.') + '</li>' +
           '</ol>' +
@@ -7370,6 +7477,366 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     var mb = document.getElementById('menuBtn');
     if (!mm.hidden) { mm.hidden = true; mb.setAttribute('aria-expanded', 'false'); }
   }
+  /* ==========================================================
+     리미티드 에디션 (#limited) — 쿠폰 코드 SHA-256 잠금
+     ========================================================== */
+  var LIMITED_KEY = 'nsm_limited_unlocked';
+  var LIMITED_SHA256 = 'a364ac8e948a4540d32d535b459f361fc5c6d2fd5105b9931c67f290d642a21a';
+  var LIMITED_MSG = null;
+  var LIMITED_LOCK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  var LIMITED_DL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>';
+  var LIMITED_TITLES = {
+    cape: 'NEVERSUB Limited Cape',
+    car: 'CAR MOD Legacy',
+    rh: 'REAL HARVEST Bedrock Legacy',
+    wed: 'WED MOD Bedrock Legacy'
+  };
+
+  function isLimitedUnlocked(){
+    return LS.get(LIMITED_KEY) === '1' || isAdmin();
+  }
+
+  var LIMITED_CARDS = [
+    {
+      id:'cape', hash:'#limited-cape', thumb:'media/neversub-limited-cape-preview.png',
+      badge:'LIMITED', badgeCls:'limited', title:'NEVERSUB Limited Cape', ver:'LIMITED',
+      kicker:'NEVERSUB LIMITED CAPE · OPTIFINE-STYLE CAPE · 64×32 PNG',
+      alt:{ ko:'NEVERSUB Limited Cape 미리보기 — 다크·에메랄드 초록·골드 N 픽셀 망토를 멘 캐릭터와 망토 원본', en:'NEVERSUB Limited Cape preview — a character wearing the dark, emerald green and gold N pixel cape beside the flat cape' },
+      desc:{
+        ko:'다크 + 에메랄드 초록 + 골드 N 픽셀 망토 — OptiFine 스타일 전용 망토(표준 64×32 PNG) 시안. Bedrock팩은 추후 추가됩니다.',
+        en:'A dark + emerald green + gold N pixel cape — OptiFine-style exclusive cape (standard 64×32 PNG) concept. A Bedrock pack will be added later.'
+      },
+      chips:[
+        { ko:'OptiFine 스타일 전용 망토', en:'OptiFine-style exclusive cape' },
+        { ko:'표준 64×32 PNG', en:'Standard 64×32 PNG' },
+        { ko:'Bedrock팩 추후 추가', en:'Bedrock pack coming later', gold:true }
+      ]
+    },
+    {
+      id:'car', hash:'#limited-car-legacy', thumb:'media/hero.jpg',
+      badge:'LEGACY', badgeCls:'legacy', title:'CAR MOD Legacy', ver:'v1.0.0 / v1.0.5',
+      kicker:'CAR MOD LEGACY ARCHIVE · JAVA 26.3 / 26.4 · BEDROCK 1.0.5',
+      alt:{ ko:'CAR MOD Legacy 구버전 미리보기', en:'CAR MOD Legacy preview' },
+      desc:{
+        ko:'구버전 CAR MOD 아카이브 — Java 26.3 / 26.4 v1.0.0 4종과 Bedrock v1.0.5. 차 1.45배 · 96칸 다리 · R=11 원호 회전 · 6×5 횡단보도 · 3칸 인도 · 「고속도로 & 도로 블록」 탭 이전 버전입니다.',
+        en:'Old CAR MOD archive — four Java 26.3 / 26.4 v1.0.0 builds and Bedrock v1.0.5, from before the 1.45× cars, 96-block bridges, R=11 arc turns, 6×5 crosswalks, 3-wide sidewalks and the Highway & Road Blocks tab.'
+      },
+      chips:[
+        { ko:'Java 26.3 / 26.4 v1.0.0', en:'Java 26.3 / 26.4 v1.0.0' },
+        { ko:'Bedrock v1.0.5', en:'Bedrock v1.0.5' },
+        { ko:'구버전 · 버그버전 아카이브', en:'Legacy / buggy version archive', gold:true }
+      ]
+    },
+    {
+      id:'rh', hash:'#limited-rh-legacy', thumb:'media/rh_hero.jpg',
+      badge:'LEGACY', badgeCls:'legacy', title:'REAL HARVEST Bedrock Legacy', ver:'v1.0.0',
+      kicker:'REAL HARVEST MOD · BEDROCK LEGACY · v1.0.0',
+      alt:{ ko:'REAL HARVEST MOD Bedrock Legacy 구버전 미리보기', en:'REAL HARVEST MOD Bedrock Legacy preview' },
+      desc:{
+        ko:'작물 116개 파싱 오류가 있던 구버전 Bedrock 애드온(real-harvest-bedrock.mcaddon). 텍스처가 보라·검정 체커보드로 깨지던 버전입니다.',
+        en:'The older Bedrock add-on with parsing errors for all 116 crops (real-harvest-bedrock.mcaddon) — the version whose textures broke into purple-black checkerboards.'
+      },
+      chips:[
+        { ko:'Bedrock .mcaddon', en:'Bedrock .mcaddon' },
+        { ko:'v1.0.0', en:'v1.0.0' },
+        { ko:'작물 116개 파싱 오류 · 구버전', en:'116-crop parsing bug · legacy', gold:true }
+      ]
+    },
+    {
+      id:'wed', hash:'#limited-wed-legacy', thumb:'media/wed_hero.jpg',
+      badge:'LEGACY', badgeCls:'legacy', title:'WED MOD Bedrock Legacy', ver:'v1.0.0',
+      kicker:'WED MOD · BEDROCK LEGACY · v1.0.0',
+      alt:{ ko:'WED MOD Bedrock Legacy 구버전 미리보기', en:'WED MOD Bedrock Legacy preview' },
+      desc:{
+        ko:'커스텀 명령어가 등록되지 않아 /wed · /web이 Unknown command로 나오던 구버전 Bedrock 애드온(wed-mod-bedrock.mcaddon).',
+        en:'The older Bedrock add-on (wed-mod-bedrock.mcaddon) whose custom commands were not registered, so /wed · /web showed Unknown command.'
+      },
+      chips:[
+        { ko:'Bedrock .mcaddon', en:'Bedrock .mcaddon' },
+        { ko:'v1.0.0', en:'v1.0.0' },
+        { ko:'명령어 미등록 · 구버전', en:'Commands not registered · legacy', gold:true }
+      ]
+    }
+  ];
+
+  function limitedCardHtml(c, unlocked){
+    var ko = LANG !== 'en';
+    var chips = '';
+    c.chips.forEach(function(ch){
+      chips += '<span class="mc-chip' + (ch.gold ? ' gold' : '') + '">' + esc(L(ch)) + '</span>';
+    });
+    var thumb = '<span class="mc-thumb">' +
+      '<img src="' + esc(c.thumb) + '" alt="' + esc(L(c.alt)) + '" loading="lazy">' +
+      '<span class="mc-badge ' + c.badgeCls + '">' + esc(c.badge) + '</span>' +
+      (unlocked ? '' : '<span class="limited-lock-tag">LOCKED · COUPON</span><span class="pack-lock">' + LIMITED_LOCK_SVG + '</span>') +
+    '</span>';
+    var body = '<span class="mc-body">' +
+      '<span class="mc-head"><b class="mc-name">' + esc(c.title) + '</b><span class="mc-ver">' + esc(c.ver) + '</span></span>' +
+      '<span class="mc-kicker">' + esc(c.kicker) + '</span>' +
+      '<span class="mc-desc">' + esc(L(c.desc)) + '</span>' +
+      '<span class="mc-chips">' + chips + '</span>' +
+      (unlocked
+        ? '<span class="mc-go"><span>' + (ko ? '설명·다운로드 보기' : 'View details & downloads') + '</span><span aria-hidden="true">→</span></span>'
+        : '<span class="pack-cta">' + (ko ? '쿠폰 코드로 해제' : 'Unlock with coupon code') + '</span>') +
+    '</span>';
+    if (unlocked) {
+      return '<button class="mode-card limited-card" type="button" data-open-limited="' + c.id + '" aria-label="' + esc(ko ? (c.title + ' 자세히 보기') : ('View ' + c.title + ' details')) + '">' + thumb + body + '</button>';
+    }
+    return '<button class="mode-card limited-card locked" type="button" data-limited-lock aria-label="' + esc(ko ? (c.title + ' — 잠금, 쿠폰 코드 필요') : (c.title + ' — locked, coupon code required')) + '">' + thumb + body + '</button>';
+  }
+
+  function updateLimitedMsgUI(){
+    var el = document.getElementById('limitedCouponMsg');
+    if (!el) return;
+    if (!LIMITED_MSG) { el.textContent = ''; el.className = 'limited-coupon-msg'; return; }
+    el.textContent = L(LIMITED_MSG.text);
+    el.className = 'limited-coupon-msg ' + LIMITED_MSG.kind;
+  }
+
+  function renderLimitedPane(){
+    var grid = document.getElementById('limitedGrid');
+    var unlocked = isLimitedUnlocked();
+    var status = document.getElementById('limitedStatus');
+    var box = document.getElementById('limitedCouponBox');
+    if (status) status.hidden = !unlocked;
+    if (box) box.classList.toggle('is-unlocked', unlocked);
+    if (!LIMITED_MSG && unlocked) {
+      LIMITED_MSG = { kind:'ok', text:{ ko:'리미티드 에디션 해제됨 — 모든 리미티드 에디션 카드가 열렸습니다.', en:'Limited Edition unlocked — all Limited Edition cards are open.' } };
+    }
+    if (grid) grid.innerHTML = LIMITED_CARDS.map(function(c){ return limitedCardHtml(c, unlocked); }).join('');
+    updateLimitedMsgUI();
+  }
+
+  function sha256Hex(text){
+    var subtle = window.crypto && window.crypto.subtle;
+    if (!subtle) return Promise.reject(new Error('crypto.subtle unavailable'));
+    var data = new TextEncoder().encode(text);
+    return subtle.digest('SHA-256', data).then(function(buf){
+      var bytes = new Uint8Array(buf), hex = '';
+      for (var i = 0; i < bytes.length; i++) hex += ('0' + bytes[i].toString(16)).slice(-2);
+      return hex;
+    });
+  }
+
+  function redeemLimitedCoupon(){
+    var input = document.getElementById('limitedCouponInput');
+    var code = input ? String(input.value || '').trim() : '';
+    if (isLimitedUnlocked()) {
+      LIMITED_MSG = { kind:'ok', text:{ ko:'이미 리미티드 에디션이 해제되어 있습니다.', en:'Limited Edition is already unlocked.' } };
+      updateLimitedMsgUI();
+      return;
+    }
+    if (!code) {
+      LIMITED_MSG = { kind:'err', text:{ ko:'쿠폰 코드를 입력해 주세요.', en:'Please enter a coupon code.' } };
+      updateLimitedMsgUI();
+      if (input) input.focus();
+      return;
+    }
+    sha256Hex(code).then(function(hex){
+      if (hex === LIMITED_SHA256) {
+        LS.set(LIMITED_KEY, '1');
+        LIMITED_MSG = { kind:'ok', text:{ ko:'축하합니다! 쿠폰 코드가 확인되어 리미티드 에디션이 해제되었습니다. 모든 리미티드 에디션 카드와 다운로드가 열렸습니다.', en:'Congratulations! Coupon code confirmed — Limited Edition is unlocked. All Limited Edition cards and downloads are now open.' } };
+        if (input) input.value = '';
+        renderLimitedPane();
+        if (VIEW === 'lim') renderLimitedDetail();
+        toast(L({ ko:'리미티드 에디션 해제 완료!', en:'Limited Edition unlocked!' }));
+      } else {
+        LIMITED_MSG = { kind:'err', text:{ ko:'유효하지 않은 쿠폰 코드입니다.', en:'Invalid coupon code.' } };
+        updateLimitedMsgUI();
+      }
+    }).catch(function(){
+      LIMITED_MSG = { kind:'err', text:{ ko:'쿠폰 코드를 확인하지 못했습니다. 잠시 후 다시 시도해 주세요.', en:'Could not verify the coupon code. Please try again.' } };
+      updateLimitedMsgUI();
+    });
+  }
+
+  function limitedLockedDetailHtml(){
+    var ko = LANG !== 'en';
+    return '<section class="card pack-lock-box">' +
+      '<div class="pack-lock-icon">' + LIMITED_LOCK_SVG + '</div>' +
+      '<div class="md-meta"><span class="chip">LIMITED EDITION</span></div>' +
+      '<h1 class="pack-lock-title">' + (ko ? '리미티드 에디션 잠금' : 'Limited Edition locked') + '</h1>' +
+      '<p class="pack-lock-msg">' + (ko ? '이 페이지는 쿠폰 코드를 교환해야 열립니다. 리미티드 에디션 탭에서 쿠폰 코드를 입력해 주세요.' : 'This page opens after you redeem a coupon code. Enter your coupon code on the Limited Edition tab.') + '</p>' +
+      '<button class="btn-primary" type="button" data-goto-limited>' + (ko ? '쿠폰 코드 입력하러 가기' : 'Enter coupon code') + '</button>' +
+    '</section>';
+  }
+
+  function limitedDlRow(label, file, size){
+    return '<a class="kp-dl-btn sec" href="downloads/' + esc(file) + '" download>' + LIMITED_DL_SVG + '<span>' + esc(label) + ' (' + esc(size) + ')</span></a>';
+  }
+
+  function limitedCapeDetailHtml(){
+    var ko = LANG !== 'en';
+    return '' +
+    '<section class="kp-hero limited-hero" aria-label="NEVERSUB Limited Cape">' +
+      '<img class="kp-hero-img" src="media/neversub-limited-cape-preview.png" alt="' + esc(ko ? 'NEVERSUB Limited Cape 미리보기 — 다크·에메랄드 초록·골드 N 픽셀 망토를 멘 캐릭터와 망토 원본' : 'NEVERSUB Limited Cape preview — a character wearing the dark, emerald green and gold N pixel cape beside the flat cape') + '">' +
+      '<div class="kp-hero-in">' +
+        '<div class="kp-badges">' +
+          '<span class="kp-badge">LIMITED EDITION</span>' +
+          '<span class="kp-badge world">' + (ko ? 'OptiFine 스타일 전용 망토' : 'OptiFine-style exclusive cape') + '</span>' +
+          '<span class="kp-badge ghost">64×32 PNG</span>' +
+        '</div>' +
+        '<h1 class="kp-title">NEVERSUB Limited Cape</h1>' +
+        '<p class="kp-hero-sub">' + (ko ? '다크(흑요석) 바탕에 에메랄드 초록 대각선 스트라이프, 골드 테두리와 골드 N 모노그램을 넣은 NEVERSUB MOD 전용 망토 시안입니다. OptiFine 스타일 전용 망토 · 표준 64×32 PNG 규격이며, Bedrock팩은 추후 추가됩니다.' : 'A NEVERSUB MOD exclusive cape concept: dark obsidian base, emerald green diagonal stripes, a gold border and a gold N monogram. It follows the OptiFine-style exclusive cape standard 64×32 PNG; a Bedrock pack will be added later.') + '</p>' +
+        '<div class="kp-hero-cta">' +
+          '<a class="kp-dl-btn" href="media/neversub-limited-cape-preview.png" download="neversub-limited-cape-preview.png">' + LIMITED_DL_SVG + '<span>' + (ko ? '미리보기 PNG 다운로드 (994 KB)' : 'Download preview PNG (994 KB)') + '</span></a>' +
+          '<button class="btn-ghost" type="button" data-goto-limited>' + (ko ? '리미티드 에디션 목록으로' : 'Back to Limited Edition') + '</button>' +
+        '</div>' +
+      '</div>' +
+    '</section>' +
+    '<section class="card kp-card kp-section">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2">' + (ko ? '망토 시안 미리보기' : 'Cape concept preview') + '</h2>' +
+        '<p class="sub">' + (ko ? '왼쪽은 망토를 멘 플레이어 모습, 오른쪽은 망토 원본 디자인입니다.' : 'Left: a player wearing the cape. Right: the flat cape design.') + '</p>' +
+      '</div><span class="kp-dur">1344 × 756</span></div>' +
+      '<img class="limited-cape-img" src="media/neversub-limited-cape-preview.png" alt="' + esc(ko ? 'NEVERSUB Limited Cape 시안 — 캐릭터 착용 모습과 망토 원본' : 'NEVERSUB Limited Cape concept — worn by a character and the flat cape') + '" loading="lazy">' +
+    '</section>' +
+    '<section class="card kp-card kp-section">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2">' + (ko ? '사양 · 안내' : 'Specs & notes') + '</h2>' +
+      '</div><span class="kp-dur">LIMITED</span></div>' +
+      '<div class="kp-grid">' +
+        '<div class="kp-feat">' + LIMITED_LOCK_SVG.replace('stroke-width="2"','stroke-width="1.8"') + '<div>' +
+          '<h3>' + (ko ? 'OptiFine 스타일 전용 망토' : 'OptiFine-style exclusive cape') + '</h3>' +
+          '<p>' + (ko ? 'OptiFine 스타일 전용 망토 · 표준 64×32 PNG 규격의 NEVERSUB MOD 전용 망토 시안입니다.' : 'A NEVERSUB MOD exclusive cape concept in the OptiFine-style exclusive cape standard 64×32 PNG format.') + '</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + LIMITED_DL_SVG.replace('stroke-width="2.4"','stroke-width="1.8"') + '<div>' +
+          '<h3>' + (ko ? '디자인 — 다크 · 에메랄드 초록 · 골드 N' : 'Design — dark · emerald green · gold N') + '</h3>' +
+          '<p>' + (ko ? '다크(흑요석) 바탕에 에메랄드 초록 대각선 스트라이프, 골드 테두리, 가운데 골드 N 모노그램을 넣은 픽셀 아트 망토입니다.' : 'A pixel-art cape: dark obsidian base, emerald green diagonal stripes, a gold border and a gold N monogram in the centre.') + '</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + LIMITED_LOCK_SVG.replace('stroke-width="2"','stroke-width="1.8"') + '<div>' +
+          '<h3>' + (ko ? 'Bedrock팩 추후 추가' : 'Bedrock pack later') + '</h3>' +
+          '<p>' + (ko ? 'Bedrock팩은 추후 추가됩니다. 지금은 시안 미리보기와 안내만 제공됩니다.' : 'A Bedrock pack will be added later. For now only this concept preview and notes are available.') + '</p>' +
+        '</div></div>' +
+        '<div class="kp-feat">' + LIMITED_DL_SVG.replace('stroke-width="2.4"','stroke-width="1.8"') + '<div>' +
+          '<h3>' + (ko ? '다운로드 파일 안내' : 'Download file note') + '</h3>' +
+          '<p>' + (ko ? '지금 내려받는 파일은 시안 미리보기 PNG(1344×756, 994 KB)입니다. 실제 64×32 망토 텍스처 파일은 추후 공개됩니다.' : 'The file available now is the concept preview PNG (1344×756, 994 KB). The actual 64×32 cape texture file will be released later.') + '</p>' +
+        '</div></div>' +
+      '</div>' +
+      '<p class="kp-caution">' + (ko ? '※ 지금 제공되는 다운로드는 시안 미리보기 이미지입니다. 64×32 PNG 망토 텍스처 파일과 Bedrock 애드온은 추후 추가됩니다.' : '※ The download available now is the concept preview image. The 64×32 PNG cape texture file and Bedrock add-on will be added later.') + '</p>' +
+      '<div class="kp-credit"><span>' + (ko ? '제작' : 'Created by') + '</span><b>NEVERSUB MOD</b></div>' +
+    '</section>';
+  }
+
+  function limitedCarDetailHtml(){
+    var ko = LANG !== 'en';
+    return '' +
+    '<section class="kp-hero limited-hero" aria-label="CAR MOD Legacy">' +
+      '<img class="kp-hero-img" src="media/hero.jpg" alt="' + esc(ko ? 'CAR MOD Legacy 구버전 미리보기' : 'CAR MOD Legacy preview') + '">' +
+      '<div class="kp-hero-in">' +
+        '<div class="kp-badges">' +
+          '<span class="kp-badge">LIMITED EDITION</span>' +
+          '<span class="kp-badge ghost">LEGACY ARCHIVE</span>' +
+          '<span class="kp-badge ghost">v1.0.0 (Java) · v1.0.5 (Bedrock)</span>' +
+        '</div>' +
+        '<h1 class="kp-title">CAR MOD Legacy</h1>' +
+        '<p class="kp-hero-sub">' + (ko ? '구버전 CAR MOD 아카이브입니다. Java 26.3 / 26.4의 v1.0.0 4종과 Bedrock v1.0.5를 내려받을 수 있습니다. 1.1.0·1.1.1의 개선(차 1.45배, 다리 96칸·교각 48깊이·낮은 섬 착륙, 회전 반지름 11칸 원호, 횡단보도 6×5칸, 인도 3칸, 새 「고속도로 & 도로 블록」 탭)은 들어 있지 않습니다.' : 'The CAR MOD legacy archive: four Java 26.3 / 26.4 v1.0.0 builds and Bedrock v1.0.5. It does not include the 1.1.0 / 1.1.1 improvements (1.45× cars, 96-block bridges with 48-deep pillars and low-island landing, 11-block-radius arc turns, 6×5 crosswalks, 3-wide sidewalks and the new Highway & Road Blocks tab).') + '</p>' +
+      '</div>' +
+    '</section>' +
+    '<section class="card kp-card kp-section">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2">' + (ko ? '구버전 다운로드' : 'Legacy downloads') + '</h2>' +
+        '<p class="sub">' + (ko ? '기존에 배포했던 v1.0.0 / v1.0.5 파일을 그대로 보존합니다.' : 'The previously released v1.0.0 / v1.0.5 files are preserved as-is.') + '</p>' +
+      '</div><span class="kp-dur">v1.0.0 / v1.0.5</span></div>' +
+      '<div class="limited-dl-group"><h3>Minecraft 26.4 · Fabric / Forge (v1.0.0)</h3><div class="kp-dl-row">' +
+        limitedDlRow('Fabric 26.4 .jar v1.0.0', 'highway-car-fabric-26.4-1.0.0.jar', '344.7 KB') +
+        limitedDlRow('Forge 26.4 .jar v1.0.0', 'highway-car-forge-26.4-1.0.0.jar', '391.8 KB') +
+      '</div></div>' +
+      '<div class="limited-dl-group"><h3>Minecraft 26.3 · Fabric / Forge (v1.0.0)</h3><div class="kp-dl-row">' +
+        limitedDlRow('Fabric 26.3 .jar v1.0.0', 'highway-car-1.0.0.jar', '343 KB') +
+        limitedDlRow('Forge 26.3 .jar v1.0.0', 'highway-car-forge-1.0.0.jar', '389 KB') +
+      '</div></div>' +
+      '<div class="limited-dl-group"><h3>Bedrock Addon (v1.0.5)</h3><div class="kp-dl-row">' +
+        limitedDlRow('Bedrock .mcaddon v1.0.5', 'highway-car-bedrock.mcaddon', '446 KB') +
+      '</div></div>' +
+      '<div class="limited-legacy-note"><b>' + (ko ? '구버전·버그버전 안내' : 'Legacy / bug notes') + '</b><ul>' +
+        '<li>' + (ko ? 'v1.0.0 Java: 차 크기 1배, 다리 최대 24칸·교각 24깊이, 회전 반지름 6칸, 횡단보도 3×5칸, 인도 1칸 — 이후 1.1.0에서 개선되었습니다.' : 'v1.0.0 Java: 1× car size, 24-block bridges with 24-deep pillars, 6-block turn radius, 3×5 crosswalks and 1-wide sidewalks — improved in 1.1.0.') + '</li>' +
+        '<li>' + (ko ? 'v1.0.5 Bedrock: hw:wide_road(큰 도로) 블록 상태가 16개를 넘어 파싱 오류가 있던 버전입니다. 1.1.1에서 수정되었습니다.' : 'v1.0.5 Bedrock: the hw:wide_road (Wide Road) block state exceeded the 16-value limit and failed to parse. Fixed in 1.1.1.') + '</li>' +
+        '<li>' + (ko ? '최신 버전은 「모드」 탭의 CAR MOD v1.1.1에서 받는 것을 권장합니다.' : 'For normal play, get CAR MOD v1.1.1 from the Mods tab.') + '</li>' +
+      '</ul></div>' +
+      '<p class="kp-caution">' + (ko ? '※ 파일: highway-car-fabric-26.4-1.0.0.jar (352,981 B) · highway-car-forge-26.4-1.0.0.jar (401,216 B) · highway-car-1.0.0.jar (351,240 B) · highway-car-forge-1.0.0.jar (398,320 B) · highway-car-bedrock.mcaddon (456,442 B)' : '※ Files: highway-car-fabric-26.4-1.0.0.jar (352,981 B) · highway-car-forge-26.4-1.0.0.jar (401,216 B) · highway-car-1.0.0.jar (351,240 B) · highway-car-forge-1.0.0.jar (398,320 B) · highway-car-bedrock.mcaddon (456,442 B)') + '</p>' +
+      '<div class="kp-credit"><span>' + (ko ? '제작' : 'Created by') + '</span><b>NEVERSUB MOD</b></div>' +
+    '</section>';
+  }
+
+  function limitedRhDetailHtml(){
+    var ko = LANG !== 'en';
+    return '' +
+    '<section class="kp-hero limited-hero" aria-label="REAL HARVEST MOD Bedrock Legacy">' +
+      '<img class="kp-hero-img" src="media/rh_hero.jpg" alt="' + esc(ko ? 'REAL HARVEST MOD Bedrock Legacy 구버전 미리보기' : 'REAL HARVEST MOD Bedrock Legacy preview') + '">' +
+      '<div class="kp-hero-in">' +
+        '<div class="kp-badges">' +
+          '<span class="kp-badge">LIMITED EDITION</span>' +
+          '<span class="kp-badge ghost">LEGACY ARCHIVE</span>' +
+          '<span class="kp-badge ghost">Bedrock v1.0.0</span>' +
+        '</div>' +
+        '<h1 class="kp-title">REAL HARVEST MOD Bedrock Legacy</h1>' +
+        '<p class="kp-hero-sub">' + (ko ? '작물 116개 파싱 오류가 있던 구버전 Bedrock 애드온입니다. 이 버전은 텍스처가 보라·검정 체커보드로 깨졌으며, 작물 116개 파싱 오류를 수정한 v1.1.0이 「모드」 탭에 올라가 있습니다.' : 'The older Bedrock add-on with parsing errors for all 116 crops. Its textures broke into purple-black checkerboards; v1.1.0, with the 116-crop parsing fix, is available in the Mods tab.') + '</p>' +
+      '</div>' +
+    '</section>' +
+    '<section class="card kp-card kp-section">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2">' + (ko ? '구버전 다운로드' : 'Legacy download') + '</h2>' +
+        '<p class="sub">' + (ko ? '기존 real-harvest-bedrock.mcaddon 파일을 그대로 보존합니다.' : 'The original real-harvest-bedrock.mcaddon file is preserved as-is.') + '</p>' +
+      '</div><span class="kp-dur">v1.0.0</span></div>' +
+      '<div class="kp-dl-row">' +
+        limitedDlRow('Bedrock .mcaddon v1.0.0 (구버전)', 'real-harvest-bedrock.mcaddon', '1.71 MB') +
+      '</div>' +
+      '<p class="kp-caution">' + (ko ? '※ 파일: real-harvest-bedrock.mcaddon · 1.71 MB (1,788,146 bytes) · 버전 1.0.0' : '※ File: real-harvest-bedrock.mcaddon · 1.71 MB (1,788,146 bytes) · Version 1.0.0') + '</p>' +
+      '<div class="limited-legacy-note"><b>' + (ko ? '구버전·버그버전 안내' : 'Legacy / bug notes') + '</b><ul>' +
+        '<li>' + (ko ? 'v1.0.0: 작물 116개 파싱 오류로 텍스처가 체커보드로 깨지던 버전입니다.' : 'v1.0.0: parsing errors for all 116 crops made textures show as checkerboards.') + '</li>' +
+        '<li>' + (ko ? '최신 v1.1.0은 「모드」 탭의 REAL HARVEST MOD → 버전·다운로드에서 받으세요. ' : 'Get the fixed v1.1.0 from the Mods tab → REAL HARVEST MOD → Versions & Downloads. ') + '<a class="kp-inline-link" href="#real-harvest">REAL HARVEST MOD →</a></li>' +
+      '</ul></div>' +
+      '<div class="kp-credit"><span>' + (ko ? '제작' : 'Created by') + '</span><b>NEVERSUB MOD</b></div>' +
+    '</section>';
+  }
+
+  function limitedWedDetailHtml(){
+    var ko = LANG !== 'en';
+    return '' +
+    '<section class="kp-hero limited-hero" aria-label="WED MOD Bedrock Legacy">' +
+      '<img class="kp-hero-img" src="media/wed_hero.jpg" alt="' + esc(ko ? 'WED MOD Bedrock Legacy 구버전 미리보기' : 'WED MOD Bedrock Legacy preview') + '">' +
+      '<div class="kp-hero-in">' +
+        '<div class="kp-badges">' +
+          '<span class="kp-badge">LIMITED EDITION</span>' +
+          '<span class="kp-badge ghost">LEGACY ARCHIVE</span>' +
+          '<span class="kp-badge ghost">Bedrock v1.0.0</span>' +
+        '</div>' +
+        '<h1 class="kp-title">WED MOD Bedrock Legacy</h1>' +
+        '<p class="kp-hero-sub">' + (ko ? '커스텀 명령어가 등록되지 않아 /wed · /web이 Unknown command로 나오던 구버전 Bedrock 애드온입니다. Bedrock 명령어 ParameterLimit·NamespaceMismatch를 수정하고 한국어 안내를 추가한 v1.1.0이 「모드」 탭에 올라가 있습니다.' : 'The older Bedrock add-on whose custom commands were not registered, so /wed · /web showed Unknown command. v1.1.0, which fixes the Bedrock command ParameterLimit / NamespaceMismatch errors and adds Korean guidance, is available in the Mods tab.') + '</p>' +
+      '</div>' +
+    '</section>' +
+    '<section class="card kp-card kp-section">' +
+      '<div class="kp-card-head"><div>' +
+        '<h2 class="h2">' + (ko ? '구버전 다운로드' : 'Legacy download') + '</h2>' +
+        '<p class="sub">' + (ko ? '기존 wed-mod-bedrock.mcaddon 파일을 그대로 보존합니다.' : 'The original wed-mod-bedrock.mcaddon file is preserved as-is.') + '</p>' +
+      '</div><span class="kp-dur">v1.0.0</span></div>' +
+      '<div class="kp-dl-row">' +
+        limitedDlRow('Bedrock .mcaddon v1.0.0 (구버전)', 'wed-mod-bedrock.mcaddon', '73.7 KB') +
+      '</div>' +
+      '<p class="kp-caution">' + (ko ? '※ 파일: wed-mod-bedrock.mcaddon · 73.7 KB (73,693 bytes) · 버전 1.0.0' : '※ File: wed-mod-bedrock.mcaddon · 73.7 KB (73,693 bytes) · Version 1.0.0') + '</p>' +
+      '<div class="limited-legacy-note"><b>' + (ko ? '구버전·버그버전 안내' : 'Legacy / bug notes') + '</b><ul>' +
+        '<li>' + (ko ? 'v1.0.0: Bedrock 명령어 등록 오류(ParameterLimit · NamespaceMismatch)로 /wed · /web · /wed:wed · /web:web이 전부 Unknown command였던 버전입니다.' : 'v1.0.0: Bedrock command registration errors (ParameterLimit · NamespaceMismatch) made /wed, /web, /wed:wed and /web:web all show Unknown command.') + '</li>' +
+        '<li>' + (ko ? '최신 v1.1.0은 「모드」 탭의 WED MOD → 다운로드에서 받으세요. ' : 'Get the fixed v1.1.0 from the Mods tab → WED MOD → Download. ') + '<a class="kp-inline-link" href="#wed-mod">WED MOD →</a></li>' +
+      '</ul></div>' +
+      '<div class="kp-credit"><span>' + (ko ? '제작' : 'Created by') + '</span><b>NEVERSUB MOD</b></div>' +
+    '</section>';
+  }
+
+  function renderLimitedDetail(){
+    var root = document.getElementById('limitedDetailRoot');
+    if (!root) return;
+    var id = LIMITED_ID || 'cape';
+    if (!isLimitedUnlocked()) {
+      root.innerHTML = limitedLockedDetailHtml();
+      return;
+    }
+    if (id === 'cape') root.innerHTML = limitedCapeDetailHtml();
+    else if (id === 'car') root.innerHTML = limitedCarDetailHtml();
+    else if (id === 'rh') root.innerHTML = limitedRhDetailHtml();
+    else root.innerHTML = limitedWedDetailHtml();
+  }
+
   function goTab(name, scrollTarget){
     if (VIEW === 'wed' || VIEW === 'snpc') {
       var scrollMap = VIEW === 'snpc'
@@ -7456,7 +7923,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (hubTabBtn) {
       closeMenu();
       var tabName = hubTabBtn.getAttribute('data-list-tab');
-      location.hash = tabName === 'maps' ? '#maps' : (tabName === 'packs' ? '#packs' : '#list');
+      location.hash = tabName === 'maps' ? '#maps' : (tabName === 'packs' ? '#packs' : (tabName === 'limited' ? '#limited' : '#list'));
       return;
     }
     var openRpBtn = t.closest('[data-open-rp]');
@@ -7499,6 +7966,22 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (openSkyBtn) { closeMenu(); closeAuthMenu(); location.hash = '#skyblock-classic'; return; }
     var openCpBtn = t.closest('[data-open-cp]');
     if (openCpBtn) { closeMenu(); closeAuthMenu(); location.hash = '#car-plus-mod'; return; }
+    var openLimitedBtn = t.closest('[data-open-limited]');
+    if (openLimitedBtn) {
+      var lid = openLimitedBtn.getAttribute('data-open-limited');
+      for (var lci = 0; lci < LIMITED_CARDS.length; lci++) {
+        if (LIMITED_CARDS[lci].id === lid) { closeMenu(); closeAuthMenu(); location.hash = LIMITED_CARDS[lci].hash; return; }
+      }
+      return;
+    }
+    var gotoLimitedBtn = t.closest('[data-goto-limited]');
+    if (gotoLimitedBtn) { closeMenu(); closeAuthMenu(); location.hash = '#limited'; return; }
+    var limitedLockBtn = t.closest('[data-limited-lock]');
+    if (limitedLockBtn) {
+      var ci = document.getElementById('limitedCouponInput');
+      if (ci) { try { ci.scrollIntoView({ behavior:'smooth', block:'center' }); } catch (e) {} setTimeout(function(){ try { ci.focus(); } catch (e) {} }, 40); }
+      return;
+    }
     var cpScrollBtn = t.closest('[data-cp-scroll]');
     if (cpScrollBtn) {
       var cpTarget = document.getElementById(cpScrollBtn.getAttribute('data-cp-scroll'));
@@ -7607,6 +8090,15 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       return;
     }
 
+    var dlTrack = t.closest('[data-dl-track]');
+    if (dlTrack) {
+      var tk = dlTrack.getAttribute('data-dl-track');
+      var tn = getCount(tk) + 1;
+      LS.set('nsm_dl_' + tk, String(tn));
+      updateAllCountUI();
+      return;
+    }
+
     var dlBtn = t.closest('[data-dl]');
     if (dlBtn) { startDownload(dlBtn.getAttribute('data-dl')); return; }
 
@@ -7669,6 +8161,9 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   if (rhRecImg) rhRecImg.addEventListener('click', toggleRhZoom);
   var rhZoomBtn = document.getElementById('rhZoomBtn');
   if (rhZoomBtn) rhZoomBtn.addEventListener('click', function(e){ e.stopPropagation(); toggleRhZoom(); });
+
+  var limitedFormEl = document.getElementById('limitedCouponForm');
+  if (limitedFormEl) limitedFormEl.addEventListener('submit', function(e){ e.preventDefault(); redeemLimitedCoupon(); });
 
   window.addEventListener('hashchange', function(){
     setView(routeFromHash(), {});
