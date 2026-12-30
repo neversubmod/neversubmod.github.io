@@ -1429,7 +1429,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   <button type="button" data-goto="gallery" data-mode-only="car" data-ko="갤러리" data-en="Gallery">갤러리</button>
   <button type="button" data-go-submit data-ko="+ 모드 올리기" data-en="+ Upload Mod">+ 모드 올리기</button>
   <button type="button" data-go-admin data-ko="내 제출 내역 · 관리자" data-en="My Submissions · Admin">내 제출 내역 · 관리자</button>
-  <button type="button" id="mobileAuthBtn">Google 로그인</button>
+  <button type="button" id="mobileAuthBtn" data-ko="로그인 / 가입" data-en="Login / Sign up">로그인 / 가입</button>
 </div>
 
 <!-- ============ 모드 상세 상단바: ← 모드 목록 + 모드 스위처 ============ -->
@@ -5597,7 +5597,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       var who = user ? (user.displayName || user.email || '') : '';
       mAuth.textContent = user
         ? (LANG === 'ko' ? '로그아웃 (' + who + ')' : 'Sign out (' + who + ')')
-        : (LANG === 'ko' ? 'Google 로그인' : 'Sign in with Google');
+        : (LANG === 'ko' ? '로그인 / 가입' : 'Login / Sign up');
     }
     if (!user) closeAuthMenu();
     var eb = document.getElementById('earlyBanner');
@@ -8126,7 +8126,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       return;
     }
     var mobileAuthBtn = t.closest('#mobileAuthBtn');
-    if (mobileAuthBtn) { closeMenu(); if (FB.user) doSignOut(); else startGoogleSignIn(); return; }
+    if (mobileAuthBtn) { closeMenu(); if (FB.user) doSignOut(); else openLoginGate('login'); return; }
 
     var langBtn = t.closest('.lang-btn');
     if (langBtn) {
