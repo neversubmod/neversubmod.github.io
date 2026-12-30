@@ -826,6 +826,14 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
 }
 .btn-github:hover{background:#32383f}
 .btn-github:disabled{opacity:.6; cursor:not-allowed}
+.btn-naver{
+  min-height:46px; padding:0 16px; border-radius:10px; width:100%;
+  background:#03C75A; color:#fff; font-weight:800; font-size:13.5px;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  border:1px solid #02b350;
+}
+.btn-naver:hover{background:#02b350}
+.btn-naver:disabled{opacity:.6; cursor:not-allowed}
 .auth-or{display:flex; align-items:center; gap:10px; color:var(--faint); font-size:11.5px; margin:2px 0}
 .auth-or::before, .auth-or::after{content:''; flex:1; height:1px; background:var(--line)}
 .auth-form{display:flex; flex-direction:column; gap:10px; text-align:left}
@@ -3861,6 +3869,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   /* 관리자 승인/거절/삭제 권한을 줄 Google 계정 이메일 목록 (소문자로 비교) */
   var ADMIN_EMAILS = ["12345678fhkdlaekjslfd@gmail.com"];
   var FB_SDK_BASE = 'https://www.gstatic.com/firebasejs/11.0.2/';
+  /* 네이버 로그인 Cloudflare Worker 주소 (끝에 / 없이) */
+  var NAVER_AUTH_URL = 'https://neversubmod-never-auth.12345678fhkdlaekjslfd.workers.dev';
 
   /* ---------- 저장소 ---------- */
   var LS = {
@@ -5145,6 +5155,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
         GoogleAuthProvider: authMod.GoogleAuthProvider,
         GithubAuthProvider: authMod.GithubAuthProvider,
         signInWithPopup: authMod.signInWithPopup,
+        signInWithCustomToken: authMod.signInWithCustomToken,
         signInWithRedirect: authMod.signInWithRedirect,
         getRedirectResult: authMod.getRedirectResult,
         onAuthStateChanged: authMod.onAuthStateChanged,
@@ -5308,6 +5319,68 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     });
   }
   function startGoogleSignIn(){ startOAuthSignIn('google'); }
+
+  /* ---------- 네이버 로그인 (Cloudflare Worker 경유) ---------- */
+  var NAVER_ERR_TEXT = {
+    cancelled: { ko: '네이버 로그인을 취소했어요.', en: 'Naver sign-in was cancelled.' },
+    state_mismatch: { ko: '로그인 확인에 실패했어요. 처음부터 다시 시도해 주세요.', en: 'Sign-in check failed. Please try again.' },
+    bad_request: { ko: '네이버 로그인 응답이 올바르지 않아요.', en: 'Unexpected Naver sign-in response.' },
+    token_exchange: { ko: '네이버 로그인 연결에 실패했어요. 잠시 후 다시 시도해 주세요.', en: 'Could not connect to Naver. Please try again.' },
+    profile: { ko: '네이버 프로필을 불러오지 못했어요. 네이버 동의 항목에서 이름·이메일 제공을 허용했는지 확인해 주세요.', en: 'Could not read your Naver profile. Check that name/email are allowed in Naver consent.' },
+    server_config: { ko: '네이버 로그인 서버 설정이 아직 안 됐어요.', en: 'Naver sign-in server is not configured yet.' },
+    token: { ko: '로그인 정보가 만료됐거나 올바르지 않아요. 다시 시도해 주세요.', en: 'The sign-in token is invalid or expired. Please try again.' },
+    generic: { ko: '네이버 로그인에 실패했어요. 잠시 후 다시 시도해 주세요.', en: 'Naver sign-in failed. Please try again.' }
+  };
+  function naverErrToast(code){
+    var t = NAVER_ERR_TEXT[code] || NAVER_ERR_TEXT.generic;
+    toast(t[LANG] || t.ko);
+  }
+  function startNaverSignIn(){
+    if (AUTH_BUSY) return;
+    clearAuthError();
+    AUTH_MSG = null;
+    setAuthBusy(true);
+    try { sessionStorage.setItem('nsm_after_login', String(location.hash || '#list')); } catch (e) {}
+    window.location.href = NAVER_AUTH_URL + '/login';
+  }
+  /* Worker 가 https://neversubmod.github.io/#login?naver_token=... 로 돌려보내면 여기서 로그인 완료 */
+  function consumeNaverLoginHash(){
+    var raw = String(location.hash || '');
+    if (raw.indexOf('#login?') !== 0) return false;
+    var params;
+    try { params = new URLSearchParams(raw.slice(7)); } catch (e) { return false; }
+    var token = params.get('naver_token') || '';
+    var errCode = params.get('naver_error') || '';
+    if (!token && !errCode) return false;
+
+    /* 토큰은 바로 주소창에서 지운다 (히스토리에도 남기지 않음) */
+    var back = '#list';
+    try {
+      var saved = sessionStorage.getItem('nsm_after_login') || '';
+      sessionStorage.removeItem('nsm_after_login');
+      if (/^#[A-Za-z0-9_\/-]+$/.test(saved) && saved !== '#login' && saved.indexOf('#login?') !== 0) back = saved;
+    } catch (e2) {}
+    try { history.replaceState(null, '', location.pathname + location.search + back); }
+    catch (e3) { location.hash = back; }
+
+    if (errCode) { naverErrToast(errCode); return true; }
+    if (!/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(token)) { naverErrToast('token'); return true; }
+
+    AUTH_BUSY = true;
+    loadFirebase().then(function(){
+      return FB.api.signInWithCustomToken(FB.auth, token);
+    }).then(function(){
+      AUTH_BUSY = false;
+      toast(LANG === 'ko' ? '네이버로 로그인했어요.' : 'Signed in with Naver.');
+      updateAuthUI();
+      refreshAuthViews();
+    }).catch(function(err){
+      AUTH_BUSY = false;
+      var code = (err && err.code) || '';
+      naverErrToast((code === 'auth/invalid-custom-token' || code === 'auth/custom-token-mismatch') ? 'token' : 'generic');
+    });
+    return true;
+  }
   function doSignOut(){
     if (!FB.api) return;
     clearAuthError();
@@ -5346,6 +5419,10 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
       gh.type = 'button'; gh.setAttribute('data-signin-github', '');
       gh.setAttribute('data-ko', 'GitHub로 계속하기'); gh.setAttribute('data-en', 'Continue with GitHub');
       box.appendChild(gh);
+      var nv = makeEl('button', 'btn-naver', '네이버로 계속하기');
+      nv.type = 'button'; nv.setAttribute('data-signin-naver', '');
+      nv.setAttribute('data-ko', '네이버로 계속하기'); nv.setAttribute('data-en', 'Continue with Naver');
+      box.appendChild(nv);
 
       var or = makeEl('div', 'auth-or');
       var ors = makeEl('span', '', '또는');
@@ -8024,6 +8101,8 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
     if (signinBtn) { startOAuthSignIn('google'); return; }
     var signinGithubBtn = t.closest('[data-signin-github]');
     if (signinGithubBtn) { startOAuthSignIn('github'); return; }
+    var signinNaverBtn = t.closest('[data-signin-naver]');
+    if (signinNaverBtn) { startNaverSignIn(); return; }
     var authBtnEl = t.closest('#authBtn');
     if (authBtnEl) {
       if (FB.user) toggleAuthMenu();
@@ -8167,6 +8246,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   if (limitedFormEl) limitedFormEl.addEventListener('submit', function(e){ e.preventDefault(); redeemLimitedCoupon(); });
 
   window.addEventListener('hashchange', function(){
+    consumeNaverLoginHash();
     setView(routeFromHash(), {});
   });
 
@@ -8208,6 +8288,7 @@ body.is-list .nav-menu, body.is-list .menu-btn, body.is-list .btn-nav-dl{display
   showBook(0);
   syncBookAlt();
   loadFirebase().catch(function(){});
+  consumeNaverLoginHash();
   setView(routeFromHash(), { scroll: false });
   loadDishes();
   if (VIEW === 'car') setTimeout(preloadDownloads, 800);
